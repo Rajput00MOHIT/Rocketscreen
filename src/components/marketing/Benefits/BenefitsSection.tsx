@@ -52,7 +52,11 @@ const BENEFITS_DATA: BenefitItemData[] = [
   },
 ];
 
-export function BenefitsSection() {
+export interface BenefitsSectionProps {
+  className?: string;
+}
+
+export function BenefitsSection({ className = '' }: BenefitsSectionProps = {}) {
   const [isVisible, setIsVisible] = useState(false);
   const sectionRef = useRef<HTMLElement>(null);
 
@@ -67,6 +71,12 @@ export function BenefitsSection() {
       return;
     }
 
+    // Immediate check if element is near viewport
+    const rect = element.getBoundingClientRect();
+    if (rect.top < window.innerHeight * 1.5) {
+      setIsVisible(true);
+    }
+
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
@@ -75,15 +85,20 @@ export function BenefitsSection() {
         }
       },
       {
-        threshold: 0.15,
-        rootMargin: '0px 0px -40px 0px',
+        threshold: 0.1,
+        rootMargin: '100px 0px 0px 0px',
       }
     );
 
     observer.observe(element);
 
+    const fallbackTimer = setTimeout(() => {
+      setIsVisible(true);
+    }, 500);
+
     return () => {
       observer.disconnect();
+      clearTimeout(fallbackTimer);
     };
   }, []);
 
@@ -91,7 +106,7 @@ export function BenefitsSection() {
     <section
       ref={sectionRef}
       aria-label="Discover the Benefits of RocketScreens"
-      className="benefits-section"
+      className={`benefits-section ${className}`.trim()}
     >
       <Container size="xl">
         {/* Section Heading */}

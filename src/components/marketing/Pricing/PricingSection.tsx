@@ -7,13 +7,17 @@ import { BillingToggle } from './BillingToggle';
 import { PricingCard } from './PricingCard';
 import './pricing.css';
 
-export function PricingSection() {
+export interface PricingSectionProps {
+  className?: string;
+}
+
+export function PricingSection({ className = '' }: PricingSectionProps = {}) {
   const [billingCycle, setBillingCycle] = useState<BillingCycle>('monthly');
 
   return (
     <section
       aria-label="Simple pricing for every screen"
-      className="pricing-section"
+      className={`pricing-section ${className}`.trim()}
       id="pricing"
     >
       <Container size="xl">

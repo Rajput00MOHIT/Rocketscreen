@@ -1,0 +1,10 @@
+/* ==========================================================================
+   Resources Page Stylesheet
+   Will host page-specific styles in subsequent phases
+   ========================================================================== */
+
+.resources-page {
+  position: relative;
+  width: 100%;
+}
+

@@ -64,7 +64,7 @@ export const PRICING_PLANS: readonly PricingPlan[] = [
       'Desktop Players',
       'Up to 10 CMS Users',
       'Single Workspace',
-      '10GB of Storage',
+      '1GB of Storage',
       'Up to 10 Channels',
     ],
     supportingNote:
@@ -102,7 +102,7 @@ export const PRICING_PLANS: readonly PricingPlan[] = [
       'Premium Apps',
       'Up to 5 Workspaces',
       'Up to 50 CMS Users',
-      '30GB of Storage',
+      '10GB of Storage',
       'Up to 120+ Standard & Pro Apps',
     ],
     supportingNote:

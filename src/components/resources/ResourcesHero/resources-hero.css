@@ -1,0 +1,229 @@
+/* ==========================================================================
+   Resources Page Hero Section Styles
+   ========================================================================== */
+
+.resources-hero-section {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background-color: #ffffff;
+  padding-top: 48px;
+  padding-bottom: 72px;
+}
+
+@media (min-width: 640px) {
+  .resources-hero-section {
+    padding-top: 64px;
+    padding-bottom: 96px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .resources-hero-section {
+    padding-top: 80px;
+    padding-bottom: 120px;
+  }
+}
+
+/* Atmospheric soft pink/peach glow centered behind the showcase graphic */
+.resources-hero-bg-glow {
+  position: absolute;
+  top: 52%;
+  left: 50%;
+  transform: translate(-50%, -20%);
+  width: 100%;
+  max-width: 1150px;
+  height: 650px;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(255, 230, 245, 0.55) 0%,
+    rgba(255, 242, 249, 0.3) 48%,
+    rgba(255, 255, 255, 0) 72%
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+.resources-hero-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* --------------------------------------------------------------------------
+   Entrance Keyframes
+   -------------------------------------------------------------------------- */
+@keyframes resourcesFadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Hero Badge: "Explore Resources"
+   -------------------------------------------------------------------------- */
+.resources-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f1f2f4;
+  color: #171717;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  padding: 8px 18px;
+  border-radius: 9999px;
+  letter-spacing: -0.01em;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 2px rgba(23, 23, 28, 0.04);
+  animation: resourcesFadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (min-width: 640px) {
+  .resources-hero-badge {
+    font-size: 14px;
+    padding: 8px 20px;
+    margin-bottom: 24px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Hero Heading: "Learn More. Do More \n with RocketScreens."
+   -------------------------------------------------------------------------- */
+.resources-hero-heading {
+  font-size: clamp(26px, 7.5vw, 32px);
+  line-height: 1.15;
+  font-weight: 800;
+  color: #171717;
+  letter-spacing: -0.035em;
+  margin: 0 0 16px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-wrap: balance;
+  width: 100%;
+  animation: resourcesFadeInUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.08s both;
+}
+
+.resources-hero-heading-line {
+  display: block;
+  max-width: 100%;
+  word-break: break-word;
+}
+
+@media (min-width: 480px) {
+  .resources-hero-heading {
+    font-size: 38px;
+    line-height: 1.14;
+  }
+}
+
+@media (min-width: 640px) {
+  .resources-hero-heading {
+    font-size: 48px;
+    line-height: 1.12;
+    gap: 6px;
+    margin-bottom: 20px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .resources-hero-heading {
+    font-size: 58px;
+    line-height: 1.1;
+    letter-spacing: -0.04em;
+    margin-bottom: 24px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Hero Supporting Description
+   -------------------------------------------------------------------------- */
+.resources-hero-description {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #64748b;
+  max-width: 640px;
+  margin: 0 auto 32px auto;
+  text-wrap: balance;
+  padding: 0 8px;
+  animation: resourcesFadeInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.16s both;
+}
+
+@media (min-width: 640px) {
+  .resources-hero-description {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 48px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .resources-hero-description {
+    margin-bottom: 56px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Hero Showcase Visual: Central Connected Displays & Video Laptop Illustration
+   -------------------------------------------------------------------------- */
+.resources-hero-showcase {
+  position: relative;
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: resourcesFadeInUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.24s both;
+}
+
+.resources-hero-img-wrapper {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.resources-hero-img {
+  width: 100%;
+  height: auto;
+  max-height: 560px;
+  object-fit: contain;
+  display: block;
+  user-select: none;
+  pointer-events: none;
+  filter: drop-shadow(0 14px 34px rgba(217, 28, 138, 0.08));
+}
+
+@media (min-width: 1024px) {
+  .resources-hero-showcase {
+    max-width: 1020px;
+  }
+
+  .resources-hero-img {
+    max-height: 620px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Reduced Motion Preferences
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .resources-hero-badge,
+  .resources-hero-heading,
+  .resources-hero-description,
+  .resources-hero-showcase {
+    animation: none !important;
+  }
+}
