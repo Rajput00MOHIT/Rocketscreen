@@ -1,0 +1,294 @@
+/* ==========================================================================
+   Integration Categories Section Styles
+   ========================================================================== */
+
+.integration-categories-section {
+  position: relative;
+  width: 100%;
+  background-color: #ffffff;
+  padding-top: 80px;
+  padding-bottom: 120px;
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .integration-categories-section {
+    padding-top: 100px;
+    padding-bottom: 140px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Section Heading
+   -------------------------------------------------------------------------- */
+.integration-categories-heading-wrapper {
+  text-align: center;
+  max-width: 640px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 64px;
+}
+
+@media (min-width: 768px) {
+  .integration-categories-heading-wrapper {
+    margin-bottom: 88px;
+  }
+}
+
+.integration-categories-title {
+  font-size: 32px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #171717;
+  margin: 0;
+}
+
+@media (min-width: 640px) {
+  .integration-categories-title {
+    font-size: 40px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .integration-categories-title {
+    font-size: 44px;
+  }
+}
+
+.integration-categories-title-line {
+  display: block;
+}
+
+/* --------------------------------------------------------------------------
+   Categories Container & Rows List
+   -------------------------------------------------------------------------- */
+.integration-categories-container {
+  max-width: 1040px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+.integration-categories-list {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+@media (min-width: 768px) {
+  .integration-categories-list {
+    gap: 80px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .integration-categories-list {
+    gap: 96px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Category Row (2-Column Alternating Layout)
+   -------------------------------------------------------------------------- */
+.integration-category-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: 36px;
+
+  opacity: 1;
+  transform: translateY(0);
+
+  transition:
+    opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (min-width: 768px) {
+  .integration-category-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 56px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .integration-category-row {
+    gap: 80px;
+  }
+}
+
+/* Order control for alternating layout */
+@media (min-width: 768px) {
+  .integration-category-row.is-content-left .category-text-col {
+    order: 1;
+  }
+  .integration-category-row.is-content-left .category-media-col {
+    order: 2;
+  }
+
+  .integration-category-row.is-content-right .category-media-col {
+    order: 1;
+  }
+  .integration-category-row.is-content-right .category-text-col {
+    order: 2;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Text Column
+   -------------------------------------------------------------------------- */
+.category-text-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+@media (min-width: 768px) {
+  .integration-category-row.is-content-right .category-text-col {
+    padding-left: 20px;
+  }
+  .integration-category-row.is-content-left .category-text-col {
+    padding-right: 20px;
+  }
+}
+
+.category-name {
+  font-size: 26px;
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #171717;
+  margin: 0 0 12px 0;
+}
+
+@media (min-width: 640px) {
+  .category-name {
+    font-size: 28px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .category-name {
+    font-size: 32px;
+  }
+}
+
+.category-description {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #666673;
+  margin: 0 0 24px 0;
+  max-width: 400px;
+}
+
+@media (min-width: 640px) {
+  .category-description {
+    font-size: 16px;
+  }
+}
+
+.category-platforms {
+  font-size: 13.5px;
+  line-height: 1.5;
+  font-weight: 500;
+  color: #71717a;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+@media (min-width: 640px) {
+  .category-platforms {
+    font-size: 14px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Media / Illustration Column & Container
+   -------------------------------------------------------------------------- */
+.category-media-col {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.category-illustration-card {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  height: 280px;
+  background-color: #ffffff;
+  border: 1px solid #f0f0f4;
+  border-radius: 24px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+
+  transition:
+    box-shadow 0.35s ease,
+    border-color 0.35s ease,
+    transform 0.35s ease;
+}
+
+@media (min-width: 640px) {
+  .category-illustration-card {
+    height: 310px;
+    padding: 28px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .category-illustration-card {
+    height: 340px;
+    padding: 32px;
+  }
+}
+
+/* Hover effect on illustration card */
+.category-illustration-card:hover {
+  border-color: #e6e6ed;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.06);
+}
+
+.category-illustration-img {
+  width: auto;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.category-illustration-card:hover .category-illustration-img {
+  transform: scale(1.035);
+}
+
+/* --------------------------------------------------------------------------
+   Scroll Animations
+   -------------------------------------------------------------------------- */
+.integration-category-row.animate-ready {
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+.integration-category-row.animate-ready.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* --------------------------------------------------------------------------
+   Reduced Motion
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .integration-category-row,
+  .category-illustration-card,
+  .category-illustration-img {
+    transition: none !important;
+    transform: none !important;
+  }
+}

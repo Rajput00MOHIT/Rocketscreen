@@ -1,0 +1,97 @@
+/* ==========================================================================
+   Integration Card Styles
+   ========================================================================== */
+
+.integration-card {
+  position: relative;
+  background-color: #f8f9fb;
+  border-radius: 16px;
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  min-height: 180px;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+
+  transition:
+    transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 0.28s ease,
+    border-color 0.28s ease;
+}
+
+@media (min-width: 640px) {
+  .integration-card {
+    min-height: 190px;
+    padding: 34px 30px;
+  }
+}
+
+.integration-card:hover {
+  transform: translateY(-4px);
+  background-color: #f3f4f8;
+  border-color: #ebebef;
+  box-shadow: 0 12px 28px -4px rgba(23, 23, 28, 0.06);
+}
+
+.integration-card:focus-visible {
+  outline: 2px solid #d91c8b;
+  outline-offset: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   Icon Box Container
+   -------------------------------------------------------------------------- */
+.integration-card-icon-box {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background-color: #fdf2f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 32px;
+  flex-shrink: 0;
+
+  transition:
+    background-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.integration-card:hover .integration-card-icon-box {
+  background-color: #fce7f3;
+  transform: scale(1.05);
+}
+
+/* --------------------------------------------------------------------------
+   Integration Card Name
+   -------------------------------------------------------------------------- */
+.integration-card-name {
+  font-size: 19px;
+  line-height: 1.3;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: #171717;
+  margin: 0;
+  text-align: left;
+}
+
+@media (min-width: 640px) {
+  .integration-card-name {
+    font-size: 20px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Reduced Motion
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .integration-card,
+  .integration-card-icon-box {
+    transition: none !important;
+    transform: none !important;
+  }
+}

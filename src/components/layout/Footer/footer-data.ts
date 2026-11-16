@@ -13,8 +13,8 @@ export interface FooterNavGroup {
 
 export const FOOTER_COMPANY_LINKS: readonly FooterLink[] = [
   { label: 'About Us', href: ROUTES.marketing.about },
-  { label: 'Product', href: ROUTES.marketing.features },
-  { label: 'Pricing', href: '#pricing' },
+  { label: 'Product', href: ROUTES.marketing.product },
+  { label: 'Pricing', href: ROUTES.marketing.pricing },
   { label: 'Contact Us', href: ROUTES.marketing.contact },
 ] as const;
 

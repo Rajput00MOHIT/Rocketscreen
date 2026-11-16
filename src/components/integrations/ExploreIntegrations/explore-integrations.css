@@ -1,0 +1,260 @@
+/* ==========================================================================
+   Explore Our Integrations Section Styles
+   ========================================================================== */
+
+.explore-integrations-section {
+  position: relative;
+  width: 100%;
+  background-color: #ffffff;
+  padding: 80px 0 100px;
+}
+
+@media (min-width: 768px) {
+  .explore-integrations-section {
+    padding: 100px 0 120px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .explore-integrations-section {
+    padding: 110px 0 140px;
+  }
+}
+
+.explore-integrations-container {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+@media (min-width: 768px) {
+  .explore-integrations-container {
+    padding: 0 32px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Section Header
+   -------------------------------------------------------------------------- */
+.explore-integrations-header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 36px;
+}
+
+.explore-integrations-title {
+  font-size: 32px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: #171717;
+  margin: 0;
+}
+
+@media (min-width: 640px) {
+  .explore-integrations-title {
+    font-size: 38px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .explore-integrations-title {
+    font-size: 44px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Filter Tabs / Pills
+   -------------------------------------------------------------------------- */
+.explore-integrations-filters {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 52px;
+  list-style: none;
+  padding: 0;
+}
+
+@media (min-width: 768px) {
+  .explore-integrations-filters {
+    gap: 14px;
+    margin-bottom: 60px;
+  }
+}
+
+.explore-integrations-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 24px;
+  border-radius: 9999px;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: #4b5563;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  cursor: pointer;
+  white-space: nowrap;
+  user-select: none;
+
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.15s ease;
+}
+
+.explore-integrations-filter-btn:hover {
+  border-color: #d1d5db;
+  color: #111827;
+  background-color: #f9fafb;
+}
+
+.explore-integrations-filter-btn:focus-visible {
+  outline: 2px solid #d91c8b;
+  outline-offset: 2px;
+}
+
+.explore-integrations-filter-btn.is-active {
+  background-color: #d91c8b;
+  border-color: #d91c8b;
+  color: #ffffff;
+  box-shadow: 0 4px 14px -2px rgba(217, 28, 139, 0.32);
+}
+
+.explore-integrations-filter-btn.is-active:hover {
+  background-color: #c4187c;
+  border-color: #c4187c;
+}
+
+/* --------------------------------------------------------------------------
+   Integrations Grid
+   -------------------------------------------------------------------------- */
+.explore-integrations-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  width: 100%;
+}
+
+@media (min-width: 600px) {
+  .explore-integrations-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .explore-integrations-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Card Transition Wrapper
+   -------------------------------------------------------------------------- */
+.explore-integrations-card-wrapper {
+  animation: exploreCardFadeIn 0.32s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes exploreCardFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Empty State
+   -------------------------------------------------------------------------- */
+.explore-integrations-empty {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-color: #f8f9fb;
+  border: 1px dashed #d1d5db;
+  border-radius: 16px;
+  padding: 64px 24px;
+  margin: 12px 0;
+  animation: exploreCardFadeIn 0.35s ease both;
+}
+
+.explore-integrations-empty-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: #fdf2f8;
+  color: #d91c8b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.explore-integrations-empty-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #171717;
+  margin: 0 0 8px;
+}
+
+.explore-integrations-empty-text {
+  font-size: 15px;
+  color: #6b7280;
+  max-width: 440px;
+  line-height: 1.5;
+  margin: 0 0 24px;
+}
+
+.explore-integrations-empty-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 24px;
+  border-radius: 9999px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #d91c8b;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.explore-integrations-empty-btn:hover {
+  background-color: #c4187c;
+  transform: translateY(-1px);
+}
+
+.explore-integrations-empty-btn:focus-visible {
+  outline: 2px solid #d91c8b;
+  outline-offset: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   Reduced Motion
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .explore-integrations-card-wrapper,
+  .explore-integrations-empty {
+    animation: none !important;
+  }
+
+  .explore-integrations-filter-btn,
+  .explore-integrations-empty-btn {
+    transition: none !important;
+  }
+}
