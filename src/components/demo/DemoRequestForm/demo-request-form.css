@@ -1,0 +1,262 @@
+/* ==========================================================================
+   Demo Request Form Card Styles
+   ========================================================================== */
+
+.demo-form-card {
+  position: relative;
+  width: 100%;
+  max-width: 482px;
+  min-height: 326px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 40px 44px;
+  box-shadow:
+    0 20px 50px -12px rgba(23, 23, 28, 0.08),
+    0 4px 16px -2px rgba(23, 23, 28, 0.04),
+    0 0 0 1px rgba(23, 23, 28, 0.04);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+  animation: demoFadeInUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.25s both;
+}
+
+@media (max-width: 640px) {
+  .demo-form-card {
+    padding: 32px 24px;
+    min-height: auto;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Logo Header
+   -------------------------------------------------------------------------- */
+.demo-form-logo-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.demo-form-logo {
+  display: block;
+  width: 180px;
+  height: auto;
+  max-width: 100%;
+}
+
+/* --------------------------------------------------------------------------
+   Form Fields & Controls
+   -------------------------------------------------------------------------- */
+.demo-form {
+  width: 100%;
+}
+
+.demo-form-field {
+  margin-bottom: 22px;
+}
+
+.demo-form-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: #171717;
+  margin-bottom: 6px;
+  line-height: 1.4;
+}
+
+.demo-form-required {
+  color: #d91c8a;
+  margin-left: 2px;
+}
+
+.demo-form-input {
+  width: 100%;
+  height: 41px;
+  padding: 0 14px;
+  font-size: 14px;
+  color: #171717;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  outline: none;
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.demo-form-input::placeholder {
+  color: #9ca3af;
+}
+
+.demo-form-input:hover:not(:disabled) {
+  border-color: #9ca3af;
+}
+
+.demo-form-input:focus {
+  border-color: #d91c8a;
+  box-shadow: 0 0 0 2px rgba(217, 28, 138, 0.2);
+}
+
+.demo-form-input.has-error {
+  border-color: #ef4444;
+}
+
+.demo-form-input.has-error:focus {
+  border-color: #ef4444;
+  box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.2);
+}
+
+.demo-form-input:disabled {
+  background-color: #f9fafb;
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.demo-form-error {
+  font-size: 12px;
+  color: #ef4444;
+  margin: 6px 0 0;
+  line-height: 1.35;
+}
+
+.demo-form-alert {
+  padding: 10px 14px;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 4px;
+  font-size: 13px;
+  color: #b91c1c;
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+
+/* --------------------------------------------------------------------------
+   Submit Button
+   -------------------------------------------------------------------------- */
+.demo-form-submit-btn {
+  width: 100%;
+  height: 41px;
+  background-color: #d91c8a;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    background-color 0.15s ease,
+    box-shadow 0.15s ease,
+    transform 0.1s ease;
+}
+
+.demo-form-submit-btn:hover:not(:disabled) {
+  background-color: #c3197c;
+  box-shadow: 0 4px 12px rgba(217, 28, 138, 0.28);
+}
+
+.demo-form-submit-btn:focus-visible {
+  outline: 2px solid #d91c8a;
+  outline-offset: 2px;
+}
+
+.demo-form-submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.demo-form-submit-loading {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.demo-form-spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  border-top-color: #ffffff;
+  border-radius: 50%;
+  animation: demoSpin 0.7s linear infinite;
+}
+
+@keyframes demoSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Success Confirmation State
+   -------------------------------------------------------------------------- */
+.demo-form-success {
+  text-align: center;
+  padding: 8px 0;
+}
+
+.demo-form-success-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #ecfdf5;
+  color: #10b981;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.demo-form-success-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #171717;
+  margin: 0 0 8px;
+}
+
+.demo-form-success-text {
+  font-size: 14px;
+  color: #52525b;
+  line-height: 1.5;
+  margin: 0 0 20px;
+}
+
+.demo-form-reset-btn {
+  background: none;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #171717;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.demo-form-reset-btn:hover {
+  background-color: #f9fafb;
+  border-color: #9ca3af;
+}
+
+.demo-form-reset-btn:focus-visible {
+  outline: 2px solid #d91c8a;
+  outline-offset: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   Reduced Motion
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .demo-form-card {
+    animation: none !important;
+  }
+
+  .demo-form-input,
+  .demo-form-submit-btn,
+  .demo-form-reset-btn {
+    transition: none !important;
+  }
+}

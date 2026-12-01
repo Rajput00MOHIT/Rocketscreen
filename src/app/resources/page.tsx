@@ -5,11 +5,7 @@ import {
   ResourceCategories,
   BlogInsights,
 } from '@/components/resources';
-import {
-  GettingStartedSection,
-  BenefitsSection,
-  FAQSection,
-} from '@/components/marketing';
+import { FAQSection } from '@/components/marketing';
 import { AchieveSpacesSection } from '@/features/solutions';
 import { Footer, FixedBottomCTA } from '@/components/layout';
 
@@ -32,13 +28,7 @@ export default function ResourcesPage() {
         {/* Section 3: Blog, Ideas, Insights & Inspiration */}
         <BlogInsights />
 
-        {/* Section 4: Get Started in Four Simple Steps */}
-        <GettingStartedSection />
-
-        {/* Section 5: Discover the Benefits of RocketScreens */}
-        <BenefitsSection />
-
-        {/* Section 6: What Do You Want to Achieve? */}
+        {/* Section 4: What Do You Want to Achieve? */}
         <AchieveSpacesSection />
 
         {/* Section 7 & 8: Everything You Need to Know (FAQ + "Still have question?" CTA) */}

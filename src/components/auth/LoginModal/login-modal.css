@@ -1,0 +1,480 @@
+/* ==========================================================================
+   RocketScreens Login Modal Styles
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Backdrop & Overlay (Blurred Page Background)
+   -------------------------------------------------------------------------- */
+.rs-login-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background-color: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  overflow-y: auto;
+  animation: rsLoginOverlayFade 0.25s ease-out both;
+}
+
+@keyframes rsLoginOverlayFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Centered White Modal Card
+   -------------------------------------------------------------------------- */
+.rs-login-modal {
+  position: relative;
+  width: 100%;
+  max-width: 513px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 44px 56px 40px;
+  box-shadow:
+    0 25px 50px -12px rgba(0, 0, 0, 0.25),
+    0 0 0 1px rgba(0, 0, 0, 0.04);
+  animation: rsLoginModalScale 0.28s cubic-bezier(0.16, 1, 0.3, 1) both;
+  margin: auto;
+}
+
+@keyframes rsLoginModalScale {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@media (max-width: 640px) {
+  .rs-login-modal {
+    padding: 32px 24px 28px;
+    max-width: calc(100% - 24px);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Branding Header
+   -------------------------------------------------------------------------- */
+.rs-login-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.rs-login-logo {
+  display: block;
+  width: 215px;
+  height: auto;
+  max-width: 100%;
+}
+
+/* --------------------------------------------------------------------------
+   Form Fields
+   -------------------------------------------------------------------------- */
+.rs-login-form {
+  width: 100%;
+}
+
+.rs-login-field {
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+.rs-login-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #171717;
+  margin-bottom: 6px;
+  line-height: 1.4;
+}
+
+.rs-login-required {
+  color: #d91c8b;
+  margin-left: 2px;
+}
+
+.rs-login-input-wrapper {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.rs-login-input {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  font-size: 15px;
+  color: #171717;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  outline: none;
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.rs-login-input::placeholder {
+  color: #9ca3af;
+}
+
+.rs-login-input:hover {
+  border-color: #9ca3af;
+}
+
+.rs-login-input:focus {
+  border-color: #d91c8b;
+  box-shadow: 0 0 0 2px rgba(217, 28, 139, 0.2);
+}
+
+.rs-login-input.has-error {
+  border-color: #ef4444;
+}
+
+.rs-login-input.has-error:focus {
+  border-color: #ef4444;
+  box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.2);
+}
+
+.rs-login-password-input {
+  padding-right: 44px;
+}
+
+.rs-login-password-toggle {
+  position: absolute;
+  right: 12px;
+  background: none;
+  border: none;
+  padding: 6px;
+  color: #374151;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: color 0.15s ease;
+}
+
+.rs-login-password-toggle:hover {
+  color: #171717;
+}
+
+.rs-login-password-toggle:focus-visible {
+  outline: 2px solid #d91c8b;
+  outline-offset: 2px;
+}
+
+.rs-login-error {
+  font-size: 12px;
+  color: #ef4444;
+  margin-top: 5px;
+  line-height: 1.3;
+}
+
+.rs-login-alert {
+  padding: 10px 14px;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 4px;
+  font-size: 13px;
+  color: #b91c1c;
+  margin-bottom: 18px;
+  line-height: 1.4;
+}
+
+/* --------------------------------------------------------------------------
+   Remember Me & Forgot Password Row
+   -------------------------------------------------------------------------- */
+.rs-login-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 2px;
+  margin-bottom: 22px;
+}
+
+.rs-login-checkbox-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #374151;
+  font-weight: 400;
+  cursor: pointer;
+  user-select: none;
+}
+
+.rs-login-checkbox {
+  width: 16px;
+  height: 16px;
+  accent-color: #d91c8b;
+  border: 1px solid #d1d5db;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.rs-login-forgot-link {
+  font-size: 14px;
+  font-weight: 500;
+  color: #d91c8b;
+  text-decoration: none;
+  transition: opacity 0.15s ease;
+}
+
+.rs-login-forgot-link:hover {
+  text-decoration: underline;
+  opacity: 0.9;
+}
+
+.rs-login-forgot-link:focus-visible {
+  outline: 2px solid #d91c8b;
+  outline-offset: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   Primary Sign In Button
+   -------------------------------------------------------------------------- */
+.rs-login-submit-btn {
+  width: 100%;
+  height: 48px;
+  background-color: #d91c8b;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+  transition:
+    background-color 0.15s ease,
+    box-shadow 0.15s ease,
+    transform 0.1s ease;
+}
+
+.rs-login-submit-btn:hover {
+  background-color: #c3197c;
+  box-shadow: 0 4px 12px rgba(217, 28, 139, 0.28);
+}
+
+.rs-login-submit-btn:focus-visible {
+  outline: 2px solid #d91c8b;
+  outline-offset: 2px;
+}
+
+.rs-login-submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.rs-login-submit-loading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* --------------------------------------------------------------------------
+   Registration Prompt
+   -------------------------------------------------------------------------- */
+.rs-login-register-prompt {
+  text-align: center;
+  font-size: 14px;
+  color: #4b5563;
+  line-height: 1.4;
+  margin-bottom: 22px;
+}
+
+.rs-login-create-link {
+  color: #2563eb;
+  text-decoration: underline;
+  font-weight: 500;
+  margin-left: 3px;
+  transition: color 0.15s ease;
+}
+
+.rs-login-create-link:hover {
+  color: #1d4ed8;
+}
+
+.rs-login-create-link:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   Divider
+   -------------------------------------------------------------------------- */
+.rs-login-divider {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.rs-login-divider-line {
+  flex: 1;
+  height: 1px;
+  background-color: #e5e7eb;
+}
+
+.rs-login-divider-text {
+  padding: 0 16px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #9ca3af;
+  letter-spacing: 0.05em;
+  user-select: none;
+}
+
+/* --------------------------------------------------------------------------
+   Social Login Buttons
+   -------------------------------------------------------------------------- */
+.rs-login-social-container {
+  width: 100%;
+}
+
+.rs-login-social-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.rs-login-social-btn {
+  width: 100%;
+  height: 50px;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #171717;
+  cursor: pointer;
+  user-select: none;
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.rs-login-social-btn:hover {
+  background-color: #f9fafb;
+  border-color: #9ca3af;
+}
+
+.rs-login-social-btn:focus-visible {
+  outline: 2px solid #d91c8b;
+  outline-offset: 2px;
+}
+
+.rs-login-social-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.rs-login-social-icon {
+  flex-shrink: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Spinner / Loading
+   -------------------------------------------------------------------------- */
+.rs-login-spinner {
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(217, 28, 139, 0.3);
+  border-top-color: #d91c8b;
+  border-radius: 50%;
+  animation: rsLoginSpin 0.7s linear infinite;
+}
+
+.rs-login-submit-btn .rs-login-spinner {
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  border-top-color: #ffffff;
+}
+
+@keyframes rsLoginSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Notification Toast / Message
+   -------------------------------------------------------------------------- */
+.rs-login-toast {
+  position: absolute;
+  top: -48px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  white-space: nowrap;
+  animation: rsLoginToastIn 0.2s ease-out both;
+  z-index: 10;
+}
+
+.rs-login-toast.is-error {
+  background-color: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+}
+
+.rs-login-toast.is-info {
+  background-color: #eff6ff;
+  color: #1e40af;
+  border: 1px solid #bfdbfe;
+}
+
+@keyframes rsLoginToastIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -6px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Reduced Motion
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .rs-login-overlay,
+  .rs-login-modal,
+  .rs-login-toast {
+    animation: none !important;
+  }
+
+  .rs-login-submit-btn,
+  .rs-login-social-btn,
+  .rs-login-input {
+    transition: none !important;
+  }
+}

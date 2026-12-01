@@ -1,0 +1,170 @@
+/* ==========================================================================
+   Book a Demo Hero Section Styles
+   ========================================================================== */
+
+.demo-hero-section {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background-color: #ffffff;
+  padding-top: 48px;
+  padding-bottom: 84px;
+}
+
+@media (min-width: 640px) {
+  .demo-hero-section {
+    padding-top: 64px;
+    padding-bottom: 104px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .demo-hero-section {
+    padding-top: 76px;
+    padding-bottom: 120px;
+  }
+}
+
+/* Soft pink/peach ambient radial glow in the lower portion behind the form */
+.demo-hero-bg-glow {
+  position: absolute;
+  bottom: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 140%;
+  max-width: 1600px;
+  height: 520px;
+  background: radial-gradient(
+    ellipse 65% 60% at 50% 70%,
+    rgba(255, 222, 238, 0.55) 0%,
+    rgba(255, 237, 229, 0.45) 38%,
+    rgba(255, 255, 255, 0) 74%
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+.demo-hero-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+@media (min-width: 640px) {
+  .demo-hero-container {
+    padding: 0 32px;
+  }
+}
+
+.demo-hero-text-group {
+  max-width: 600px;
+  margin: 0 auto 44px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+@media (min-width: 640px) {
+  .demo-hero-text-group {
+    margin-bottom: 52px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Entrance Keyframes
+   -------------------------------------------------------------------------- */
+@keyframes demoFadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Eyebrow Badge: "Book a Demo"
+   -------------------------------------------------------------------------- */
+.demo-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f1f2f4;
+  color: #171717;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  padding: 8px 18px;
+  border-radius: 9999px;
+  letter-spacing: -0.01em;
+  margin-bottom: 18px;
+  box-shadow: 0 1px 2px rgba(23, 23, 28, 0.04);
+  animation: demoFadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* --------------------------------------------------------------------------
+   Headline: "Let's Connect & Get Started"
+   -------------------------------------------------------------------------- */
+.demo-hero-heading {
+  font-size: 36px;
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #171717;
+  margin: 0 0 16px;
+  animation: demoFadeInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.08s both;
+}
+
+@media (min-width: 640px) {
+  .demo-hero-heading {
+    font-size: 46px;
+    line-height: 1.14;
+  }
+}
+
+@media (min-width: 1024px) {
+  .demo-hero-heading {
+    font-size: 52px;
+    line-height: 1.12;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Description
+   -------------------------------------------------------------------------- */
+.demo-hero-description {
+  font-size: 15px;
+  line-height: 1.55;
+  font-weight: 400;
+  color: #666673;
+  margin: 0;
+  max-width: 480px;
+  letter-spacing: -0.01em;
+  animation: demoFadeInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.16s both;
+}
+
+@media (min-width: 640px) {
+  .demo-hero-description {
+    font-size: 16px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Reduced Motion
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .demo-hero-badge,
+  .demo-hero-heading,
+  .demo-hero-description {
+    animation: none !important;
+  }
+}

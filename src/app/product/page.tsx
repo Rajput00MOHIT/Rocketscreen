@@ -9,8 +9,6 @@ import {
   ValueBenefitsSection,
 } from '@/features/product';
 import {
-  GettingStartedSection,
-  BenefitsSection,
   SimplifyManagementSection,
   TestimonialsSection,
   PricingSection,
@@ -34,13 +32,7 @@ export default function ProductPage() {
         {/* Section 2: Product Capabilities */}
         <ProductCapabilitiesSection />
 
-        {/* Section 3: Get Started in Four Simple Steps */}
-        <GettingStartedSection />
-
-        {/* Section 4: Discover the Benefits of RocketScreens */}
-        <BenefitsSection />
-
-        {/* Section 5: Create Channels That Work for You */}
+        {/* Section 3: Create Channels That Work for You */}
         <CreateChannelsSection />
 
         {/* Section 6: Connect the Apps Your Team Already Uses */}

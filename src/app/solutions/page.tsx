@@ -6,7 +6,7 @@ import {
   AchieveSolutionsSection,
   AchieveSpacesSection,
 } from '@/features/solutions';
-import { BenefitsSection, FAQSection } from '@/components/marketing';
+import { FAQSection } from '@/components/marketing';
 import { Footer, FixedBottomCTA } from '@/components/layout';
 
 export const metadata: Metadata = {
@@ -28,10 +28,7 @@ export default function SolutionsPage() {
         {/* Section 3: What Do You Want to Achieve? */}
         <AchieveSolutionsSection />
 
-        {/* Section 4: Discover the Benefits of RocketScreens */}
-        <BenefitsSection />
-
-        {/* Section 5: What Do You Want to Achieve? - Spaces */}
+        {/* Section 4: What Do You Want to Achieve? - Spaces */}
         <AchieveSpacesSection />
 
         {/* Section 6: Everything You Need to Know (FAQ + "Still have question?" CTA) */}

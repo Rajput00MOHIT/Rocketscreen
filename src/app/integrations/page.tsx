@@ -5,11 +5,7 @@ import {
   IntegrationCategories,
   ExploreIntegrations,
 } from '@/components/integrations';
-import {
-  GettingStartedSection,
-  BenefitsSection,
-  FAQSection,
-} from '@/components/marketing';
+import { FAQSection } from '@/components/marketing';
 import { Footer, FixedBottomCTA } from '@/components/layout';
 
 export const metadata: Metadata = {
@@ -26,16 +22,12 @@ export default function IntegrationsPage() {
             1. IntegrationHero
             2. IntegrationCategories (Explore Integrations by Category)
             3. ExploreIntegrations (Search, filter tabs, integration cards)
-            4. GettingStartedSection (Get Started in Four Simple Steps - Reused)
-            5. BenefitsSection (Discover the Benefits of RocketScreens - Reused)
-            6. FAQSection (Everything you need to know + Still have question? CTA - Reused)
-            7. Footer (Global shared footer - Reused)
+            4. FAQSection (Everything you need to know + Still have question? CTA - Reused)
+            5. Footer (Global shared footer - Reused)
         */}
         <IntegrationHero />
         <IntegrationCategories />
         <ExploreIntegrations />
-        <GettingStartedSection />
-        <BenefitsSection />
         <FAQSection />
 
         {/* Global Shared Footer */}

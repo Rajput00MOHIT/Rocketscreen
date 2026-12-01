@@ -4,7 +4,6 @@ import {
   PricingHero,
   PricingPlans,
   BusinessApps,
-  PricingBenefits,
   PricingFAQ,
 } from '@/components/pricing';
 import { Footer, FixedBottomCTA } from '@/components/layout';
@@ -23,13 +22,11 @@ export default function PricingPage() {
             1. PricingHero
             2. PricingPlans
             3. BusinessApps
-            4. PricingBenefits
-            5. PricingFAQ
+            4. PricingFAQ
         */}
         <PricingHero />
         <PricingPlans />
         <BusinessApps />
-        <PricingBenefits />
         <PricingFAQ />
 
         {/* Global Shared Footer */}
