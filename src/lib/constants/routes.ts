@@ -11,6 +11,7 @@ export const ROUTES = {
     integrations: '/integrations',
     pricing: '/pricing',
     resources: '/resources',
+    videoTutorials: '/resources/video-tutorials',
     about: '/about',
     contact: '/contact',
     faq: '/faq',

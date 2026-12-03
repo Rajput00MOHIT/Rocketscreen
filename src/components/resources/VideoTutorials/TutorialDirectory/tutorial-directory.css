@@ -1,0 +1,221 @@
+/* ==========================================================================
+   Video Tutorials Directory Section Styles
+   ========================================================================== */
+
+.vt-directory-section {
+  position: relative;
+  width: 100%;
+  background-color: #ffffff;
+  padding: 64px 0 96px;
+}
+
+@media (min-width: 768px) {
+  .vt-directory-section {
+    padding: 80px 0 112px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .vt-directory-section {
+    padding: 96px 0 128px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Section Heading
+   -------------------------------------------------------------------------- */
+.vt-directory-header {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 32px;
+}
+
+@media (min-width: 768px) {
+  .vt-directory-header {
+    margin-bottom: 36px;
+  }
+}
+
+.vt-directory-heading {
+  font-size: 30px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  color: #171717;
+  margin: 0;
+}
+
+@media (min-width: 640px) {
+  .vt-directory-heading {
+    font-size: 36px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .vt-directory-heading {
+    font-size: 40px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Category Filter Pills
+   -------------------------------------------------------------------------- */
+.vt-filters-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  margin-bottom: 40px;
+}
+
+.vt-filters-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .vt-filters-scroll {
+    margin-bottom: 48px;
+  }
+}
+
+.vt-filters-list {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  width: max-content;
+  margin: 0 auto;
+  padding: 2px 4px;
+}
+
+@media (min-width: 768px) {
+  .vt-filters-list {
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 12px;
+  }
+}
+
+.vt-filter-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 38px;
+  padding: 0 20px;
+  border-radius: 9999px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1;
+  color: #4b5563;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  cursor: pointer;
+  white-space: nowrap;
+  user-select: none;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.vt-filter-pill:hover {
+  border-color: #d1d5db;
+  color: #111827;
+  background-color: #f9fafb;
+}
+
+.vt-filter-pill:focus-visible {
+  outline: 2px solid #d91c8a;
+  outline-offset: 2px;
+}
+
+.vt-filter-pill.is-active {
+  background-color: #d91c8a;
+  border-color: #d91c8a;
+  color: #ffffff;
+}
+
+.vt-filter-pill.is-active:hover {
+  background-color: #c3197c;
+  border-color: #c3197c;
+}
+
+/* --------------------------------------------------------------------------
+   Two-Column Tutorial Grid with Subtle Separators
+   -------------------------------------------------------------------------- */
+.vt-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  width: 100%;
+}
+
+.vt-grid > .vt-card {
+  border-bottom: 1px solid #eaeaef;
+}
+
+@media (min-width: 768px) {
+  .vt-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .vt-grid.has-multiple > .vt-card:nth-child(odd) {
+    border-right: 1px solid #eaeaef;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Empty State
+   -------------------------------------------------------------------------- */
+.vt-empty {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-color: #f8f9fb;
+  border: 1px dashed #d1d5db;
+  border-radius: 12px;
+  padding: 56px 24px;
+  margin: 12px 0;
+}
+
+.vt-empty-title {
+  font-size: 19px;
+  font-weight: 600;
+  color: #171717;
+  margin: 0 0 8px;
+}
+
+.vt-empty-text {
+  font-size: 15px;
+  color: #666673;
+  max-width: 420px;
+  line-height: 1.5;
+  margin: 0 0 22px;
+}
+
+.vt-empty-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 24px;
+  border-radius: 9999px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #d91c8a;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.vt-empty-btn:hover {
+  background-color: #c3197c;
+}
+
+.vt-empty-btn:focus-visible {
+  outline: 2px solid #d91c8a;
+  outline-offset: 2px;
+}

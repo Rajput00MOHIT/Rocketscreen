@@ -1,0 +1,129 @@
+/* ==========================================================================
+   Tutorial Card Styles
+   ========================================================================== */
+
+.vt-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 28px 16px 32px;
+}
+
+@media (min-width: 768px) {
+  .vt-card {
+    padding: 36px 28px 40px;
+  }
+}
+
+.vt-card-trigger {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.vt-card-trigger:focus-visible {
+  outline: 2px solid #d91c8a;
+  outline-offset: 6px;
+  border-radius: 8px;
+}
+
+.vt-card-thumb-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 6px;
+  overflow: hidden;
+  background-color: #f8f9fb;
+  border: 1px solid #f0f0f4;
+  margin-bottom: 20px;
+}
+
+.vt-card-thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.25s ease;
+}
+
+.vt-card-trigger:hover .vt-card-thumb {
+  transform: scale(1.02);
+}
+
+/* Centered Pink-Bordered White Play Button */
+.vt-card-play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 54px;
+  height: 54px;
+  border-radius: 9999px;
+  background-color: #ffffff;
+  border: 2.5px solid #d91c8a;
+  color: #d91c8a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(23, 23, 28, 0.14);
+  transition:
+    transform 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+@media (min-width: 768px) {
+  .vt-card-play-btn {
+    width: 64px;
+    height: 64px;
+    border-width: 3px;
+  }
+}
+
+.vt-card-trigger:hover .vt-card-play-btn {
+  transform: translate(-50%, -50%) scale(1.06);
+  background-color: #fdf2f8;
+}
+
+.vt-card-play-icon {
+  margin-left: 3px;
+  fill: currentColor;
+}
+
+.vt-card-title {
+  font-size: 18px;
+  line-height: 1.35;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: #171717;
+  margin: 0;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .vt-card-title {
+    font-size: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vt-card-thumb,
+  .vt-card-play-btn {
+    transition: none !important;
+  }
+
+  .vt-card-trigger:hover .vt-card-thumb {
+    transform: none !important;
+  }
+
+  .vt-card-trigger:hover .vt-card-play-btn {
+    transform: translate(-50%, -50%) !important;
+  }
+}
