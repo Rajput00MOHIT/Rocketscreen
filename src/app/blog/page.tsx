@@ -1,13 +1,8 @@
 import type { Metadata } from 'next';
 import React from 'react';
-import {
-  BlogHero,
-  BlogListingHeader,
-  BlogGrid,
-  BlogPagination,
-} from '@/components/blog';
+import { BlogHero, BlogListingSection } from '@/components/blog';
 import { Footer, FixedBottomCTA } from '@/components/layout';
-import { BLOG_POSTS } from '@/data/blog/blogData';
+import { BLOG_CATEGORIES, BLOG_POSTS } from '@/data/blog/blogData';
 
 export const metadata: Metadata = {
   title: 'Blog',
@@ -19,11 +14,8 @@ export default function BlogPage() {
   return (
     <div className="flex-1 flex flex-col justify-between">
       <main className="flex-1 flex flex-col" id="main-content">
-        {/* Section placeholders — visual UI will be implemented step-by-step */}
         <BlogHero />
-        <BlogListingHeader />
-        <BlogGrid posts={BLOG_POSTS} />
-        <BlogPagination />
+        <BlogListingSection posts={BLOG_POSTS} categories={BLOG_CATEGORIES} />
 
         {/* Global Shared Footer */}
         <Footer />

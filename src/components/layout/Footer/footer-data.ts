@@ -20,7 +20,7 @@ export const FOOTER_COMPANY_LINKS: readonly FooterLink[] = [
 
 export const FOOTER_RESOURCES_LINKS: readonly FooterLink[] = [
   { label: 'Video Tutorials', href: ROUTES.marketing.videoTutorials },
-  { label: 'Blog', href: ROUTES.marketing.resources },
+  { label: 'Blog', href: ROUTES.marketing.blog },
   { label: 'FAQs', href: '#faq' },
 ] as const;
 

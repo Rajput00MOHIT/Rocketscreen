@@ -1,14 +1,43 @@
+import React from 'react';
 import type { BlogPost } from '@/data/blog/blogData';
+import { BlogCard } from './BlogCard';
 
 export interface BlogGridProps {
-  posts?: BlogPost[];
+  posts: BlogPost[];
+  onResetFilters?: () => void;
   className?: string;
 }
 
-/**
- * Architectural placeholder for the Blog Grid section.
- * Visual UI will be implemented in a subsequent step.
- */
-export function BlogGrid(_props: BlogGridProps) {
-  return null;
+export function BlogGrid({
+  posts,
+  onResetFilters,
+  className = '',
+}: BlogGridProps) {
+  if (posts.length === 0) {
+    return (
+      <div className="blog-empty" role="status">
+        <h3 className="blog-empty-title">No matching articles found</h3>
+        <p className="blog-empty-text">
+          Try adjusting your search keywords or selecting a different category.
+        </p>
+        {onResetFilters && (
+          <button
+            type="button"
+            onClick={onResetFilters}
+            className="blog-empty-btn"
+          >
+            View all articles
+          </button>
+        )}
+      </div>
+    );
+  }
+
+  return (
+    <div className={['blog-grid', className].filter(Boolean).join(' ')}>
+      {posts.map((post) => (
+        <BlogCard key={post.id} post={post} />
+      ))}
+    </div>
+  );
 }
