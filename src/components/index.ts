@@ -5,3 +5,4 @@ export * from './marketing';
 export * from './shared';
 export * from './auth';
 export * from './demo';
+export * from './blog';
