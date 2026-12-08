@@ -10,27 +10,32 @@ const PLATFORM_FEATURES: readonly PlatformFeatureItemData[] = [
   {
     id: 'integrations',
     title: 'Integrations',
-    description: 'Connect the apps and dashboards your business already uses.',
+    description:
+      'Connect applications such as Salesforce, Power BI, Microsoft 365, Google Workspace, and more to bring your business data and information into RocketScreens.',
   },
   {
     id: 'content',
     title: 'Content',
-    description: 'Upload and organize the content you want to display.',
+    description:
+      'Upload, organize, and manage images, PDFs, presentations, videos, and other content you want to display on your screens.',
   },
   {
     id: 'channels',
     title: 'Channels',
-    description: 'Combine apps, dashboards, and content into channels.',
+    description:
+      'Combine multiple apps and content items into channels to create playlists for your screens.',
   },
   {
     id: 'players',
     title: 'Players',
-    description: 'Connect, monitor, and manage your screens from one place.',
+    description:
+      'Connect your screens through players, assign channels, and manage your digital signage devices from one centralized platform.',
   },
   {
     id: 'scheduling',
     title: 'Scheduling',
-    description: 'Schedule what appears on each screen and when.',
+    description:
+      'Schedule channels and content to appear on your screens at specific times and days.',
   },
 ] as const;
 

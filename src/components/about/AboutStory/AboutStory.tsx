@@ -67,22 +67,24 @@ export function AboutStory({ className = '' }: AboutStoryProps) {
           {/* Left Column: Narrative */}
           <div className={`about-story-text-col ${isVisible ? 'is-visible' : ''}`}>
             <p className="about-story-paragraph">
-              As businesses grow, sharing the right information across multiple screens
-              can become complicated. Disconnected tools, manual updates, and scattered
-              content make communication harder than it needs to be.
+              As businesses grow, keeping information consistent and accessible across
+              multiple screens can become challenging. Disconnected tools, manual updates,
+              and scattered content make it harder to share the right information with the
+              right people.
             </p>
 
             <h3 className="about-story-subheading">
               <span className="about-story-subheading-line">
-                That&apos;s where RocketScreens
+                That&apos;s Where RocketScreens Comes In
               </span>{' '}
-              <span className="about-story-subheading-line">comes in</span>
+
             </h3>
 
             <p className="about-story-paragraph">
-              We bring content, applications, and digital displays together in one
-              centralized platform, helping businesses create, organize, schedule, and
-              manage screen experiences more easily.
+              RocketScreens brings business applications, content, and digital displays
+              together in one centralized platform. Connect the tools you already use,
+              organize content into channels, schedule what appears on your screens, and
+              manage your displays from one place.
             </p>
 
             <div className="about-story-accent-line" aria-hidden="true" />

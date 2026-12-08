@@ -14,18 +14,20 @@ export function HeroContent() {
 
       {/* 2. Main Display Headline */}
       <h1 className="hero-title">
-        <span>Turn any screen into a live</span>
+        <span>Digital signage software that brings your business</span>
         <span className="hero-title-line2">
           <FloatingChartElement />
-          <span>business dashboard</span>
+          <span>screens to life.</span>
           <FloatingBrowserElement />
         </span>
       </h1>
 
       {/* 3. Supporting Description Paragraph */}
       <p className="hero-description">
-        Connect the tools your team already uses and display the information that
-        matters where people can see it.
+        Connect your applications, dashboards, websites, and other content to
+        screens across your organization. Get started quickly with 120+
+        integrations, no dedicated signage hardware, and custom solutions built
+        around your needs.
       </p>
     </div>
   );

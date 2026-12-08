@@ -1,0 +1,413 @@
+/* ==========================================================================
+   Support Portal — Section 01: Hero & Knowledge Base Search Styles
+   ========================================================================== */
+
+.support-hero-section {
+  position: relative;
+  width: 100%;
+  background-color: #ffffff;
+  padding-top: 48px;
+  padding-bottom: 32px;
+  overflow: hidden;
+}
+
+@media (min-width: 640px) {
+  .support-hero-section {
+    padding-top: 64px;
+    padding-bottom: 40px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .support-hero-section {
+    padding-top: 76px;
+    padding-bottom: 48px;
+  }
+}
+
+.support-hero-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.support-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f1f2f4;
+  color: #171717;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  padding: 8px 18px;
+  border-radius: 9999px;
+  letter-spacing: -0.01em;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 2px rgba(23, 23, 28, 0.04);
+}
+
+@media (min-width: 640px) {
+  .support-hero-badge {
+    padding: 9px 20px;
+    margin-bottom: 22px;
+  }
+}
+
+.support-hero-heading {
+  font-size: 34px;
+  line-height: 1.14;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #171717;
+  margin: 0 0 16px;
+  max-width: 720px;
+}
+
+@media (min-width: 640px) {
+  .support-hero-heading {
+    font-size: 46px;
+    line-height: 1.12;
+    margin-bottom: 18px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .support-hero-heading {
+    font-size: 56px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+  }
+
+  .support-hero-heading-line {
+    display: block;
+  }
+}
+
+.support-hero-description {
+  font-size: 15px;
+  line-height: 1.55;
+  font-weight: 400;
+  color: #666673;
+  margin: 0;
+  max-width: 620px;
+  letter-spacing: -0.01em;
+}
+
+@media (min-width: 640px) {
+  .support-hero-description {
+    font-size: 16px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Knowledge Base Search Panel Section & Soft Ambient Glow
+   -------------------------------------------------------------------------- */
+.support-search-section {
+  position: relative;
+  width: 100%;
+  background-color: #ffffff;
+  padding-top: 8px;
+  padding-bottom: 112px;
+  overflow: hidden;
+}
+
+@media (min-width: 640px) {
+  .support-search-section {
+    padding-top: 12px;
+    padding-bottom: 140px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .support-search-section {
+    padding-top: 16px;
+    padding-bottom: 170px;
+  }
+}
+
+.support-search-bg-glow {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 46% 58% at 24% 84%,
+      rgba(255, 224, 212, 0.42) 0%,
+      rgba(255, 255, 255, 0) 72%),
+    radial-gradient(ellipse 52% 62% at 68% 82%,
+      rgba(255, 216, 240, 0.5) 0%,
+      rgba(255, 255, 255, 0) 74%),
+    linear-gradient(180deg,
+      rgba(255, 255, 255, 1) 0%,
+      rgba(255, 247, 251, 0.55) 65%,
+      rgba(255, 240, 248, 0.72) 100%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.support-search-stage {
+  position: relative;
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  z-index: 1;
+}
+
+/* White Search Card */
+.support-search-card {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 48px 24px 64px;
+}
+
+@media (min-width: 640px) {
+  .support-search-card {
+    padding: 72px 44px 80px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .support-search-card {
+    padding: 88px 64px 96px;
+  }
+}
+
+/* Search Form & Input (above decorative layers) */
+.support-search-form {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.support-search-input-wrap {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.support-search-input {
+  width: 100%;
+  height: 52px;
+  padding: 0 60px 0 22px;
+  border-radius: 9999px;
+  border: 1px solid #e5e7eb;
+  background-color: #ffffff;
+  font-size: 14.5px;
+  color: #171717;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+@media (min-width: 640px) {
+  .support-search-input {
+    height: 58px;
+    padding: 0 68px 0 26px;
+    font-size: 15px;
+  }
+}
+
+.support-search-input::placeholder {
+  color: #6b7280;
+}
+
+.support-search-input:focus {
+  border-color: #d91c8a;
+  box-shadow: 0 0 0 3px rgba(217, 28, 138, 0.12);
+}
+
+.support-search-submit-btn {
+  position: absolute;
+  right: 7px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 38px;
+  height: 38px;
+  border-radius: 9999px;
+  border: none;
+  background-color: #d91c8a;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+@media (min-width: 640px) {
+  .support-search-submit-btn {
+    right: 8px;
+    width: 42px;
+    height: 42px;
+  }
+}
+
+.support-search-submit-btn:hover {
+  background-color: #c3197c;
+}
+
+.support-search-submit-btn:focus-visible {
+  outline: 2px solid #d91c8a;
+  outline-offset: 2px;
+}
+
+/* Suggested Keywords Row */
+.support-suggestions {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  max-width: 720px;
+  margin: 16px auto 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+@media (min-width: 640px) {
+  .support-suggestions {
+    margin-top: 18px;
+    gap: 10px;
+  }
+}
+
+.support-suggestion-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px 14px;
+  border-radius: 9999px;
+  border: none;
+  background-color: #f3f4f6;
+  color: #171717;
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+@media (min-width: 640px) {
+  .support-suggestion-chip {
+    padding: 8px 16px;
+    font-size: 13px;
+  }
+}
+
+.support-suggestion-chip:hover {
+  background-color: #e5e7eb;
+}
+
+.support-suggestion-chip.is-selected {
+  background-color: #fcecf4;
+  color: #d91c8a;
+}
+
+.support-suggestion-chip:focus-visible {
+  outline: 2px solid #d91c8a;
+  outline-offset: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   Decorative Space Illustrations (Behind Interactive Controls)
+   -------------------------------------------------------------------------- */
+.support-planet-wrap {
+  position: absolute;
+  top: -18px;
+  right: 4px;
+  width: 96px;
+  z-index: 2;
+  pointer-events: none;
+  user-select: none;
+}
+
+@media (min-width: 640px) {
+  .support-planet-wrap {
+    top: -22px;
+    right: 16px;
+    width: 138px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .support-planet-wrap {
+    top: 38px;
+    right: 112px;
+    width: 176px;
+  }
+}
+
+.support-planet-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.support-flight-path {
+  position: absolute;
+  bottom: -64px;
+  left: 56px;
+  width: 160px;
+  height: 76px;
+  z-index: 1;
+  pointer-events: none;
+}
+
+@media (min-width: 640px) {
+  .support-flight-path {
+    bottom: -78px;
+    left: 72px;
+    width: 220px;
+    height: 92px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .support-flight-path {
+    bottom: -86px;
+    left: 92px;
+    width: 260px;
+    height: 104px;
+  }
+}
+
+.support-astronaut-wrap {
+  position: absolute;
+  bottom: -82px;
+  left: -4px;
+  width: 112px;
+  z-index: 3;
+  pointer-events: none;
+  user-select: none;
+}
+
+@media (min-width: 640px) {
+  .support-astronaut-wrap {
+    bottom: -102px;
+    left: -10px;
+    width: 146px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .support-astronaut-wrap {
+    bottom: -118px;
+    left: -24px;
+    width: 176px;
+  }
+}
+
+.support-astronaut-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}

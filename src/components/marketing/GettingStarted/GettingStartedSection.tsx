@@ -23,29 +23,33 @@ export interface StepItemData {
 const STEPS_DATA: StepItemData[] = [
   {
     stepNumber: 1,
-    title: 'Connect Your Apps',
-    description: 'Connect the business tools and platforms you already use.',
+    title: 'Connect Your Apps & Content',
+    description:
+      'Connect applications such as Microsoft 365, Google Workspace, and Salesforce, or upload static content like images and PDFs.',
     icon: <StepConnectAppsIcon />,
     delayMs: 100,
   },
   {
     stepNumber: 2,
-    title: 'Build Your Channel',
-    description: 'Choose the information you want to display and create your channel.',
+    title: 'Create Your Channel',
+    description:
+      'Combine multiple apps into a channel and arrange them into a playlist. Decide what your screens should display and in what order.',
     icon: <StepBuildChannelIcon />,
     delayMs: 200,
   },
   {
     stepNumber: 3,
-    title: 'Connect Your Screens',
-    description: 'Connect your screens or players and assign your channel.',
+    title: 'Connect Your Player',
+    description:
+      'Set up your player and assign your channel to your screens.',
     icon: <StepConnectScreensIcon />,
     delayMs: 300,
   },
   {
     stepNumber: 4,
     title: 'Go Live',
-    description: 'Publish your channel and keep your information updated across screens.',
+    description:
+      'Publish your content to your screens and keep your displays updated across your organization.',
     icon: <StepGoLiveIcon />,
     delayMs: 400,
   },
@@ -139,8 +143,8 @@ export function GettingStartedSection() {
         {/* Section Heading */}
         <div className={`gs-heading-wrapper ${isVisible ? 'is-visible' : ''}`}>
           <h2 className="gs-heading-title">
-            <span className="gs-heading-line">Get Started in Four</span>
-            <span className="gs-heading-line">Simple Steps</span>
+            <span className="gs-heading-line">Get Your Content on</span>
+            <span className="gs-heading-line">Screens in 3 Simple Steps</span>
           </h2>
         </div>
 

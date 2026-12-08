@@ -49,7 +49,7 @@ export const VALUE_BENEFITS_DATA: readonly ValueBenefitItem[] = [
     icon: <ChoosePlayersIcon size={26} />,
     titleLine1: 'Choose players',
     titleLine2: 'and content.',
-    text: 'Choose players and content.',
+    text: 'Choose players and Apps.',
     delayMs: 360,
   },
 ] as const;
@@ -64,7 +64,7 @@ export interface ValueBenefitsSectionProps {
 export function ValueBenefitsSection({
   badge = 'Benefits',
   heading = 'Get More Value from Your Digital Displays',
-  description = 'Make your screen network easier to manage while creating more useful and engaging experiences for your audience.',
+  description = 'Make your screens more useful with connected business applications, custom content, and flexible scheduling. Bring important information, dashboards, and updates together to create more engaging and informative screen experiences.',
   items = VALUE_BENEFITS_DATA,
 }: ValueBenefitsSectionProps) {
   const [isVisible, setIsVisible] = useState(false);

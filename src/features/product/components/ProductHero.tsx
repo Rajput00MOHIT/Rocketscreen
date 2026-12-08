@@ -19,9 +19,9 @@ export interface ProductHeroProps {
 
 export function ProductHero({
   badgeText = 'One Central Platform',
-  headingLine1 = 'Your Screens. Your',
-  headingLine2 = 'Content. All in One Place.',
-  description = 'Upload your content, connect your favorite apps, build channels, and manage your digital displays with RocketScreens.',
+  headingLine1 = 'Your Screens. Your Content.',
+  headingLine2 = 'One Powerful Digital Signage Platform.',
+  description = 'Bring your content and business applications together with RocketScreens. Connect your favorite apps, upload images, videos, PDFs, and other content, organize everything into channels, and manage your digital displays from one centralized platform.',
 }: ProductHeroProps) {
   const [isVisible, setIsVisible] = useState(false);
   const heroRef = useRef<HTMLElement>(null);

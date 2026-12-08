@@ -9,7 +9,7 @@ export function HeroAnimationCard({ className = '' }: HeroAnimationCardProps) {
   return (
     <div className={`hero-card-viewport ${className}`}>
       <video
-        src="/videos/rocketscreens-logo.mp4"
+        src="/videos/rocketscreen .mp4"
         autoPlay
         loop
         muted

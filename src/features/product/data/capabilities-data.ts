@@ -20,9 +20,9 @@ export const PRODUCT_CAPABILITIES: readonly ProductCapabilityItem[] = [
   {
     id: 'integrations',
     category: 'Integrations',
-    heading: 'Connect Your Favorite Tools',
+    heading: 'Connect the Tools Your Business Already Uses',
     description:
-      'Bring your business tools together and display important data from connected platforms on your screens.',
+      'Connect applications such as Salesforce, Power BI, Google Workspace, Microsoft 365, and more. Bring data and information from your existing business tools into RocketScreens and display it on your screens.',
     image: connectFavToolImg,
     imageAlt:
       'RocketScreens workspace integrations panel showing connected tools including Google, Jira, and Salesforce with connect status indicators',
@@ -31,9 +31,9 @@ export const PRODUCT_CAPABILITIES: readonly ProductCapabilityItem[] = [
   {
     id: 'content',
     category: 'Apps',
-    heading: 'All Your Content in One Place',
+    heading: 'Manage Content for Your Screens',
     description:
-      'Access 150+ apps for dashboards, social feeds, videos, reports, and business updates.',
+      'Access 120+ apps for dashboards, reports, social media, videos, websites, and business updates. Create display-ready content using your connected applications or uploaded media.',
     image: allInOnePlaceImg,
     imageAlt:
       'RocketScreens apps and content library showing folders, media cards, and content organization toolbar',
@@ -42,9 +42,9 @@ export const PRODUCT_CAPABILITIES: readonly ProductCapabilityItem[] = [
   {
     id: 'channels',
     category: 'Channels',
-    heading: 'Create Channels Your Way',
+    heading: 'Organize Your Content Into Channels',
     description:
-      'Combine apps, images, videos, and presentations into playlists ready to display on your screens.',
+      'Combine multiple apps, images, videos, presentations, and other content into channels. Arrange them into playlists and decide what appears on your screens and in what order.',
     image: createChanelWayImg,
     imageAlt:
       'RocketScreens channel builder showing channels list, playlist items, and presentation layout options',
@@ -53,9 +53,9 @@ export const PRODUCT_CAPABILITIES: readonly ProductCapabilityItem[] = [
   {
     id: 'players',
     category: 'Players',
-    heading: 'Manage Every Screen',
+    heading: 'Connect and Manage Your Screens From Anywhere',
     description:
-      'Connect, monitor, manage, and edit players to display the right content whenever you need it.',
+      'Connect your physical, desktop, and web players, assign channels, and manage your digital signage displays from one centralized platform.',
     image: manageAllScreenImg,
     imageAlt:
       'RocketScreens player and display management interface with player registration and device controls',
@@ -63,10 +63,10 @@ export const PRODUCT_CAPABILITIES: readonly ProductCapabilityItem[] = [
   },
   {
     id: 'scheduling',
-    category: 'Schedules',
-    heading: 'Show Content at the Right Time',
+    category: 'Scheduling',
+    heading: 'Automate What Appears on Your Screens',
     description:
-      'Schedule channels to play at specific times and keep your screens organized automatically.',
+      "Schedule channels to play on specific days and times. Plan your content in advance and automatically display the right information when it's needed.",
     image: showScreenAtATimeImg,
     imageAlt:
       'RocketScreens scheduling interface for planning timetable and automated dayparting for digital signage',

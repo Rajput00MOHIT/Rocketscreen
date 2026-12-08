@@ -50,8 +50,8 @@ export function ProblemSolutionSection() {
         {/* Section Heading */}
         <div className={`ps-heading-wrapper ${isVisible ? 'is-visible' : ''}`}>
           <h2 className="ps-heading-title">
-            <span className="ps-heading-line">Turn Scattered Information</span>
-            <span className="ps-heading-line">Into One Clear View</span>
+            <span className="ps-heading-line">Bring Your Business Information Together</span>
+            <span className="ps-heading-line">on One Platform</span>
           </h2>
         </div>
 
@@ -67,9 +67,10 @@ export function ProblemSolutionSection() {
               <>
                 Important information is{' '}
                 <span className="ps-text-emphasized">
-                  scattered across apps, dashboards, and reports,
+                  spread across different apps, dashboards, websites, and reports.
                 </span>{' '}
-                making it harder for teams to stay informed and aligned.
+                Teams waste time switching between tools, searching for updates,
+                and trying to stay informed.
               </>
             }
           />
@@ -83,10 +84,12 @@ export function ProblemSolutionSection() {
             description={
               <>
                 <span className="ps-text-emphasized">
-                  RocketScreens connects
+                  RocketScreens brings
                 </span>{' '}
-                your tools and brings the right information together on your
-                screens, keeping teams informed and focused.
+                your business content together on your screens. Display
+                dashboards, reports, websites, and updates through 120+
+                integrations, with custom features and integrations built around
+                your needs.
               </>
             }
           />

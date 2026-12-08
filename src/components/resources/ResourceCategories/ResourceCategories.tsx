@@ -2,6 +2,7 @@
 
 import React, { useEffect, useRef, useState } from 'react';
 import { Container } from '@/components/ui';
+import { ROUTES } from '@/lib/constants/routes';
 import { CategoryCard, CategoryCardProps } from './CategoryCard';
 import videoImg from '@/assets/resources/images/section 2/video.png';
 import knlgImg from '@/assets/resources/images/section 2/knlg.png';
@@ -29,25 +30,25 @@ const DEFAULT_CATEGORY_ITEMS: CategoryItemConfig[] = [
     title: 'Video Tutorials',
     description: 'Learn through quick, practical walkthroughs.',
     ctaText: 'Watch Videos',
-    ctaHref: '#video-tutorials',
+    ctaHref: ROUTES.marketing.videoTutorials,
     imageSrc: videoImg,
     imageAlt: '3D pink video camera illustration on circular pedestal',
   },
   {
     id: 'knowledge-base',
     title: 'Knowledge Base',
-    description: 'Keep employees informed with announcements, calendars, and team updates.',
+    description: 'Find helpful guides, answers, and step-by-step instructions.',
     ctaText: 'Browse Guides',
-    ctaHref: '#knowledge-base',
+    ctaHref: ROUTES.marketing.support,
     imageSrc: knlgImg,
     imageAlt: '3D pink document and reporting chart illustration on circular pedestal',
   },
   {
     id: 'blog-insights',
-    title: 'Blog & Insights',
-    description: 'Present promotions, branded content, videos, and social feeds.',
+    title: 'Blogs & Insights',
+    description: 'Explore industry insights, product updates, and digital signage ideas.',
     ctaText: 'Read Articles',
-    ctaHref: '#blog-insights',
+    ctaHref: ROUTES.marketing.blog,
     imageSrc: blogImg,
     imageAlt: '3D pink connected modular frames and spheres illustration',
   },

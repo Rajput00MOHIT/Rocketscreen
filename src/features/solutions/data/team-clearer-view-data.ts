@@ -1,9 +1,9 @@
 import { StaticImageData } from 'next/image';
-import salesImg from '@/assets/Solution/sales-laptop-chart.png';
-import itImg from '@/assets/power every section/Desktop player.png';
-import marketingImg from '@/assets/connect app integration card image.png';
-import operationsImg from '@/assets/Benefits/Scheduling calendar illustration.png';
-import customerServiceImg from '@/assets/Digital display section/Connect your fav. tool.png';
+import salesImg from '@/assets/Team Clealer section/Sales.png';
+import itImg from '@/assets/Team Clealer section/IT.png';
+import marketingImg from '@/assets/Team Clealer section/Marketing.png';
+import operationsImg from '@/assets/Team Clealer section/Operations.png';
+import customerServiceImg from '@/assets/Team Clealer section/Customer service.png';
 
 export interface DepartmentItem {
   id: string;

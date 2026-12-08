@@ -1,7 +1,8 @@
 import React from 'react';
 import Image, { StaticImageData } from 'next/image';
-import mockupsImg from '@/assets/mockups.png';
-import dashboardTabletImg from '@/assets/Players/Dashboard tablet mockup.png';
+import physicalImg from '@/assets/digital singnage /physical.png';
+import desktopImg from '@/assets/digital singnage /desktop.png';
+import webImg from '@/assets/digital singnage /Web.png';
 import bgDottedImg from '@/assets/bg.png';
 import { PlayerTypeId } from './PlayerConnectionDiagram';
 
@@ -10,17 +11,20 @@ export interface PlayerPreviewPanelProps {
   isVisible?: boolean;
 }
 
-const PLAYER_PREVIEWS: Record<PlayerTypeId, { image: StaticImageData; alt: string }> = {
+const PLAYER_PREVIEWS: Record<
+  PlayerTypeId,
+  { image: StaticImageData; alt: string }
+> = {
   android: {
-    image: mockupsImg,
-    alt: 'RocketScreens running on Android player tablet device',
+    image: physicalImg,
+    alt: 'RocketScreens running on Physical player hardware and display',
   },
   desktop: {
-    image: dashboardTabletImg,
+    image: desktopImg,
     alt: 'RocketScreens running on Desktop player display',
   },
   web: {
-    image: mockupsImg,
+    image: webImg,
     alt: 'RocketScreens running on Web player browser interface',
   },
 };
@@ -55,6 +59,7 @@ export function PlayerPreviewPanel({
           src={currentPreview.image}
           alt={currentPreview.alt}
           priority
+          sizes="(max-width: 640px) 92vw, (max-width: 1024px) 84vw, 900px"
           className="pt-mockup-img"
         />
       </div>

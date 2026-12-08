@@ -195,29 +195,10 @@
   }
 }
 
-.hero-mini-dots {
-  display: flex;
-  align-items: center;
-  gap: 3px;
-}
 
-.hero-mini-dot {
-  width: 4px;
-  height: 4px;
-  border-radius: 9999px;
-}
 
-.hero-mini-dot-red {
-  background-color: #ff5f56;
-}
 
-.hero-mini-dot-yellow {
-  background-color: #ffbd2e;
-}
 
-.hero-mini-dot-green {
-  background-color: #27c93f;
-}
 
 .hero-mini-wireframe {
   flex: 1;
@@ -265,7 +246,7 @@
 .hero-showcase-container {
   width: 100%;
   max-width: 1180px;
-  margin-top: 56px;
+
   margin-left: auto;
   margin-right: auto;
   padding-left: 12px;
@@ -280,19 +261,16 @@
 
 /* Outer Translucent Glass Frame */
 .hero-outer-frame {
-  border-radius: 32px;
-  border: 2px solid rgba(255, 255, 255, 0.9);
+
+  border: 22px solid rgba(23, 0, 0, 0.9);
   background-color: rgba(255, 255, 255, 0.45);
   box-shadow: 0 25px 60px -15px rgba(23, 23, 28, 0.12);
   backdrop-filter: blur(8px);
-  padding: 16px;
+
 }
 
 @media (min-width: 640px) {
-  .hero-outer-frame {
-    border-radius: 38px;
-    padding: 24px;
-  }
+  .hero-outer-frame {}
 }
 
 /* Inner White Browser Window */
@@ -300,8 +278,8 @@
   position: relative;
   width: 100%;
   background-color: #ffffff;
-  border-radius: 20px;
-  border: 1px solid rgba(227, 227, 232, 0.85);
+
+
   box-shadow: 0 4px 12px rgba(23, 23, 28, 0.04);
   overflow: hidden;
   display: flex;
@@ -311,15 +289,11 @@
 }
 
 @media (min-width: 640px) {
-  .hero-browser-window {
-    border-radius: 26px;
-  }
+  .hero-browser-window {}
 }
 
 @media (min-width: 1024px) {
-  .hero-browser-window {
-    border-radius: 28px;
-  }
+  .hero-browser-window {}
 }
 
 /* Video Card Viewport */
@@ -338,5 +312,5 @@
   height: 100%;
   object-fit: cover;
   display: block;
-  border-radius: inherit;
+
 }

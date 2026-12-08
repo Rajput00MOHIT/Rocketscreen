@@ -16,7 +16,7 @@ export function AboutHero({
   badgeText = 'About us',
   headingLine1 = 'Making Every Screen',
   headingLine2 = 'More Meaningful.',
-  description = 'We believe screens should connect people, simplify communication, and bring ideas to life.',
+  description = 'We believe screens can do more than display content. They can connect people, simplify communication, bring important information into view, and turn everyday displays into meaningful experiences.',
   className = '',
 }: AboutHeroProps) {
   return (

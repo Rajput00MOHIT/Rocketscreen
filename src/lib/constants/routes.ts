@@ -13,6 +13,7 @@ export const ROUTES = {
     resources: '/resources',
     videoTutorials: '/resources/video-tutorials',
     blog: '/blog',
+    support: '/support',
     about: '/about',
     contact: '/contact',
     faq: '/faq',

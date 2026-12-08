@@ -175,7 +175,7 @@
 .blog-hero-img {
   width: 100%;
   height: auto;
-  max-width: 560px;
+  max-width: 640px;
   display: block;
   object-fit: contain;
   filter: drop-shadow(0 20px 38px rgba(23, 23, 28, 0.08));

@@ -23,7 +23,7 @@ const PRODUCT_PLAYERS: readonly ProductPlayerCardItem[] = [
     id: 'physical-player',
     title: 'Physical Player',
     description:
-      'Connect compatible hardware to a display and deliver digital signage content.',
+      'Run RocketScreens on Fire TV, Android, and other supported physical player devices. Connect your device to a display and start showing your content.',
     image: physicalPlayerImg,
     imageAlt: 'Physical digital-signage media player connected to display hardware',
     delayMs: 100,
@@ -31,16 +31,17 @@ const PRODUCT_PLAYERS: readonly ProductPlayerCardItem[] = [
   {
     id: 'desktop-player',
     title: 'Desktop Player',
-    description: 'Use a supported desktop environment to display your content.',
+    description:
+      'Turn an existing desktop computer or laptop into a digital signage player and display your content on connected screens.',
     image: desktopPlayerImg,
     imageAlt: 'Desktop monitor displaying the RocketScreens dashboard',
     delayMs: 200,
   },
   {
     id: 'webtv-player',
-    title: 'WebTV Player',
+    title: 'Web Player',
     description:
-      'Display content through a compatible web-based viewing environment.',
+      'Run RocketScreens directly through a supported web browser and display your content without requiring a dedicated physical signage player.',
     image: webTvImg,
     imageAlt: 'WebTV interface with multiple digital signage content panels and media layouts',
     delayMs: 300,

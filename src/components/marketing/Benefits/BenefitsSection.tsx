@@ -23,7 +23,7 @@ const BENEFITS_DATA: BenefitItemData[] = [
     id: 'centralized-management',
     title: 'Centralized Management',
     description:
-      'Manage content, screens, players, and schedules from one platform.',
+      'Manage your screens, players, content, and display schedules from one centralized digital signage platform.',
     imageSrc: centralizedMgmtImg,
     delayMs: 100,
   },
@@ -31,7 +31,7 @@ const BENEFITS_DATA: BenefitItemData[] = [
     id: 'connected-content',
     title: 'Connected Content',
     description:
-      'Bring data and content from the tools you already use directly to your screens.',
+      'Connect 120+ applications and bring dashboards, reports, websites, and other business content directly to your screens.',
     imageSrc: connectedContentImg,
     delayMs: 200,
   },
@@ -39,14 +39,15 @@ const BENEFITS_DATA: BenefitItemData[] = [
     id: 'easy-to-scale',
     title: 'Easy to Scale',
     description:
-      'Manage multiple screens and locations without the complexity.',
+      'Manage multiple screens, players, and locations from one platform as your digital signage network grows.',
     imageSrc: easyToScaleImg,
     delayMs: 300,
   },
   {
     id: 'always-up-to-date',
-    title: 'Always Up to Date',
-    description: 'Schedule and update your displays whenever you need.',
+    title: 'Flexible Scheduling',
+    description:
+      'Schedule content and update your displays whenever needed, so the right information appears on the right screens.',
     imageSrc: alwaysUpToDateImg,
     delayMs: 400,
   },
@@ -112,8 +113,8 @@ export function BenefitsSection({ className = '' }: BenefitsSectionProps = {}) {
         {/* Section Heading */}
         <div className={`benefits-heading-wrapper ${isVisible ? 'is-visible' : ''}`}>
           <h2 className="benefits-heading-title">
-            <span className="benefits-heading-line">Discover the Benefits of</span>
-            <span className="benefits-heading-line">RocketScreens</span>
+            <span className="benefits-heading-line">Everything You Need to</span>
+            <span className="benefits-heading-line">Manage Your Digital Signage</span>
           </h2>
         </div>
 

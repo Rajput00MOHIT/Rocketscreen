@@ -155,7 +155,7 @@
 }
 
 .ps-card-description {
-  font-size: 20px;
+  font-size: 16px;
   line-height: 1.55;
   color: #666673;
   margin: 0;
@@ -164,7 +164,7 @@
 
 @media (min-width: 640px) {
   .ps-card-description {
-    font-size: 32px;
+    font-size: 26px;
   }
 }
 

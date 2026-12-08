@@ -169,7 +169,7 @@
 .solutions-hero-showcase {
   position: relative;
   width: 100%;
-  max-width: 980px;
+  max-width: 920px;
   margin: 0 auto;
   display: flex;
   align-items: center;
@@ -188,7 +188,7 @@
 .solutions-hero-img {
   width: 100%;
   height: auto;
-  max-height: 540px;
+  max-height: 460px;
   object-fit: contain;
   display: block;
   user-select: none;
@@ -198,11 +198,11 @@
 
 @media (min-width: 1024px) {
   .solutions-hero-showcase {
-    max-width: 1020px;
+    max-width: 940px;
   }
 
   .solutions-hero-img {
-    max-height: 580px;
+    max-height: 500px;
   }
 }
 

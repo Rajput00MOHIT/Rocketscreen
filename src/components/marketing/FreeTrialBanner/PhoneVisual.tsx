@@ -1,6 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
-import mobileMockup from '@/assets/mobile mockup.png';
+import mobileMockup from '@/assets/system mockup.png';
 
 export function PhoneVisual() {
   return (

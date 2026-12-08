@@ -18,21 +18,21 @@ export interface PlayerTypeItemData {
 const PLAYER_TYPES: readonly PlayerTypeItemData[] = [
   {
     id: 'android',
-    title: 'Android Player',
+    title: 'Physical Player',
     description:
-      'Connect your Android player and start displaying content on your screens with ease.',
+      'Run RocketScreens on Fire TV, Android, and other supported physical player devices to display your content on connected screens.',
   },
   {
     id: 'desktop',
     title: 'Desktop Player',
     description:
-      'Turn your existing desktop or computer into a powerful digital signage player.',
+      'Turn an existing desktop computer or laptop into a digital signage player and display your content on connected screens.',
   },
   {
     id: 'web',
     title: 'Web Player',
     description:
-      'No dedicated hardware needed. Run your content from a supported web browser.',
+      'Display your content directly through a supported web browser, without requiring a dedicated physical signage player.',
   },
 ] as const;
 
@@ -100,8 +100,8 @@ export function PlayerTypesSection() {
         {/* Section Heading */}
         <div className={`pt-heading-wrapper ${isVisible ? 'is-visible' : ''}`}>
           <h2 className="pt-heading-title">
-            <span className="pt-heading-line">Power Every Screen,</span>
-            <span className="pt-heading-line">Your Way</span>
+            <span className="pt-heading-line">Choose How to Power</span>
+            <span className="pt-heading-line">Your Digital Signage</span>
           </h2>
         </div>
 

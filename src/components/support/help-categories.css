@@ -1,0 +1,197 @@
+/* ==========================================================================
+   Support Portal — Section 02: Help Categories Styles
+   ========================================================================== */
+
+.help-categories-section {
+  width: 100%;
+  background-color: #ffffff;
+  padding-top: 64px;
+  padding-bottom: 96px;
+  overflow: hidden;
+}
+
+@media (min-width: 640px) {
+  .help-categories-section {
+    padding-top: 80px;
+    padding-bottom: 112px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .help-categories-section {
+    padding-top: 96px;
+    padding-bottom: 128px;
+  }
+}
+
+.help-categories-heading {
+  font-size: 30px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  color: #171717;
+  text-align: center;
+  margin: 0 0 40px;
+}
+
+@media (min-width: 640px) {
+  .help-categories-heading {
+    font-size: 36px;
+    margin-bottom: 48px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .help-categories-heading {
+    font-size: 40px;
+    margin-bottom: 56px;
+  }
+}
+
+/* Two-Column Desktop Layout */
+.help-categories-grid {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 36px;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .help-categories-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .help-categories-grid {
+    gap: 64px;
+  }
+}
+
+/* Left Column: Support Illustration */
+.help-categories-visual-col {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.help-categories-illustration {
+  width: 100%;
+  height: auto;
+  max-width: 400px;
+  object-fit: contain;
+  display: block;
+}
+
+@media (min-width: 768px) {
+  .help-categories-illustration {
+    max-width: 440px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .help-categories-illustration {
+    max-width: 480px;
+  }
+}
+
+/* Right Column: Category Cards Stack */
+.help-categories-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+
+@media (min-width: 1024px) {
+  .help-categories-list {
+    gap: 16px;
+  }
+}
+
+.help-category-card {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  text-align: left;
+  background-color: #f8f8fa;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  padding: 20px 22px;
+  cursor: pointer;
+  text-decoration: none;
+  color: inherit;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+@media (min-width: 640px) {
+  .help-category-card {
+    padding: 22px 26px;
+  }
+}
+
+.help-category-card:hover {
+  background-color: #f2f2f6;
+  border-color: #e5e7eb;
+}
+
+.help-category-card:focus-visible {
+  outline: 2px solid #d91c8a;
+  outline-offset: 2px;
+}
+
+.help-category-card-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.help-category-card-title {
+  font-size: 17px;
+  line-height: 1.3;
+  font-weight: 700;
+  color: #171717;
+  letter-spacing: -0.015em;
+  margin: 0;
+}
+
+@media (min-width: 640px) {
+  .help-category-card-title {
+    font-size: 18px;
+  }
+}
+
+.help-category-card-desc {
+  font-size: 13.5px;
+  line-height: 1.45;
+  font-weight: 400;
+  color: #6b7280;
+  margin: 0;
+}
+
+@media (min-width: 640px) {
+  .help-category-card-desc {
+    font-size: 14px;
+  }
+}
+
+.help-category-card-arrow {
+  flex-shrink: 0;
+  color: #171717;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.15s ease;
+}
+
+.help-category-card:hover .help-category-card-arrow {
+  transform: translateX(3px);
+}
