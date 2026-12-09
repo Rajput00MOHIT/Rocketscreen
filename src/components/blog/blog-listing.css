@@ -136,7 +136,7 @@
   }
 }
 
-.blog-category-select {
+.blog-category-trigger {
   width: 100%;
   height: 48px;
   padding: 0 42px 0 18px;
@@ -145,20 +145,29 @@
   background-color: #ffffff;
   font-size: 14px;
   color: #6b7280;
-  appearance: none;
-  -webkit-appearance: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
   cursor: pointer;
   outline: none;
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
 
-.blog-category-select.has-value {
+.blog-category-trigger.has-value {
   color: #171717;
 }
 
-.blog-category-select:focus {
+.blog-category-trigger:focus-visible,
+.blog-category-trigger.is-open {
   border-color: #d91c8a;
-  box-shadow: 0 0 0 3px rgba(217, 28, 138, 0.1);
+  box-shadow: 0 0 0 3px rgba(217, 28, 138, 0.12);
+}
+
+.blog-category-trigger-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .blog-category-chevron {
@@ -171,6 +180,50 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  transition: transform 0.2s ease;
+}
+
+.blog-category-chevron.is-open {
+  transform: translateY(-50%) rotate(180deg);
+}
+
+.blog-category-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  z-index: 30;
+  list-style: none;
+  margin: 0;
+  padding: 8px 0;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
+  overflow: hidden;
+}
+
+.blog-category-option {
+  width: 100%;
+  padding: 13px 20px;
+  border: none;
+  background-color: transparent;
+  color: #171717;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.35;
+  text-align: left;
+  cursor: pointer;
+  display: block;
+  transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+.blog-category-option:hover,
+.blog-category-option:focus-visible,
+.blog-category-option.is-selected {
+  background-color: #d91c8a;
+  color: #ffffff;
+  outline: none;
 }
 
 /* --------------------------------------------------------------------------

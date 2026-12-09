@@ -50,8 +50,8 @@ export function ProblemSolutionSection() {
         {/* Section Heading */}
         <div className={`ps-heading-wrapper ${isVisible ? 'is-visible' : ''}`}>
           <h2 className="ps-heading-title">
-            <span className="ps-heading-line">Bring Your Business Information Together</span>
-            <span className="ps-heading-line">on One Platform</span>
+            <span className="ps-heading-line">Bring Your Business Information Together on One Platform</span>
+
           </h2>
         </div>
 
