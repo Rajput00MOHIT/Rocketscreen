@@ -3,7 +3,7 @@
 import React, { useEffect, useState, useCallback } from 'react';
 import Image from 'next/image';
 import { useRouter } from 'next/navigation';
-import logoSvg from '@/assets/brand/logo/rocketscreens-logo.svg';
+import logoSvg from '@/assets/brand/logo/rocketscreens-logo.webp';
 import { LoginForm } from './LoginForm';
 import { SocialLogin } from './SocialLogin';
 import './login-modal.css';

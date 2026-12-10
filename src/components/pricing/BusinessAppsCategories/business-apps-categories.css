@@ -32,6 +32,7 @@
     opacity: 0;
     transform: translateY(16px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -115,8 +116,8 @@
   animation: appsFadeInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
   animation-delay: calc(var(--card-index, 0) * 90ms);
   transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
-              box-shadow 0.28s cubic-bezier(0.16, 1, 0.3, 1),
-              background-color 0.28s ease;
+    box-shadow 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 0.28s ease;
   cursor: default;
 }
 
@@ -158,12 +159,15 @@
    Card Title
    -------------------------------------------------------------------------- */
 .business-apps-card-title {
-  font-size: clamp(20px, 1.7vw, 24px);
-  line-height: 1.25;
-  font-weight: 600;
-  letter-spacing: -0.025em;
-  color: #171717;
-  margin: 0;
+  color: var(--Text-Primary, #111827);
+
+  /* Typography/18/Medium */
+
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 28px;
+  /* 155.556% */
   word-break: normal;
   overflow-wrap: break-word;
 }
@@ -172,6 +176,7 @@
    Reduced Motion Preferences
    -------------------------------------------------------------------------- */
 @media (prefers-reduced-motion: reduce) {
+
   .business-apps-heading,
   .business-apps-card,
   .business-apps-icon-box {

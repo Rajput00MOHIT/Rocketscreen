@@ -6,14 +6,14 @@
   position: relative;
   width: 100%;
   overflow: hidden;
-  padding-top: 48px;
-  padding-bottom: 96px;
+  padding-top: 32px;
+  padding-bottom: 56px;
 }
 
 @media (min-width: 640px) {
   .hero-section {
-    padding-top: 64px;
-    padding-bottom: 112px;
+    padding-top: 48px;
+    padding-bottom: 80px;
   }
 }
 
@@ -72,7 +72,13 @@
 }
 
 .hero-badge-wrapper {
-  margin-bottom: 24px;
+  margin-bottom: 16px;
+}
+
+@media (min-width: 768px) {
+  .hero-badge-wrapper {
+    margin-bottom: 24px;
+  }
 }
 
 .hero-eyebrow-badge {
@@ -91,30 +97,33 @@
 }
 
 .hero-title {
-  font-size: 56px;
-  line-height: 1;
+  font-size: 32px;
+  line-height: 1.12;
   font-weight: 600;
   letter-spacing: -0.035em;
   color: #111827;
   max-width: 900px;
-  margin: -20px;
+  margin: 0;
 }
 
 @media (min-width: 640px) {
   .hero-title {
-    font-size: 52px;
+    font-size: 46px;
+    line-height: 1.08;
   }
 }
 
 @media (min-width: 768px) {
   .hero-title {
-    font-size: 62px;
+    font-size: 58px;
   }
 }
 
 @media (min-width: 1024px) {
   .hero-title {
     font-size: 72px;
+    line-height: 1;
+    margin: -20px;
   }
 }
 
@@ -127,12 +136,20 @@
 .hero-deco-wrapper {
   display: inline-flex;
   position: relative;
-  top: -4px;
-  margin-left: 8px;
-  margin-right: 8px;
+  top: -2px;
+  margin-left: 5px;
+  margin-right: 5px;
   vertical-align: middle;
   pointer-events: none;
   user-select: none;
+}
+
+@media (min-width: 640px) {
+  .hero-deco-wrapper {
+    top: -4px;
+    margin-left: 8px;
+    margin-right: 8px;
+  }
 }
 
 .hero-chart-badge {
@@ -145,15 +162,15 @@
 }
 
 .hero-chart-img {
-  width: 44px;
-  height: 44px;
+  width: 28px;
+  height: 28px;
   object-fit: contain;
 }
 
 @media (min-width: 640px) {
   .hero-chart-img {
-    width: 52px;
-    height: 52px;
+    width: 44px;
+    height: 44px;
   }
 }
 
@@ -167,24 +184,26 @@
 .hero-browser-badge {
   display: inline-flex;
   flex-direction: column;
-  width: 48px;
-  height: 36px;
+  width: 34px;
+  height: 24px;
   background-color: rgba(255, 255, 255, 0.95);
   backdrop-filter: blur(4px);
   border: 1px solid #e3e3e8;
-  border-radius: 10px;
+  border-radius: 6px;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
   transform: rotate(6deg);
   transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  padding: 5px;
-  gap: 30px;
+  padding: 3px;
+  gap: 3px;
 }
 
 @media (min-width: 640px) {
   .hero-browser-badge {
-    width: 60px;
-    height: 44px;
-    border-radius: 12px;
+    width: 50px;
+    height: 36px;
+    border-radius: 10px;
+    padding: 4px;
+    gap: 4px;
   }
 }
 
@@ -192,6 +211,9 @@
   .hero-browser-badge {
     width: 72px;
     height: 50px;
+    border-radius: 12px;
+    padding: 5px;
+    gap: 30px;
   }
 }
 
@@ -220,10 +242,10 @@
 
 /* Description */
 .hero-description {
-  margin-top: 24px;
+  margin-top: 16px;
   margin-bottom: 0;
-  font-size: 16px;
-  line-height: 1.6;
+  font-size: 14.5px;
+  line-height: 1.55;
   color: #666673;
   max-width: 640px;
   margin-left: auto;
@@ -232,13 +254,16 @@
 
 @media (min-width: 640px) {
   .hero-description {
-    font-size: 18px;
+    margin-top: 20px;
+    font-size: 17px;
   }
 }
 
 @media (min-width: 1024px) {
   .hero-description {
+    margin-top: 24px;
     font-size: 20px;
+    line-height: 1.6;
   }
 }
 
@@ -246,11 +271,17 @@
 .hero-showcase-container {
   width: 100%;
   max-width: 1180px;
-
+  margin-top: 32px;
   margin-left: auto;
   margin-right: auto;
   padding-left: 12px;
   padding-right: 12px;
+}
+
+@media (min-width: 640px) {
+  .hero-showcase-container {
+    margin-top: 48px;
+  }
 }
 
 @media (min-width: 768px) {
@@ -261,16 +292,25 @@
 
 /* Outer Translucent Glass Frame */
 .hero-outer-frame {
-
-  border: 22px solid rgba(23, 0, 0, 0.9);
+  border: 8px solid rgba(23, 0, 0, 0.9);
+  border-radius: 12px;
   background-color: rgba(255, 255, 255, 0.45);
   box-shadow: 0 25px 60px -15px rgba(23, 23, 28, 0.12);
   backdrop-filter: blur(8px);
-
 }
 
 @media (min-width: 640px) {
-  .hero-outer-frame {}
+  .hero-outer-frame {
+    border-width: 14px;
+    border-radius: 16px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-outer-frame {
+    border: 22px solid rgba(23, 0, 0, 0.9);
+    border-radius: 0;
+  }
 }
 
 /* Inner White Browser Window */

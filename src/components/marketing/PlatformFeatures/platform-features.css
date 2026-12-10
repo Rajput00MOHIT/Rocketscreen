@@ -243,14 +243,14 @@
 @media (min-width: 1024px) {
   .pf-visual-card {
     min-height: 540px;
-    padding: 48px 40px;
+    padding: 32px;
   }
 }
 
 .pf-illustration-container {
   width: 100%;
   height: 100%;
-  max-width: 520px;
+  max-width: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -286,8 +286,25 @@
 
 @media (min-width: 1024px) {
   .pf-illustration-img {
-    max-width: 500px;
+    max-width: 540px;
     max-height: 480px;
+  }
+}
+
+.pf-illustration-img--expanded {
+  transform: scale(1.1);
+}
+
+@media (min-width: 640px) {
+  .pf-illustration-img--expanded {
+    transform: scale(1.18);
+  }
+}
+
+@media (min-width: 1024px) {
+  .pf-illustration-img--expanded {
+    max-width: 580px;
+    transform: scale(1.28);
   }
 }
 

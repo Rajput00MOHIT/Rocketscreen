@@ -2,7 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Container } from '@/components/ui';
-import logoSvg from '@/assets/brand/logo/rocketscreens-logo.svg';
+import logoSvg from '@/assets/brand/logo/rocketscreens-logo.webp';
 import {
   FOOTER_COMPANY_LINKS,
   FOOTER_RESOURCES_LINKS,

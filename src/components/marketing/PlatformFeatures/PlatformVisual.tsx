@@ -45,6 +45,7 @@ const PLATFORM_VISUALS: Record<
 
 export function PlatformVisual({ featureId }: PlatformVisualProps) {
   const visual = PLATFORM_VISUALS[featureId];
+  const isExpanded = featureId !== 'integrations';
 
   return (
     <div key={featureId} className="pf-illustration-container">
@@ -52,8 +53,8 @@ export function PlatformVisual({ featureId }: PlatformVisualProps) {
         src={visual.src}
         alt={visual.alt}
         priority={featureId === 'integrations'}
-        sizes="(max-width: 640px) 92vw, (max-width: 1024px) 84vw, 520px"
-        className="pf-illustration-img"
+        sizes="(max-width: 640px) 92vw, (max-width: 1024px) 84vw, 620px"
+        className={`pf-illustration-img ${isExpanded ? 'pf-illustration-img--expanded' : ''}`}
       />
     </div>
   );

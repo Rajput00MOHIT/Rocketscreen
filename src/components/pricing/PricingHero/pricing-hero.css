@@ -192,7 +192,7 @@
 .pricing-hero-showcase {
   position: relative;
   width: 100%;
-  max-width: 620px;
+  max-width: 740px;
   margin: 0 auto;
   display: flex;
   align-items: center;
@@ -202,7 +202,7 @@
 
 @media (min-width: 1024px) {
   .pricing-hero-showcase {
-    max-width: 660px;
+    max-width: 820px;
   }
 }
 
@@ -218,7 +218,7 @@
 .pricing-hero-img {
   width: 100%;
   height: auto;
-  max-height: 400px;
+  max-height: 460px;
   object-fit: contain;
   display: block;
   user-select: none;
@@ -228,7 +228,7 @@
 
 @media (min-width: 1024px) {
   .pricing-hero-img {
-    max-height: 440px;
+    max-height: 520px;
   }
 }
 
