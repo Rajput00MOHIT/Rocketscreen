@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { CheckCircle2 } from 'lucide-react';
 import logoSvg from '@/assets/brand/logo/rocketscreens-logo.svg';
 import { env } from '@/lib/config';
+import { PreferredTimePicker } from './PreferredTimePicker';
 import './demo-request-form.css';
 
 export interface DemoRequestFormProps {
@@ -14,24 +15,55 @@ export interface DemoRequestFormProps {
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export function DemoRequestForm({ className = '' }: DemoRequestFormProps) {
+  const [name, setName] = useState('');
   const [email, setEmail] = useState('');
+  const [phone, setPhone] = useState('');
+  const [preferredTime, setPreferredTime] = useState('');
   const [isLoading, setIsLoading] = useState(false);
+
+  const [nameError, setNameError] = useState<string | null>(null);
   const [emailError, setEmailError] = useState<string | null>(null);
+  const [phoneError, setPhoneError] = useState<string | null>(null);
+  const [preferredTimeError, setPreferredTimeError] = useState<string | null>(null);
   const [submitError, setSubmitError] = useState<string | null>(null);
   const [isSubmitted, setIsSubmitted] = useState(false);
 
-  const validateEmail = (value: string): boolean => {
-    const trimmed = value.trim();
-    if (!trimmed) {
+  const validateForm = (): boolean => {
+    let valid = true;
+
+    if (!name.trim()) {
+      setNameError('Name is required.');
+      valid = false;
+    } else {
+      setNameError(null);
+    }
+
+    const trimmedEmail = email.trim();
+    if (!trimmedEmail) {
       setEmailError('Email is required.');
-      return false;
-    }
-    if (!EMAIL_REGEX.test(trimmed)) {
+      valid = false;
+    } else if (!EMAIL_REGEX.test(trimmedEmail)) {
       setEmailError('Please enter a valid email address.');
-      return false;
+      valid = false;
+    } else {
+      setEmailError(null);
     }
-    setEmailError(null);
-    return true;
+
+    if (!phone.trim()) {
+      setPhoneError('Phone number is required.');
+      valid = false;
+    } else {
+      setPhoneError(null);
+    }
+
+    if (!preferredTime.trim()) {
+      setPreferredTimeError('Preferred time is required.');
+      valid = false;
+    } else {
+      setPreferredTimeError(null);
+    }
+
+    return valid;
   };
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
@@ -39,7 +71,7 @@ export function DemoRequestForm({ className = '' }: DemoRequestFormProps) {
     if (isLoading) return;
 
     setSubmitError(null);
-    if (!validateEmail(email)) return;
+    if (!validateForm()) return;
 
     setIsLoading(true);
 
@@ -51,7 +83,10 @@ export function DemoRequestForm({ className = '' }: DemoRequestFormProps) {
           'Content-Type': 'application/json',
         },
         body: JSON.stringify({
+          name: name.trim(),
           email: email.trim(),
+          phone: phone.trim(),
+          preferredTime: preferredTime.trim(),
         }),
       });
 
@@ -73,8 +108,14 @@ export function DemoRequestForm({ className = '' }: DemoRequestFormProps) {
   };
 
   const handleReset = () => {
+    setName('');
     setEmail('');
+    setPhone('');
+    setPreferredTime('');
+    setNameError(null);
     setEmailError(null);
+    setPhoneError(null);
+    setPreferredTimeError(null);
     setSubmitError(null);
     setIsSubmitted(false);
   };
@@ -100,15 +141,15 @@ export function DemoRequestForm({ className = '' }: DemoRequestFormProps) {
           </div>
           <h2 className="demo-form-success-title">Demo Request Received</h2>
           <p className="demo-form-success-text">
-            Thank you! We&apos;ve received your request for <strong>{email.trim()}</strong> and
-            our team will reach out shortly.
+            Thank you, <strong>{name.trim()}</strong>! We&apos;ve received your request for{' '}
+            <strong>{email.trim()}</strong> and our team will reach out shortly.
           </p>
           <button
             type="button"
             onClick={handleReset}
             className="demo-form-reset-btn"
           >
-            Submit another email
+            Submit another request
           </button>
         </div>
       ) : (
@@ -118,6 +159,35 @@ export function DemoRequestForm({ className = '' }: DemoRequestFormProps) {
               {submitError}
             </div>
           )}
+
+          {/* Name Field */}
+          <div className="demo-form-field">
+            <label htmlFor="demo-name" className="demo-form-label">
+              Name <span className="demo-form-required">*</span>
+            </label>
+            <input
+              id="demo-name"
+              name="name"
+              type="text"
+              value={name}
+              onChange={(e) => {
+                setName(e.target.value);
+                if (nameError) setNameError(null);
+              }}
+              placeholder="Enter your name"
+              autoComplete="name"
+              required
+              disabled={isLoading}
+              aria-invalid={Boolean(nameError)}
+              aria-describedby={nameError ? 'demo-name-error' : undefined}
+              className={`demo-form-input ${nameError ? 'has-error' : ''}`}
+            />
+            {nameError && (
+              <p id="demo-name-error" className="demo-form-error" role="alert">
+                {nameError}
+              </p>
+            )}
+          </div>
 
           {/* Email Field */}
           <div className="demo-form-field">
@@ -144,6 +214,58 @@ export function DemoRequestForm({ className = '' }: DemoRequestFormProps) {
             {emailError && (
               <p id="demo-email-error" className="demo-form-error" role="alert">
                 {emailError}
+              </p>
+            )}
+          </div>
+
+          {/* Phone Number Field */}
+          <div className="demo-form-field">
+            <label htmlFor="demo-phone" className="demo-form-label">
+              Phone number <span className="demo-form-required">*</span>
+            </label>
+            <input
+              id="demo-phone"
+              name="phone"
+              type="tel"
+              value={phone}
+              onChange={(e) => {
+                setPhone(e.target.value);
+                if (phoneError) setPhoneError(null);
+              }}
+              placeholder="Enter your phone number"
+              autoComplete="tel"
+              required
+              disabled={isLoading}
+              aria-invalid={Boolean(phoneError)}
+              aria-describedby={phoneError ? 'demo-phone-error' : undefined}
+              className={`demo-form-input ${phoneError ? 'has-error' : ''}`}
+            />
+            {phoneError && (
+              <p id="demo-phone-error" className="demo-form-error" role="alert">
+                {phoneError}
+              </p>
+            )}
+          </div>
+
+          {/* Preferred Time Field */}
+          <div className="demo-form-field">
+            <label htmlFor="demo-preferred-time" className="demo-form-label">
+              Preferred time <span className="demo-form-required">*</span>
+            </label>
+            <PreferredTimePicker
+              id="demo-preferred-time"
+              value={preferredTime}
+              onChange={(val) => {
+                setPreferredTime(val);
+                if (preferredTimeError) setPreferredTimeError(null);
+              }}
+              disabled={isLoading}
+              hasError={Boolean(preferredTimeError)}
+              describedBy={preferredTimeError ? 'demo-preferred-time-error' : undefined}
+            />
+            {preferredTimeError && (
+              <p id="demo-preferred-time-error" className="demo-form-error" role="alert">
+                {preferredTimeError}
               </p>
             )}
           </div>

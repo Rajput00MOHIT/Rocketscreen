@@ -27,6 +27,21 @@ export const MARKETING_NAV_ITEMS: readonly NavItem[] = [
         href: ROUTES.marketing.product,
         description: 'Explore RocketScreens features, screens & players management',
       },
+      {
+        label: 'Players',
+        href: ROUTES.marketing.players,
+        description: 'Physical, Desktop & WebTV players to power your screens',
+      },
+      {
+        label: 'Apps & Integrations',
+        href: ROUTES.marketing.productIntegrations,
+        description: 'Connect, manage, and display your favorite apps on screens',
+      },
+      {
+        label: 'Industries',
+        href: ROUTES.marketing.industries,
+        description: 'Smart digital signage tailored for every space and industry',
+      },
     ],
   },
   { label: 'Solutions', href: ROUTES.marketing.solutions, hasDropdown: true },

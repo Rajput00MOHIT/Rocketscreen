@@ -6,7 +6,6 @@ import { Container } from '@/components/ui';
 import physicalPlayerImg from '@/assets/power every section/Physical player.png';
 import desktopPlayerImg from '@/assets/power every section/Desktop player.png';
 import webTvImg from '@/assets/power every section/Web tv.png';
-import otherSupportedImg from '@/assets/power every section/other supported.png';
 import './product-player-grid.css';
 
 export interface ProductPlayerCardItem {
@@ -45,15 +44,6 @@ const PRODUCT_PLAYERS: readonly ProductPlayerCardItem[] = [
     image: webTvImg,
     imageAlt: 'WebTV interface with multiple digital signage content panels and media layouts',
     delayMs: 300,
-  },
-  {
-    id: 'other-supported-players',
-    title: 'Other Supported Players',
-    description:
-      'Explain any additional player options available in the RocketScreens product.',
-    image: otherSupportedImg,
-    imageAlt: 'Digital signage screen with compatible media player hardware and accessories',
-    delayMs: 400,
   },
 ] as const;
 

@@ -6,8 +6,12 @@ export const ROUTES = {
   marketing: {
     home: '/',
     product: '/product',
+    players: '/product/players',
+    productIntegrations: '/product/integrations',
+    threePlayers: '/product/three-players',
     features: '/features',
     solutions: '/solutions',
+    industries: '/industries',
     integrations: '/integrations',
     pricing: '/pricing',
     resources: '/resources',

@@ -14,15 +14,15 @@ export const LEADERSHIP_MEMBERS: readonly LeadershipMember[] = [
   {
     id: 'scott-preszler',
     name: 'Scott Preszler',
-    designation: 'CEO, Founder + Creator',
+    designation: 'Founder',
     imageSrc: scottPreszlerImg,
     imageAlt: 'Scott Preszler, CEO, Founder + Creator at RocketScreens',
   },
   {
-    id: 'nick-padgett',
-    name: 'Nick Padgett',
-    designation: 'Director, Product Development',
+    id: 'Vikas Dameriya',
+    name: 'Vikas Dameriya',
+    designation: 'CEO',
     imageSrc: nickPadgettImg,
-    imageAlt: 'Nick Padgett, Director, Product Development at RocketScreens',
+    imageAlt: 'Vikas Dameriya, Director, Product Development at RocketScreens',
   },
 ] as const;

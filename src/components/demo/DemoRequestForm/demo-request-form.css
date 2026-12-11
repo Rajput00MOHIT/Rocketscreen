@@ -247,6 +247,155 @@
 }
 
 /* --------------------------------------------------------------------------
+   Custom RocketScreens Time Picker Popover
+   -------------------------------------------------------------------------- */
+.demo-time-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.demo-time-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+  cursor: pointer;
+}
+
+.demo-time-trigger.is-placeholder {
+  color: #9ca3af;
+}
+
+.demo-time-trigger.is-open {
+  border-color: #d91c8a;
+  box-shadow: 0 0 0 2px rgba(217, 28, 138, 0.2);
+}
+
+.demo-time-icon {
+  color: #6b7280;
+  flex-shrink: 0;
+}
+
+.demo-time-trigger.is-open .demo-time-icon {
+  color: #d91c8a;
+}
+
+.demo-time-popover {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  left: auto;
+  bottom: auto;
+  z-index: 40;
+  width: 236px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  box-shadow:
+    0 16px 36px rgba(17, 17, 24, 0.14),
+    0 4px 12px rgba(17, 17, 24, 0.06);
+  padding: 10px;
+}
+
+.demo-time-headers {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 6px;
+  padding-bottom: 6px;
+  margin-bottom: 6px;
+  border-bottom: 1px solid #f1f2f4;
+  text-align: center;
+  font-size: 11px;
+  font-weight: 600;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.demo-time-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 6px;
+}
+
+.demo-time-col {
+  height: 168px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 2px;
+  scrollbar-width: thin;
+}
+
+.demo-time-cell {
+  width: 100%;
+  height: 32px;
+  flex-shrink: 0;
+  border: none;
+  border-radius: 6px;
+  background-color: transparent;
+  color: #171717;
+  font-size: 13.5px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.demo-time-cell:hover:not(.is-selected) {
+  background-color: #fdf2f8;
+  color: #d91c8a;
+}
+
+.demo-time-cell.is-selected {
+  background-color: #d91c8a;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.demo-time-footer {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #f1f2f4;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.demo-time-clear-btn {
+  border: none;
+  background: transparent;
+  color: #6b7280;
+  font-size: 12.5px;
+  font-weight: 500;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+.demo-time-clear-btn:hover {
+  color: #171717;
+}
+
+.demo-time-done-btn {
+  border: none;
+  border-radius: 6px;
+  background-color: #d91c8a;
+  color: #ffffff;
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 6px 14px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.demo-time-done-btn:hover {
+  background-color: #be1878;
+}
+
+/* --------------------------------------------------------------------------
    Reduced Motion
    -------------------------------------------------------------------------- */
 @media (prefers-reduced-motion: reduce) {

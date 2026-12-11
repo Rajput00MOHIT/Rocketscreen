@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import React from 'react';
 import { DemoHero } from '@/components/demo';
+import { ContactForm } from '@/components/contact/ContactForm';
 import { Footer, FixedBottomCTA } from '@/components/layout';
 
 export const metadata: Metadata = {
@@ -17,7 +18,9 @@ export default function ContactPage() {
           badgeText="Contact Us"
           heading="Get in Touch with RocketScreens"
           description="Have questions about digital signage, integrations, or enterprise plans? Reach out to our team and we'll get right back to you."
-        />
+        >
+          <ContactForm />
+        </DemoHero>
 
         {/* Global Shared Footer */}
         <Footer />

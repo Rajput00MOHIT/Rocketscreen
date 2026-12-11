@@ -12,3 +12,8 @@ export * from './components/ConnectAppsSection';
 export * from './components/ProductPlayerGridSection';
 export * from './components/ValueBenefitsSection';
 export * from './components/BenefitIcons';
+export * from './components/ThreePlayersHero';
+export * from './components/ThreePlayersShowcase';
+export * from './types/integrations';
+export * from './components/ProductIntegrationsHero';
+export * from './components/ProductIntegrationsDirectory';

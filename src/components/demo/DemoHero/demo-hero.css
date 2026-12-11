@@ -5,7 +5,7 @@
 .demo-hero-section {
   position: relative;
   width: 100%;
-  overflow: hidden;
+  overflow-x: clip;
   background-color: #ffffff;
   padding-top: 48px;
   padding-bottom: 84px;

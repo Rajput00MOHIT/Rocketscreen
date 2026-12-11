@@ -1,0 +1,255 @@
+/* ==========================================================================
+   Three Players Options Section Styles
+   ========================================================================== */
+
+.tp-showcase-section {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 56px 0 64px;
+}
+
+@media (min-width: 768px) {
+  .tp-showcase-section {
+    padding: 72px 0 80px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .tp-showcase-section {
+    padding: 84px 0 96px;
+  }
+}
+
+/* ~88% of available desktop container width for balanced editorial alignment */
+.tp-showcase-inner {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.tp-showcase-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+@media (min-width: 768px) {
+  .tp-showcase-header {
+    margin-bottom: 64px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .tp-showcase-header {
+    margin-bottom: 72px;
+  }
+}
+
+.tp-showcase-heading {
+  font-size: 26px;
+  line-height: 1.24;
+  font-weight: 500;
+  color: #171717;
+  letter-spacing: -0.02em;
+  margin: 0 auto;
+}
+
+.tp-showcase-heading-line {
+  display: block;
+}
+
+@media (min-width: 640px) {
+  .tp-showcase-heading {
+    font-size: 30px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .tp-showcase-heading {
+    font-size: 32px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Alternating Player Rows
+   -------------------------------------------------------------------------- */
+.tp-showcase-list {
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+
+@media (min-width: 768px) {
+  .tp-showcase-list {
+    gap: 72px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .tp-showcase-list {
+    gap: 84px;
+  }
+}
+
+.tp-player-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: center;
+}
+
+/* Mobile: always show text first, image underneath */
+.tp-player-copy {
+  order: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  max-width: 440px;
+}
+
+.tp-player-visual-card {
+  order: 2;
+  width: 100%;
+  aspect-ratio: 16 / 13;
+  background-color: #ffffff;
+  border: 1px solid #eceef2;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .tp-player-row {
+    grid-template-columns: 1fr 1.08fr;
+    gap: 44px;
+  }
+
+  .tp-player-row--visual-left {
+    grid-template-columns: 1.08fr 1fr;
+  }
+
+  .tp-player-row--visual-left .tp-player-copy {
+    order: 2;
+    padding-left: 16px;
+  }
+
+  .tp-player-row--visual-left .tp-player-visual-card {
+    order: 1;
+  }
+
+  .tp-player-visual-card {
+    padding: 32px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .tp-player-row {
+    gap: 64px;
+  }
+
+  .tp-player-row--visual-left .tp-player-copy {
+    padding-left: 24px;
+  }
+
+  .tp-player-visual-card {
+    padding: 36px;
+  }
+}
+
+.tp-player-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f4f5f7;
+  color: #171717;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  padding: 8px 16px;
+  border-radius: 9999px;
+  margin-bottom: 18px;
+}
+
+.tp-player-title {
+  font-size: 24px;
+  line-height: 1.22;
+  font-weight: 600;
+  color: #171717;
+  letter-spacing: -0.02em;
+  margin: 0 0 14px 0;
+}
+
+.tp-player-title-line {
+  display: block;
+}
+
+@media (min-width: 1024px) {
+  .tp-player-title {
+    font-size: 27px;
+  }
+}
+
+.tp-player-desc {
+  font-size: 15px;
+  line-height: 1.65;
+  color: #5c5c66;
+  margin: 0 0 20px 0;
+}
+
+@media (min-width: 1024px) {
+  .tp-player-desc {
+    font-size: 15.5px;
+  }
+}
+
+.tp-player-benefits-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tp-player-benefits-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #5c5c66;
+  margin: 0;
+}
+
+@media (min-width: 1024px) {
+  .tp-player-benefits-label {
+    font-size: 14.5px;
+  }
+}
+
+.tp-player-benefits {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  list-style-type: disc;
+}
+
+.tp-player-benefit-item {
+  font-size: 14px;
+  line-height: 1.55;
+  color: #5c5c66;
+}
+
+@media (min-width: 1024px) {
+  .tp-player-benefit-item {
+    font-size: 14.5px;
+  }
+}
+
+.tp-player-visual-img {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+}

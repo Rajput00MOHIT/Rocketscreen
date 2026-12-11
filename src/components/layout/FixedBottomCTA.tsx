@@ -56,40 +56,7 @@ export function FixedBottomCTA({
           {/* Right: Store Badges + Divider + Let's Talk Button */}
           <div className="rs-fixed-bottom-controls">
             {/* Store Badges */}
-            <div className="rs-fixed-bottom-badges">
-              <a
-                href={googlePlayUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Get it on Google Play"
-                className="rs-store-badge-link"
-              >
-                <Image
-                  src={googlePlayBadge}
-                  alt="Get it on Google Play"
-                  priority
-                  className="rs-store-badge-img"
-                />
-              </a>
 
-              <a
-                href={appStoreUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Download on the App Store"
-                className="rs-store-badge-link"
-              >
-                <Image
-                  src={appStoreBadge}
-                  alt="Download on the App Store"
-                  priority
-                  className="rs-store-badge-img"
-                />
-              </a>
-            </div>
-
-            {/* Vertical Divider */}
-            <div className="rs-fixed-bottom-divider" aria-hidden="true" />
 
             {/* Pink Let's Talk Button */}
             <Link href={contactUrl} className="rs-fixed-bottom-btn-link">

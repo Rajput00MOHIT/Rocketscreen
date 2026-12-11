@@ -7,6 +7,7 @@ export interface DemoHeroProps {
   heading?: string;
   description?: string;
   className?: string;
+  children?: React.ReactNode;
 }
 
 export function DemoHero({
@@ -14,10 +15,11 @@ export function DemoHero({
   heading = "Let's Connect & Get Started",
   description = 'Book a quick demo to explore how RocketScreens simplifies digital signage and transforms your screens.',
   className = '',
+  children,
 }: DemoHeroProps) {
   return (
     <section
-      aria-label="Book a Demo"
+      aria-label={badgeText}
       className={['demo-hero-section', className].filter(Boolean).join(' ')}
     >
       {/* Subtle pink/peach ambient glow behind the form */}
@@ -34,8 +36,8 @@ export function DemoHero({
           <p className="demo-hero-description">{description}</p>
         </div>
 
-        {/* Centered Demo Request Form Card */}
-        <DemoRequestForm />
+        {/* Centered Form Card */}
+        {children ?? <DemoRequestForm />}
       </div>
     </section>
   );
