@@ -1,6 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
-import helpIllustrationImg from '@/assets/support portal/Help.png';
+import helpIllustrationImg from '@/assets/support-portal/help.png';
 
 export function SupportIllustration() {
   return (

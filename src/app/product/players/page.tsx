@@ -4,13 +4,13 @@ import { SimplifyManagementSection } from '@/components/marketing';
 import { Footer, FixedBottomCTA } from '@/components/layout';
 
 export const metadata: Metadata = {
-  title: 'Players | RocketScreens Digital Signage',
+  title: 'Digital Signage Players: Fire TV, Desktop & Smart TV | RocketScreens',
   description:
-    'One platform, three ways to power your screens. Choose the right player for your setup and easily display, manage, and update content across your screens.',
+    "Run RocketScreens on an Amazon Fire TV or Android player, a computer, or your smart TV's browser. Compare the three players and pick one per screen.",
   openGraph: {
-    title: 'Players | RocketScreens Digital Signage',
+    title: 'Three ways to power a RocketScreens screen',
     description:
-      'Choose the right player for your setup and easily display, manage, and update content across your screens.',
+      'Physical, Desktop or WebTV — compare RocketScreens players.',
     type: 'website',
   },
 };

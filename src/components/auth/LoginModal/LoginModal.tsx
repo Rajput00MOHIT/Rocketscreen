@@ -23,6 +23,7 @@ export function LoginModal({
 }: LoginModalProps) {
   const router = useRouter();
   const [toast, setToast] = useState<{ message: string; isError?: boolean } | null>(null);
+  const [isResetMode, setIsResetMode] = useState(false);
 
   const handleClose = useCallback(() => {
     if (onClose) {
@@ -109,11 +110,16 @@ export function LoginModal({
           />
         </div>
 
-        {/* Credentials Form */}
-        <LoginForm onSuccess={onSuccess} onNotification={showToast} />
+        {/* Credentials / Reset Password Form */}
+        <LoginForm
+          onSuccess={onSuccess}
+          onNotification={showToast}
+          isResetMode={isResetMode}
+          onResetModeChange={setIsResetMode}
+        />
 
-        {/* Social Authentication */}
-        <SocialLogin onNotification={showToast} />
+        {/* Social Authentication (hidden during Reset Password) */}
+        {!isResetMode && <SocialLogin onNotification={showToast} />}
       </div>
     </div>
   );

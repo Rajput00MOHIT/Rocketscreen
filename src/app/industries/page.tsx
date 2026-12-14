@@ -7,13 +7,12 @@ import { BenefitsSection } from '@/components/marketing';
 import { Footer, FixedBottomCTA } from '@/components/layout';
 
 export const metadata: Metadata = {
-  title: 'Industries | RocketScreens Digital Signage',
+  title: 'Digital Signage by Industry: Office, School, Healthcare | RocketScreens',
   description:
-    'One platform. Every industry. Simplify communication and engage every audience with smarter digital signage.',
+    'See how offices, schools, clinics, hotels, churches, retailers and small businesses use RocketScreens to run screens from one account.',
   openGraph: {
-    title: 'Industries | RocketScreens Digital Signage',
-    description:
-      'Simplify communication and engage every audience with smarter digital signage.',
+    title: 'Digital signage for every kind of space',
+    description: 'How different organizations use RocketScreens.',
     type: 'website',
   },
 };

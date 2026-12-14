@@ -17,9 +17,13 @@ import { Footer, FixedBottomCTA } from '@/components/layout';
 import { LoginModal } from '@/components/auth';
 
 export const metadata: Metadata = {
-  title: 'Sign In',
+  title: 'Sign In | RocketScreens',
   description:
-    'Sign in to your RocketScreens account to manage digital signage screens, content channels, and business apps.',
+    'Sign in to RocketScreens to manage your digital signage screens, channels, players and connected apps.',
+  robots: {
+    index: false,
+    follow: true,
+  },
 };
 
 export default function LoginPage() {

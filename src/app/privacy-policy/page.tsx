@@ -4,9 +4,15 @@ import { Container } from '@/components/ui';
 import { Footer, FixedBottomCTA } from '@/components/layout';
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy',
+  title: 'Privacy Policy | RocketScreens',
   description:
-    'RocketScreens Privacy Policy explaining how we collect, use, and protect your information.',
+    'How RocketScreens Solutions, LLC collects, uses, shares and protects personal data, and your rights under GDPR and California law.',
+  openGraph: {
+    title: 'RocketScreens Privacy Policy',
+    description:
+      'How RocketScreens Solutions, LLC collects, uses, shares and protects personal data.',
+    type: 'website',
+  },
 };
 
 export default function PrivacyPolicyPage() {
@@ -23,7 +29,7 @@ export default function PrivacyPolicyPage() {
                 Privacy Policy
               </h1>
               <p className="text-sm text-[#666673] mb-10">
-                RocketScreens Solutions, LLC &middot; Frisco, TX 75033
+                RocketScreens Solutions, LLC &middot; Frisco, TX 75033 &middot; Last updated: April 2025
               </p>
 
               <div className="space-y-8 text-[#4b5563] text-base leading-relaxed">

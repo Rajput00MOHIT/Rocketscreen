@@ -11,10 +11,10 @@ export interface SupportHeroProps {
 }
 
 export function SupportHero({
-  badgeText = 'Support Portal',
-  headingLine1 = 'Hello, How we can',
-  headingLine2 = 'help you?',
-  description = 'Search our knowledge base, explore setup guides, or reach out to our support crew.',
+  badgeText = 'Support',
+  headingLine1 = 'How can we',
+  headingLine2 = 'help?',
+  description = 'Search the knowledge base, watch a setup video, or contact our support team.',
   className = '',
 }: SupportHeroProps) {
   return (

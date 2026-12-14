@@ -15,8 +15,8 @@ export interface AchieveSolutionsSectionProps {
 }
 
 export function AchieveSolutionsSection({
-  headingLine1 = 'What Do You Want',
-  headingLine2 = 'to Achieve?',
+  headingLine1 = 'What do you want',
+  headingLine2 = 'your screens to do?',
   cards = ACHIEVE_CARDS,
 }: AchieveSolutionsSectionProps) {
   return (

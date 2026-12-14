@@ -1,7 +1,7 @@
 import React from 'react';
 import Image from 'next/image';
 import { Container } from '@/components/ui';
-import heroVideoImg from '@/assets/video tutorial/hero video.png';
+import heroVideoImg from '@/assets/video-tutorials/hero-video.png';
 import './video-tutorials-hero.css';
 
 export interface VideoTutorialsHeroProps {
@@ -13,10 +13,10 @@ export interface VideoTutorialsHeroProps {
 }
 
 export function VideoTutorialsHero({
-  badgeText = 'Video Tutorials',
-  headingLine1 = 'Get Started with',
-  headingLine2 = 'RocketScreens',
-  description = 'Learn to manage content, connect apps, and set up devices with RocketScreens.',
+  badgeText = 'Video tutorials',
+  headingLine1 = 'RocketScreens',
+  headingLine2 = 'video tutorials',
+  description = 'Short walkthroughs that take you from sign-up to a live screen — then show you how to connect Power BI, Salesforce, Tableau and other apps.',
   className = '',
 }: VideoTutorialsHeroProps) {
   return (

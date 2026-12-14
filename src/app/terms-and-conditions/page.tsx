@@ -4,9 +4,15 @@ import { Container } from '@/components/ui';
 import { Footer, FixedBottomCTA } from '@/components/layout';
 
 export const metadata: Metadata = {
-  title: 'Terms and Conditions',
+  title: 'Terms and Conditions | RocketScreens',
   description:
-    'RocketScreens Terms and Conditions governing access to and use of the RocketScreens platform.',
+    'The terms that govern use of the RocketScreens digital signage service, including registration, fees, free trial, support and liability.',
+  openGraph: {
+    title: 'RocketScreens Terms and Conditions',
+    description:
+      'The terms that govern use of the RocketScreens digital signage service.',
+    type: 'website',
+  },
 };
 
 export default function TermsAndConditionsPage() {
@@ -23,7 +29,7 @@ export default function TermsAndConditionsPage() {
                 Terms and Conditions
               </h1>
               <p className="text-sm text-[#666673] mb-10">
-                RocketScreens Solutions, LLC &middot; Frisco, TX 75033
+                RocketScreens Solutions, LLC &middot; Frisco, TX 75033 &middot; Last updated: June 2025
               </p>
 
               <div className="space-y-8 text-[#4b5563] text-base leading-relaxed">

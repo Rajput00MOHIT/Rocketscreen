@@ -7,43 +7,40 @@ export interface SocialLoginProps {
 }
 
 export function SocialLogin({ onNotification }: SocialLoginProps) {
-  const [loadingProvider, setLoadingProvider] = useState<'google' | 'apple' | null>(null);
+  const [loadingProvider, setLoadingProvider] = useState<'google' | 'microsoft' | null>(null);
 
   const handleGoogleLogin = () => {
     setLoadingProvider('google');
-    // Check if Google OAuth is configured in environment
     const googleClientId = process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID;
 
     setTimeout(() => {
       setLoadingProvider(null);
       if (googleClientId) {
-        // Redirect to configured Google OAuth endpoint
         window.location.href = `https://accounts.google.com/o/oauth2/v2/auth?client_id=${googleClientId}&response_type=code&scope=openid%20email%20profile&redirect_uri=${encodeURIComponent(
           window.location.origin + '/api/auth/callback/google'
         )}`;
       } else {
         onNotification?.(
-          'Google OAuth provider is not configured in this environment.',
+          'Google SSO is not configured in this environment.',
           true
         );
       }
     }, 400);
   };
 
-  const handleAppleLogin = () => {
-    setLoadingProvider('apple');
-    // Check if Apple OAuth is configured in environment
-    const appleClientId = process.env.NEXT_PUBLIC_APPLE_CLIENT_ID;
+  const handleMicrosoftLogin = () => {
+    setLoadingProvider('microsoft');
+    const microsoftClientId = process.env.NEXT_PUBLIC_MICROSOFT_CLIENT_ID;
 
     setTimeout(() => {
       setLoadingProvider(null);
-      if (appleClientId) {
-        window.location.href = `https://appleid.apple.com/auth/authorize?client_id=${appleClientId}&response_type=code&scope=name%20email&redirect_uri=${encodeURIComponent(
-          window.location.origin + '/api/auth/callback/apple'
+      if (microsoftClientId) {
+        window.location.href = `https://login.microsoftonline.com/common/oauth2/v2/authorize?client_id=${microsoftClientId}&response_type=code&scope=openid%20email%20profile&redirect_uri=${encodeURIComponent(
+          window.location.origin + '/api/auth/callback/microsoft'
         )}`;
       } else {
         onNotification?.(
-          'Apple Sign In provider is not configured in this environment.',
+          'Microsoft SSO is not configured in this environment.',
           true
         );
       }
@@ -59,9 +56,8 @@ export function SocialLogin({ onNotification }: SocialLoginProps) {
         <span className="rs-login-divider-line" />
       </div>
 
-      {/* Social Buttons */}
+      {/* SSO Buttons: Google & Microsoft */}
       <div className="rs-login-social-buttons">
-        {/* Google Sign In */}
         <button
           type="button"
           onClick={handleGoogleLogin}
@@ -100,29 +96,30 @@ export function SocialLogin({ onNotification }: SocialLoginProps) {
           <span>Continue with Google</span>
         </button>
 
-        {/* Apple Sign In */}
         <button
           type="button"
-          onClick={handleAppleLogin}
+          onClick={handleMicrosoftLogin}
           disabled={loadingProvider !== null}
           className="rs-login-social-btn"
-          aria-label="Continue with Apple"
+          aria-label="Continue with Microsoft"
         >
-          {loadingProvider === 'apple' ? (
+          {loadingProvider === 'microsoft' ? (
             <span className="rs-login-spinner" aria-hidden="true" />
           ) : (
             <svg
               className="rs-login-social-icon"
               width="20"
               height="20"
-              viewBox="0 0 24 24"
-              fill="currentColor"
+              viewBox="0 0 21 21"
               aria-hidden="true"
             >
-              <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.38c.62-.75 1.04-1.8 0.92-2.85-.9.04-1.99.6-2.61 1.34-.55.63-1.03 1.68-.9 2.69 1 .08 2.02-.49 2.59-1.18z" />
+              <rect x="1" y="1" width="9" height="9" fill="#F25022" />
+              <rect x="11" y="1" width="9" height="9" fill="#7FBA00" />
+              <rect x="1" y="11" width="9" height="9" fill="#00A4EF" />
+              <rect x="11" y="11" width="9" height="9" fill="#FFB900" />
             </svg>
           )}
-          <span>Continue with Apple</span>
+          <span>Continue with Microsoft</span>
         </button>
       </div>
     </div>

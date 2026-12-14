@@ -18,9 +18,9 @@ export interface IntegrationHeroProps {
 
 export function IntegrationHero({
   badgeText = 'Integrations',
-  headingLine1 = 'Connect Your Apps. Bring',
-  headingLine2 = 'Every Screen to Life.',
-  description = 'Connect business apps to display dashboards, reports, feeds, and updates on any screen.',
+  headingLine1 = 'Put the data from your',
+  headingLine2 = 'business apps on every screen',
+  description = 'RocketScreens connects to CRM, BI, project, calendar, document and communication tools and shows their dashboards and updates on your TVs — refreshed from the source, alongside your own content.',
   className = '',
 }: IntegrationHeroProps) {
   return (

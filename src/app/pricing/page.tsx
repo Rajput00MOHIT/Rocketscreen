@@ -9,9 +9,14 @@ import {
 import { Footer, FixedBottomCTA } from '@/components/layout';
 
 export const metadata: Metadata = {
-  title: 'Pricing',
+  title: 'RocketScreens Pricing: Digital Signage from $10 per Screen',
   description:
-    'Simple Pricing. Powerful Digital Signage. Find the right plan to manage screens, content, and business apps with RocketScreens.',
+    'Standard from $10 and Professional from $20 per screen per month (billed annually). Enterprise with SSO and API access. 14-day free trial, no card.',
+  openGraph: {
+    title: 'RocketScreens pricing',
+    description: 'Per-screen plans with a 14-day free trial.',
+    type: 'website',
+  },
 };
 
 export default function PricingPage() {

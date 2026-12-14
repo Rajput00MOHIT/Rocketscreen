@@ -352,5 +352,68 @@
   height: 100%;
   object-fit: cover;
   display: block;
+}
 
+.hero-card-video--mobile {
+  display: none;
+}
+
+/* Mobile Standee TV Frame (uses dedicated mobile video) */
+@media (max-width: 639px) {
+  .hero-card-video--desktop {
+    display: none;
+  }
+
+  .hero-card-video--mobile {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    object-position: center center;
+  }
+
+  .hero-showcase-container {
+    max-width: 280px;
+    padding-bottom: 24px;
+  }
+
+  .hero-outer-frame {
+    position: relative;
+    border: 10px solid #171717;
+    border-radius: 18px;
+    background-color: #171717;
+    box-shadow: 0 20px 44px -12px rgba(23, 23, 28, 0.28);
+  }
+
+  .hero-outer-frame::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -24px;
+    transform: translateX(-50%);
+    width: 36px;
+    height: 14px;
+    background: linear-gradient(180deg, #27272a 0%, #171717 100%);
+    border-radius: 0 0 4px 4px;
+    pointer-events: none;
+  }
+
+  .hero-outer-frame::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -30px;
+    transform: translateX(-50%);
+    width: 112px;
+    height: 7px;
+    background: #171717;
+    border-radius: 9999px;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+    pointer-events: none;
+  }
+
+  .hero-browser-window {
+    aspect-ratio: auto;
+    border-radius: 8px;
+  }
 }

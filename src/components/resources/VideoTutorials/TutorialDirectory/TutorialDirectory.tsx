@@ -22,7 +22,7 @@ export interface TutorialDirectoryProps {
 }
 
 export function TutorialDirectory({
-  heading = 'Explore Our Integrations',
+  heading = 'Watch a tutorial',
   tutorials = VIDEO_TUTORIALS_DATA,
   className = '',
 }: TutorialDirectoryProps) {

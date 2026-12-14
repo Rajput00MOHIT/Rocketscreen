@@ -18,7 +18,7 @@ export interface HelpCategoriesProps {
 }
 
 export function HelpCategories({
-  heading = 'Help Categories',
+  heading = 'Browse by topic',
   categories = SUPPORT_CATEGORIES,
   onCategorySelect,
   className = '',

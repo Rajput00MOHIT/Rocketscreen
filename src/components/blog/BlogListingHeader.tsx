@@ -16,7 +16,7 @@ export interface BlogListingHeaderProps {
 }
 
 export function BlogListingHeader({
-  title = 'RocketScreens Insights',
+  title = 'Latest articles',
   searchQuery = '',
   onSearchChange = () => {},
   selectedCategory = 'All',

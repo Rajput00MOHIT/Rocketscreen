@@ -1,5 +1,8 @@
-import React from 'react';
+'use client';
+
+import React, { useState } from 'react';
 import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 import { Button, Icon } from '@/components/ui';
 import { PricingPlan, BillingCycle } from './pricing-data';
 
@@ -9,10 +12,39 @@ export interface PricingCardProps {
 }
 
 export function PricingCard({ plan, billingCycle }: PricingCardProps) {
+  const router = useRouter();
+  const [isStartingCheckout, setIsStartingCheckout] = useState(false);
+
   const price = plan.priceDisplay[billingCycle];
   const period = plan.periodDisplay[billingCycle];
   const note = plan.billingNote[billingCycle];
   const isContactPricing = plan.id === 'enterprise';
+
+  const handlePlanCheckout = async () => {
+    if (isStartingCheckout || isContactPricing) return;
+    setIsStartingCheckout(true);
+
+    try {
+      const res = await fetch('/api/payments/checkout', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          planId: plan.id,
+          billingCycle,
+        }),
+      });
+      const data = await res.json().catch(() => null);
+      if (res.ok && data?.url) {
+        window.location.href = data.url;
+        return;
+      }
+      router.push(data?.fallbackUrl || plan.cta.href);
+    } catch {
+      router.push(plan.cta.href);
+    } finally {
+      setIsStartingCheckout(false);
+    }
+  };
 
   return (
     <div
@@ -54,16 +86,32 @@ export function PricingCard({ plan, billingCycle }: PricingCardProps) {
         <p className="pricing-description">{plan.description}</p>
 
         {/* CTA Button */}
-        <Link href={plan.cta.href} className="pricing-cta-link">
-          <Button
-            variant={plan.cta.variant}
-            size="md"
-            fullWidth
-            className="pricing-cta-btn"
-          >
-            {plan.cta.label}
-          </Button>
-        </Link>
+        {isContactPricing ? (
+          <Link href={plan.cta.href} className="pricing-cta-link">
+            <Button
+              variant={plan.cta.variant}
+              size="md"
+              fullWidth
+              className="pricing-cta-btn"
+            >
+              {plan.cta.label}
+            </Button>
+          </Link>
+        ) : (
+          <div className="pricing-cta-link">
+            <Button
+              type="button"
+              variant={plan.cta.variant}
+              size="md"
+              fullWidth
+              disabled={isStartingCheckout}
+              onClick={handlePlanCheckout}
+              className="pricing-cta-btn"
+            >
+              {isStartingCheckout ? 'Loading...' : plan.cta.label}
+            </Button>
+          </div>
+        )}
 
         {/* Features Subheading */}
         <h4 className="pricing-features-heading">{plan.featuresHeading}</h4>

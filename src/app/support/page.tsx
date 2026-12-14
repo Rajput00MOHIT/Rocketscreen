@@ -12,9 +12,14 @@ import {
 } from '@/data/support/supportCategories';
 
 export const metadata: Metadata = {
-  title: 'Support Portal',
+  title: 'RocketScreens Support: Help Articles, Videos & Contact',
   description:
-    'Search our knowledge base, explore setup guides, or reach out to our support crew.',
+    'Get help with RocketScreens: search the knowledge base, pair players, connect apps, fix display issues or contact our support team.',
+  openGraph: {
+    title: 'RocketScreens support',
+    description: 'Answers, videos and help from our team.',
+    type: 'website',
+  },
 };
 
 export default function SupportPage() {

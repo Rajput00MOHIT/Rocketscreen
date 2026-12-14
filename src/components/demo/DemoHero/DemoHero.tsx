@@ -11,9 +11,9 @@ export interface DemoHeroProps {
 }
 
 export function DemoHero({
-  badgeText = 'Book a Demo',
-  heading = "Let's Connect & Get Started",
-  description = 'Book a quick demo to explore how RocketScreens simplifies digital signage and transforms your screens.',
+  badgeText = 'Book a demo',
+  heading = 'See RocketScreens with your own apps and screens',
+  description = 'In a 20-minute live demo, a RocketScreens specialist shows how your dashboards, announcements and players would work, and answers setup and pricing questions.',
   className = '',
   children,
 }: DemoHeroProps) {

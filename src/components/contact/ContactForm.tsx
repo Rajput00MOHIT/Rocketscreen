@@ -124,8 +124,8 @@ export function ContactForm() {
           </div>
           <h2 className="demo-form-success-title">Message Received</h2>
           <p className="demo-form-success-text">
-            Thank you, <strong>{firstName.trim()}</strong>! We&apos;ve received your inquiry and
-            our team will get back to you shortly.
+            Thanks, <strong>{firstName.trim()}</strong> — your message is with our team.
+            We&apos;ll reply within one business day.
           </p>
           <button
             type="button"
@@ -137,7 +137,7 @@ export function ContactForm() {
         </div>
       ) : (
         <form onSubmit={handleSubmit} noValidate className="demo-form">
-          <h2 className="contact-form-heading">We are here to help. Ask away!</h2>
+          <h2 className="contact-form-heading">How can we help?</h2>
 
           {submitError && (
             <div className="demo-form-alert" role="alert">
@@ -206,7 +206,7 @@ export function ContactForm() {
           <div className="contact-form-row">
             <div className="demo-form-field">
               <label htmlFor="contact-email" className="demo-form-label">
-                Email <span className="demo-form-required">*</span>
+                Work email <span className="demo-form-required">*</span>
               </label>
               <input
                 id="contact-email"
@@ -270,7 +270,7 @@ export function ContactForm() {
 
             <div className="demo-form-field">
               <label htmlFor="contact-preferred-time" className="demo-form-label">
-                Preferred time
+                Best time to call
               </label>
               <PreferredTimePicker
                 id="contact-preferred-time"
@@ -308,7 +308,7 @@ export function ContactForm() {
                 <span>Submitting...</span>
               </span>
             ) : (
-              'Submit'
+              'Send message'
             )}
           </button>
         </form>

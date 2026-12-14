@@ -1,8 +1,8 @@
 import type { StaticImageData } from 'next/image';
-import accountImg from '@/assets/video tutorial/integration/account.png';
-import navigateImg from '@/assets/video tutorial/integration/navigate.png';
-import createImg from '@/assets/video tutorial/integration/create.png';
-import uploadImg from '@/assets/video tutorial/integration/upload.png';
+import accountImg from '@/assets/video-tutorials/integration/account.png';
+import navigateImg from '@/assets/video-tutorials/integration/navigate.png';
+import createImg from '@/assets/video-tutorials/integration/create.png';
+import uploadImg from '@/assets/video-tutorials/integration/upload.png';
 
 export type TutorialCategory =
   | 'All'

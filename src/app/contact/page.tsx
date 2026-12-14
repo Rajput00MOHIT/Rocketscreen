@@ -5,9 +5,14 @@ import { ContactForm } from '@/components/contact/ContactForm';
 import { Footer, FixedBottomCTA } from '@/components/layout';
 
 export const metadata: Metadata = {
-  title: 'Contact Us',
+  title: 'Contact RocketScreens | Sales, Support & Partnerships',
   description:
-    'Get in touch with the RocketScreens team for product questions, enterprise plans, or support.',
+    'Questions about RocketScreens plans, integrations or your account? Message our Texas-based team or email info@rocketscreens.com. Reply within 1 business day.',
+  openGraph: {
+    title: 'Contact RocketScreens',
+    description: 'Talk to our team about plans, integrations or support.',
+    type: 'website',
+  },
 };
 
 export default function ContactPage() {
@@ -15,9 +20,9 @@ export default function ContactPage() {
     <div className="flex-1 flex flex-col justify-between">
       <main className="flex-1 flex flex-col" id="main-content">
         <DemoHero
-          badgeText="Contact Us"
-          heading="Get in Touch with RocketScreens"
-          description="Have questions about digital signage, integrations, or enterprise plans? Reach out to our team and we'll get right back to you."
+          badgeText="Contact us"
+          heading="Talk to the RocketScreens team"
+          description="Questions about plans, integrations, hardware or an existing account? Send us a message and we'll reply within one business day. You can also email info@rocketscreens.com."
         >
           <ContactForm />
         </DemoHero>

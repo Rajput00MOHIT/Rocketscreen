@@ -18,10 +18,10 @@ export interface PricingHeroProps {
 }
 
 export function PricingHero({
-  badgeText = 'Explore Pricing',
-  headingLine1 = 'Simple Pricing. Powerful',
-  headingLine2 = 'Digital Signage.',
-  description = 'Find the right plan to manage screens, content, and business apps.',
+  badgeText = 'Pricing',
+  headingLine1 = 'Pricing per screen.',
+  headingLine2 = 'Start free for 14 days.',
+  description = 'Pay for each screen you run. Every plan starts with a 14-day free trial — no credit card required.',
   className = '',
 }: PricingHeroProps) {
   return (

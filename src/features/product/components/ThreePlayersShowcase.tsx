@@ -3,9 +3,9 @@
 import React, { useEffect, useRef, useState } from 'react';
 import Image, { StaticImageData } from 'next/image';
 import { Container } from '@/components/ui';
-import dedicatedImg from '@/assets/product/3 way/Dedicated.png';
-import computerImg from '@/assets/product/3 way/Computer.png';
-import noHardwareImg from '@/assets/product/3 way/No Hardware.png';
+import dedicatedImg from '@/assets/product/three-way/dedicated.png';
+import computerImg from '@/assets/product/three-way/computer.png';
+import noHardwareImg from '@/assets/product/three-way/no-hardware.png';
 import './three-players-showcase.css';
 
 export interface PlayerDetailItem {
@@ -24,50 +24,50 @@ export const THREE_PLAYERS_DATA: readonly PlayerDetailItem[] = [
   {
     id: 'physical',
     label: 'Physical Player',
-    headingLine1: 'Dedicated Hardware',
-    headingLine2: 'Effortless Display',
+    headingLine1: 'Best for always-on',
+    headingLine2: 'screens',
     description:
-      'Turn any display into digital signage. Connect a media player, install RocketScreens, and start showcasing your content.',
+      "Plug a supported media player — such as an Amazon Fire TV Stick or an Android media player — into the TV's HDMI port, install the RocketScreens app from the device's app store, and claim the player in your account.",
     benefits: [
-      'Dedicated hardware connection',
-      'Supports real-time content updates',
-      'Reliable digital signage experience',
+      'Runs full-time without tying up a computer',
+      'Keeps playing cached content if the network drops',
+      'App updates automatically on Fire TV when enabled',
     ],
     visualSide: 'right',
     image: dedicatedImg,
-    imageAlt: 'RocketScreens Physical Media Player hardware device',
+    imageAlt: 'Compact RocketScreens media player connected to a TV',
   },
   {
     id: 'desktop',
     label: 'Desktop Player',
-    headingLine1: 'Computer Connected',
-    headingLine2: 'Displaying',
+    headingLine1: 'Best when a PC is',
+    headingLine2: 'already by the screen',
     description:
-      'Install RocketScreens, connect your computer to a display, and start showcasing content.',
+      'Install the RocketScreens desktop app on a spare computer connected to the display, sign in and claim the player. Useful for meeting rooms, reception desks and kiosks that already have a PC.',
     benefits: [
-      'Easy desktop application setup',
-      'Connect directly to your display',
-      'Use an existing computer',
+      'No new hardware to buy',
+      'Desktop app setup in minutes',
+      'Same channels and scheduling as every other player',
     ],
     visualSide: 'left',
     image: computerImg,
-    imageAlt: 'RocketScreens Desktop Player on an all-in-one computer display',
+    imageAlt: 'RocketScreens Desktop Player running on an all-in-one computer',
   },
   {
     id: 'webtv',
     label: 'WebTV Player',
-    headingLine1: 'No Hardware',
-    headingLine2: 'Just Play',
+    headingLine1: 'Best for a fast start',
+    headingLine2: 'on smart TVs',
     description:
-      'Turn your Smart TV into digital signage using its browser. Register, claim your player, and start displaying content.',
+      "Open the RocketScreens player registration link in your smart TV's web browser, claim the player in your account, and start playing in seconds. Also works in a PC browser.",
     benefits: [
-      'No dedicated hardware required',
-      'Quick and simple registration',
-      'Also accessible through a compatible PC browser',
+      'Nothing to install',
+      'Ideal for trials and temporary screens',
+      'Available on the Professional plan and above',
     ],
     visualSide: 'right',
     image: noHardwareImg,
-    imageAlt: 'RocketScreens WebTV Player on a Smart TV with media box and remote control',
+    imageAlt: 'RocketScreens WebTV Player on a smart TV with remote control',
   },
 ] as const;
 
@@ -110,10 +110,10 @@ export function ThreePlayersShowcase() {
           <div className="tp-showcase-header">
             <h2 className="tp-showcase-heading">
               <span className="tp-showcase-heading-line">
-                Find the Perfect Way to
+                Which player is right
               </span>
               <span className="tp-showcase-heading-line">
-                Power Your Screens
+                for your screen?
               </span>
             </h2>
           </div>

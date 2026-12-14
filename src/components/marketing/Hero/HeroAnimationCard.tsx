@@ -15,7 +15,16 @@ export function HeroAnimationCard({ className = '' }: HeroAnimationCardProps) {
         muted
         playsInline
         preload="auto"
-        className="hero-card-video"
+        className="hero-card-video hero-card-video--desktop"
+      />
+      <video
+        src="/videos/mobile%20view%20RS.mp4"
+        autoPlay
+        loop
+        muted
+        playsInline
+        preload="auto"
+        className="hero-card-video hero-card-video--mobile"
       />
     </div>
   );

@@ -6,13 +6,13 @@ import {
 import { Footer, FixedBottomCTA } from '@/components/layout';
 
 export const metadata: Metadata = {
-  title: 'Apps & Integrations | RocketScreens Digital Signage',
+  title: 'Apps & Integrations Directory | RocketScreens Digital Signage',
   description:
-    'Connect, manage, and display your favourite apps and content in one place with RocketScreens.',
+    'Search every app you can display with RocketScreens: Salesforce, Power BI, Tableau, Jira, Google, Microsoft 365, Slack, news, weather and more.',
   openGraph: {
-    title: 'Apps & Integrations | RocketScreens Digital Signage',
+    title: 'Every app you can show on RocketScreens',
     description:
-      'Connect, manage, and display your favourite apps and content in one place with RocketScreens.',
+      'Search the RocketScreens app directory by name or category.',
     type: 'website',
   },
 };

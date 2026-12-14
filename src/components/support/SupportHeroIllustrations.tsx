@@ -1,7 +1,7 @@
 import React from 'react';
 import Image from 'next/image';
-import planetImg from '@/assets/support portal/Planet.png';
-import astronautImg from '@/assets/support portal/Robot.png';
+import planetImg from '@/assets/support-portal/planet.png';
+import astronautImg from '@/assets/support-portal/robot.png';
 
 export function SupportPlanetIllustration() {
   return (

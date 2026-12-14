@@ -7,9 +7,14 @@ import {
 import { Footer, FixedBottomCTA } from '@/components/layout';
 
 export const metadata: Metadata = {
-  title: 'Video Tutorials',
+  title: 'RocketScreens Video Tutorials: Setup, Channels & App Connections',
   description:
-    'Learn to manage content, connect apps, and set up devices with RocketScreens.',
+    'Watch short RocketScreens tutorials: sign up, create a channel, add devices and connect Power BI, Salesforce, Tableau, Jira, Asana and more.',
+  openGraph: {
+    title: 'RocketScreens video tutorials',
+    description: 'From sign-up to a live screen in short videos.',
+    type: 'website',
+  },
 };
 
 export default function VideoTutorialsPage() {

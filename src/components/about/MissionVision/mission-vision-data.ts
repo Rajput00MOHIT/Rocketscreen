@@ -1,6 +1,6 @@
 import type { StaticImageData } from 'next/image';
-import ourMissionImg from '@/assets/about us/Our mission.png';
-import ourVisionImg from '@/assets/about us/our vision.png';
+import ourMissionImg from '@/assets/about-us/our-mission.png';
+import ourVisionImg from '@/assets/about-us/our-vision.png';
 
 export interface MissionVisionItem {
   id: 'mission' | 'vision';

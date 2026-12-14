@@ -4,9 +4,14 @@ import { DemoHero } from '@/components/demo';
 import { Footer, FixedBottomCTA } from '@/components/layout';
 
 export const metadata: Metadata = {
-  title: 'Book a Demo',
+  title: 'Book a RocketScreens Demo | 20-Minute Live Walkthrough',
   description:
-    'Book a quick demo to explore how RocketScreens simplifies digital signage and transforms your screens.',
+    'See your dashboards and announcements on screen in a 20-minute live RocketScreens demo. Get answers on players, integrations and pricing.',
+  openGraph: {
+    title: 'Book a RocketScreens demo',
+    description: 'A 20-minute live walkthrough with your apps and screens.',
+    type: 'website',
+  },
 };
 
 export default function BookADemoPage() {

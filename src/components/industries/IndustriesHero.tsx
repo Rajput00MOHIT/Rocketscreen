@@ -3,7 +3,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import { Container } from '@/components/ui';
-import industriesHeroImg from '@/assets/product/indrusties/hero-image ind.png';
+import industriesHeroImg from '@/assets/product/industries/industries-hero.png';
 import './industries-hero.css';
 
 export interface IndustriesHeroProps {
@@ -15,9 +15,9 @@ export interface IndustriesHeroProps {
 
 export function IndustriesHero({
   badgeText = 'Industries',
-  headingLine1 = 'One Platform.',
-  headingLine2 = 'Every Industry.',
-  description = 'Simplify communication and engage every audience with smarter digital signage.',
+  headingLine1 = 'Digital signage for offices,',
+  headingLine2 = 'campuses, clinics, venues and shops',
+  description = "The same RocketScreens account can run a sales dashboard in an office, a schedule board on a campus and a welcome screen in a lobby. Here's how different organizations use it.",
 }: IndustriesHeroProps) {
   const [isVisible, setIsVisible] = useState(false);
   const heroRef = useRef<HTMLElement>(null);
@@ -72,7 +72,7 @@ export function IndustriesHero({
           <div className={`ind-hero-showcase ${isVisible ? 'is-visible' : ''}`}>
             <Image
               src={industriesHeroImg}
-              alt="RocketScreens central platform connected to retail, analytics, industrial automation, logistics, and business storefronts"
+              alt="RocketScreens platform connected to screens in an office, a store, a warehouse and a clinic"
               priority
               className="ind-hero-showcase-img"
             />

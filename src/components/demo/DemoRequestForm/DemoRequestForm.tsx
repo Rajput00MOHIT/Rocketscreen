@@ -141,8 +141,9 @@ export function DemoRequestForm({ className = '' }: DemoRequestFormProps) {
           </div>
           <h2 className="demo-form-success-title">Demo Request Received</h2>
           <p className="demo-form-success-text">
-            Thank you, <strong>{name.trim()}</strong>! We&apos;ve received your request for{' '}
-            <strong>{email.trim()}</strong> and our team will reach out shortly.
+            Thanks, <strong>{name.trim()}</strong> — we&apos;ve received your request for{' '}
+            <strong>{email.trim()}</strong>. We&apos;ll email you to confirm a time within one
+            business day.
           </p>
           <button
             type="button"
@@ -192,7 +193,7 @@ export function DemoRequestForm({ className = '' }: DemoRequestFormProps) {
           {/* Email Field */}
           <div className="demo-form-field">
             <label htmlFor="demo-email" className="demo-form-label">
-              Email <span className="demo-form-required">*</span>
+              Work email <span className="demo-form-required">*</span>
             </label>
             <input
               id="demo-email"
@@ -282,7 +283,7 @@ export function DemoRequestForm({ className = '' }: DemoRequestFormProps) {
                 <span>Submitting...</span>
               </span>
             ) : (
-              'Submit'
+              'Request my demo'
             )}
           </button>
         </form>

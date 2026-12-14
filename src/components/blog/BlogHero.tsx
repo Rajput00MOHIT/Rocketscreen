@@ -13,10 +13,10 @@ export interface BlogHeroProps {
 }
 
 export function BlogHero({
-  badgeText = 'Blogs',
-  headingLine1 = 'Smarter Communication',
-  headingLine2 = 'with RocketScreens',
-  description = 'Simplify communication and engage audiences with digital screens.',
+  badgeText = 'Blog',
+  headingLine1 = 'Ideas for putting',
+  headingLine2 = 'your business on screen',
+  description = 'Practical guides on live dashboards, workplace communication and choosing digital signage software — from the RocketScreens team.',
   className = '',
 }: BlogHeroProps) {
   return (

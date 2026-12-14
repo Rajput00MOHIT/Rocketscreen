@@ -12,30 +12,30 @@ export interface SpaceItem {
 
 export const SPACES_DATA: readonly SpaceItem[] = [
   {
-    id: 'one-platform',
-    title: 'One Platform. Different Spaces.',
-    titleLine1: 'One Platform.',
-    titleLine2: 'Different Spaces.',
+    id: 'offices-lobbies',
+    title: 'Offices & Lobbies',
+    titleLine1: 'Offices &',
+    titleLine2: 'Lobbies',
     description:
-      'Company news, dashboards, announcements, and visitor information.',
+      'Company news, dashboards, announcements and visitor welcomes.',
   },
   {
     id: 'retail-spaces',
     title: 'Retail Spaces',
     description:
-      'Product highlights, promotions, branded visuals, and social content.',
+      'Product highlights, offers, branded visuals and social posts.',
   },
   {
     id: 'operations-areas',
     title: 'Operations Areas',
     description:
-      'Performance metrics, project updates, and relevant team information.',
+      'Performance metrics, safety notices and shift updates.',
   },
   {
     id: 'meeting-shared-spaces',
-    title: 'Meeting and Shared Spaces',
+    title: 'Meeting & Shared Spaces',
     description:
-      'Presentations, schedules, project updates, and shared information.',
+      'Room schedules, presentations and project updates.',
   },
 ] as const;
 

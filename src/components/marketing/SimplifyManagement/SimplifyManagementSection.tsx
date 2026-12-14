@@ -4,7 +4,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Container } from '@/components/ui';
-import simplifyImg from '@/assets/simplyfy section.png';
+import simplifyImg from '@/assets/simplify-section.png';
 import { PinkArrowIcon, WhiteArrowIcon } from './SimplifyIcons';
 import { NAV_ACTIONS } from '@/lib/constants/navigation';
 import './simplify-management.css';

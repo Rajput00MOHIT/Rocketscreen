@@ -1,9 +1,9 @@
 import type { StaticImageData } from 'next/image';
 import { ROUTES } from '@/lib/constants/routes';
-import simplicityImg from '@/assets/about us/everything we do/Simplycity.png';
-import connectionImg from '@/assets/about us/everything we do/connection.png';
-import innovationImg from '@/assets/about us/everything we do/innovation.png';
-import reliabilityImg from '@/assets/about us/everything we do/Reliability.png';
+import simplicityImg from '@/assets/about-us/everything-we-do/simplicity.png';
+import connectionImg from '@/assets/about-us/everything-we-do/connection.png';
+import innovationImg from '@/assets/about-us/everything-we-do/innovation.png';
+import reliabilityImg from '@/assets/about-us/everything-we-do/reliability.png';
 
 export interface CoreValueItem {
   id: string;

@@ -14,10 +14,10 @@ export interface ThreePlayersHeroProps {
 }
 
 export function ThreePlayersHero({
-  badgeText = 'Support Portal',
-  headingLine1 = 'One Platform. Three Ways',
-  headingLine2 = 'to Power Your Screens.',
-  description = 'Choose the right player for your setup and easily display, manage, and update content across your screens.',
+  badgeText = 'Players',
+  headingLine1 = 'Three ways to put',
+  headingLine2 = 'RocketScreens on a screen',
+  description = "Use a small media player, a computer you already have, or just your smart TV's web browser. Every player runs the same channels and is managed from the same account.",
 }: ThreePlayersHeroProps) {
   const [isVisible, setIsVisible] = useState(false);
   const heroRef = useRef<HTMLElement>(null);
@@ -72,7 +72,7 @@ export function ThreePlayersHero({
           <div className={`tp-hero-showcase ${isVisible ? 'is-visible' : ''}`}>
             <Image
               src={heroPlayersImg}
-              alt="RocketScreens desktop display, flat-screen TV, compact media player, and remote control"
+              alt="RocketScreens running on a desktop display, a flat-screen TV with a media player, and a smart TV with remote"
               priority
               className="tp-hero-showcase-img"
             />

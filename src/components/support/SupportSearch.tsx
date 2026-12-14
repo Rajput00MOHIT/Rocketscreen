@@ -26,7 +26,7 @@ export function SupportSearch({
   onSearchSubmit,
   suggestedKeywords = SUPPORT_SUGGESTED_KEYWORDS,
   onSuggestionSelect,
-  placeholder = 'Search Your Question',
+  placeholder = 'Search help articles — e.g. pair a Fire TV, Power BI, offline',
   className = '',
 }: SupportSearchProps) {
   const [internalQuery, setInternalQuery] = useState('');

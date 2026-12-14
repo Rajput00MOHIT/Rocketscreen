@@ -49,13 +49,13 @@ export function NotFoundPage({ className = '' }: NotFoundPageProps) {
 
         {/* Main Error Heading */}
         <h1 className={styles.heading}>
-          Look like this screen has gone off the grid
+          This screen has gone off the grid
         </h1>
 
         {/* Supporting Description */}
         <p className={styles.description}>
-          We searched every channel, checked every player, and scanned every
-          display. But this page isn&apos;t broadcasting anymore
+          We checked every channel and player, but this page isn&apos;t
+          broadcasting. It may have moved.
         </p>
 
         {/* Back to Homepage CTA */}

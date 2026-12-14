@@ -10,10 +10,42 @@ import { FAQSection } from '@/components/marketing';
 import { Footer, FixedBottomCTA } from '@/components/layout';
 
 export const metadata: Metadata = {
-  title: 'Business Solutions',
+  title: 'Digital Signage Solutions for Sales, IT & Operations | RocketScreens',
   description:
-    'Screens That Work for Your Business. Share the right content with every team across connected screens using RocketScreens.',
+    'Live sales leaderboards, IT status boards, campaign results and operations KPIs on office screens. See how each team uses RocketScreens.',
+  openGraph: {
+    title: 'What each team can do with RocketScreens',
+    description: 'Sales, IT, marketing, operations and support use cases.',
+    type: 'website',
+  },
 };
+
+const SOLUTIONS_FAQ_ITEMS = [
+  {
+    id: 'departments-manage-screens',
+    question: 'Can each department manage its own screens?',
+    answer:
+      'Yes. Use workspaces and player groups so sales, IT and operations each control their own channels.',
+  },
+  {
+    id: 'what-is-rocketrankings',
+    question: 'What is RocketRankings?',
+    answer:
+      "RocketRankings is RocketScreens' live leaderboard app. It ranks reps by metrics from Salesforce or HubSpot and shows the leaderboard on office screens.",
+  },
+  {
+    id: 'dashboard-access-security',
+    question: 'Can I show dashboards without giving viewers access to the source app?',
+    answer:
+      "Screens display the dashboard you connect; viewers don't log in. For Power BI, RocketScreens states there's no need to share login credentials or public links.",
+  },
+  {
+    id: 'automatic-screen-updates',
+    question: 'Do screens update automatically?',
+    answer:
+      'Yes — app content refreshes from the source and channel changes are pushed to every assigned screen.',
+  },
+] as const;
 
 export default function SolutionsPage() {
   return (
@@ -32,7 +64,7 @@ export default function SolutionsPage() {
         <AchieveSpacesSection />
 
         {/* Section 6: Everything You Need to Know (FAQ + "Still have question?" CTA) */}
-        <FAQSection />
+        <FAQSection items={SOLUTIONS_FAQ_ITEMS} />
 
         {/* Global Footer */}
         <Footer />

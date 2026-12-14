@@ -1,8 +1,8 @@
 import React from 'react';
 import Image, { StaticImageData } from 'next/image';
-import physicalImg from '@/assets/digital singnage /physical.png';
-import desktopImg from '@/assets/digital singnage /desktop.png';
-import webImg from '@/assets/digital singnage /Web.png';
+import physicalImg from '@/assets/digital-signage/physical.png';
+import desktopImg from '@/assets/digital-signage/desktop.png';
+import webImg from '@/assets/digital-signage/web.png';
 import bgDottedImg from '@/assets/bg.png';
 import { PlayerTypeId } from './PlayerConnectionDiagram';
 

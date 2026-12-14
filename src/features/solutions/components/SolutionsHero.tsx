@@ -1,7 +1,7 @@
 import React from 'react';
 import Image from 'next/image';
 import { Container } from '@/components/ui';
-import solutionsHeroImg from '@/assets/SOlution page hero imgae.png';
+import solutionsHeroImg from '@/assets/Solution/solution-hero.png';
 import './solutions-hero.css';
 
 export interface SolutionsHeroProps {
@@ -16,10 +16,10 @@ export interface SolutionsHeroProps {
 }
 
 export function SolutionsHero({
-  badgeText = 'Business Solutions',
-  headingLine1 = 'Screens That Work for',
-  headingLine2 = 'Your Business',
-  description = 'Share the right content with every team across connected screens using RocketScreens.',
+  badgeText = 'Solutions',
+  headingLine1 = 'Screens that help every',
+  headingLine2 = 'team hit its numbers',
+  description = 'Sales leaderboards, IT status boards, campaign results, operations KPIs and support queues — each team runs its own screens from the same RocketScreens account.',
 }: SolutionsHeroProps) {
   return (
     <section
@@ -50,7 +50,7 @@ export function SolutionsHero({
             <div className="solutions-hero-img-wrapper">
               <Image
                 src={solutionsHeroImg}
-                alt="RocketScreens connected business displays network connecting team content, tools, and digital signage"
+                alt="RocketScreens network sending different dashboards to sales, IT and operations screens"
                 priority
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 90vw, 1020px"
                 className="solutions-hero-img"

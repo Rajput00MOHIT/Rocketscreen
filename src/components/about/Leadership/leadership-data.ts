@@ -1,6 +1,6 @@
 import type { StaticImageData } from 'next/image';
-import scottPreszlerImg from '@/assets/about us/CEO.png';
-import nickPadgettImg from '@/assets/about us/Director.png';
+import scottPreszlerImg from '@/assets/about-us/ceo.png';
+import nickPadgettImg from '@/assets/about-us/director.png';
 
 export interface LeadershipMember {
   id: string;

@@ -3,7 +3,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import { Container } from '@/components/ui';
-import betterWayImg from '@/assets/about us/A better way.png';
+import betterWayImg from '@/assets/about-us/a-better-way.png';
 import './about-story.css';
 
 export interface AboutStoryProps {

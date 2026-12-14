@@ -13,8 +13,8 @@ export interface AchieveSpacesSectionProps {
 }
 
 export function AchieveSpacesSection({
-  headingLine1 = 'What Do You Want',
-  headingLine2 = 'to Achieve?',
+  headingLine1 = 'One platform,',
+  headingLine2 = 'different spaces',
   spaces = SPACES_DATA,
 }: AchieveSpacesSectionProps) {
   return (

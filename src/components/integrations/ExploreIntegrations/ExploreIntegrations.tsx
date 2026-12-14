@@ -37,7 +37,7 @@ export function ExploreIntegrations({
         {/* Section Heading */}
         <div className="explore-integrations-header">
           <h2 id="explore-integrations-title" className="explore-integrations-title">
-            Explore Our Integrations
+            Popular integrations
           </h2>
         </div>
 

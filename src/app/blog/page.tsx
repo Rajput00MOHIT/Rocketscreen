@@ -5,9 +5,14 @@ import { Footer, FixedBottomCTA } from '@/components/layout';
 import { BLOG_CATEGORIES, BLOG_POSTS } from '@/data/blog/blogData';
 
 export const metadata: Metadata = {
-  title: 'Blog',
+  title: 'RocketScreens Blog: Dashboards, Workplace Screens & Digital Signage',
   description:
-    'Insights, product updates, and smarter communication strategies from RocketScreens.',
+    'Guides on showing Power BI, Salesforce and other dashboards on TVs, keeping teams informed and choosing the right digital signage software.',
+  openGraph: {
+    title: 'RocketScreens blog',
+    description: 'Practical guides for business screens.',
+    type: 'website',
+  },
 };
 
 export default function BlogPage() {

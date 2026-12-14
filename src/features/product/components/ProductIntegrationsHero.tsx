@@ -3,7 +3,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import { Container } from '@/components/ui';
-import heroIntegrationsImg from '@/assets/product/app integration/hero image of app and integration.png';
+import heroIntegrationsImg from '@/assets/product/app-integration/app-integration-hero.png';
 import './product-integrations-hero.css';
 
 export interface ProductIntegrationsHeroProps {
@@ -15,9 +15,9 @@ export interface ProductIntegrationsHeroProps {
 
 export function ProductIntegrationsHero({
   badgeText = 'Apps & Integrations',
-  headingLine1 = 'Connect Your Apps. Power',
-  headingLine2 = 'Your Screens.',
-  description = 'Connect, manage, and display your favourite apps and content in one place with RocketScreens.',
+  headingLine1 = 'Every app you can show on',
+  headingLine2 = 'a RocketScreens screen',
+  description = 'Search the full list of apps, dashboards, news feeds and content types you can add to a channel — from Salesforce and Power BI to Google Calendar, Slack and live weather. Pro apps are included on the Professional plan and above.',
 }: ProductIntegrationsHeroProps) {
   const [isVisible, setIsVisible] = useState(false);
   const heroRef = useRef<HTMLElement>(null);
@@ -72,7 +72,7 @@ export function ProductIntegrationsHero({
           <div className={`pi-hero-showcase ${isVisible ? 'is-visible' : ''}`}>
             <Image
               src={heroIntegrationsImg}
-              alt="RocketScreens central display connected to Asana, YouTube, and Confluence screens"
+              alt="RocketScreens display connected to Asana, YouTube and Confluence screens"
               priority
               className="pi-hero-showcase-img"
             />

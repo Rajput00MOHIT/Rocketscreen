@@ -1,7 +1,7 @@
 import React from 'react';
 import Image from 'next/image';
 import { Container } from '@/components/ui';
-import heroLaptopImg from '@/assets/about us/hero image.png';
+import heroLaptopImg from '@/assets/about-us/hero-image.png';
 import './about-hero.css';
 
 export interface AboutHeroProps {
