@@ -4,5 +4,6 @@ export * from './BlogListingHeader';
 export * from './BlogSearch';
 export * from './BlogCategoryFilter';
 export * from './BlogCard';
+export * from './BlogBannerIllustration';
 export * from './BlogGrid';
 export * from './BlogPagination';

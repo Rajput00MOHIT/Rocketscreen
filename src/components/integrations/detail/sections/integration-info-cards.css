@@ -1,0 +1,142 @@
+/* ==========================================================================
+   Integration Detail Information Cards (Requirements / Accessibility / Use Cases)
+   ========================================================================== */
+
+.id-info-section {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 56px 0 64px;
+}
+
+@media (min-width: 768px) {
+  .id-info-section {
+    padding: 72px 0 80px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .id-info-section {
+    padding: 84px 0 96px;
+  }
+}
+
+.id-info-inner {
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.id-info-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+@media (min-width: 768px) {
+  .id-info-header {
+    margin-bottom: 52px;
+  }
+}
+
+.id-info-heading {
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 500;
+  color: #17171c;
+  letter-spacing: -0.025em;
+  margin: 0 auto;
+}
+
+.id-info-heading-line {
+  display: block;
+}
+
+@media (min-width: 640px) {
+  .id-info-heading {
+    font-size: 32px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .id-info-heading {
+    font-size: 36px;
+  }
+}
+
+/* 3-Column Equal Width Card Grid */
+.id-info-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  align-items: stretch;
+}
+
+@media (min-width: 640px) {
+  .id-info-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+}
+
+@media (min-width: 768px) {
+  .id-info-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+  }
+}
+
+.id-info-card {
+  background-color: #f8f8fb;
+  border-radius: 4px;
+  padding: 36px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+@media (min-width: 1024px) {
+  .id-info-card {
+    padding: 40px 30px;
+  }
+}
+
+.id-info-icon-box {
+  width: 52px;
+  height: 52px;
+  border-radius: 6px;
+  background-color: #fdf1f7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 32px;
+  flex-shrink: 0;
+}
+
+.id-info-card-title {
+  font-size: 16px;
+  line-height: 1.35;
+  font-weight: 600;
+  color: #17171c;
+  margin: 0 0 10px 0;
+}
+
+@media (min-width: 1024px) {
+  .id-info-card-title {
+    font-size: 17px;
+  }
+}
+
+.id-info-card-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.id-info-card-item {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #5c5c66;
+}

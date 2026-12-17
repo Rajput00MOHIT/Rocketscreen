@@ -366,3 +366,259 @@
   flex-direction: column;
   gap: 12px;
 }
+
+/* ==========================================================================
+   Product Mega Menu with Our Impact Sidebar
+   ========================================================================== */
+.rs-mega-menu {
+  position: fixed;
+  top: 68px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(1240px, calc(100vw - 32px));
+  max-height: calc(100vh - 84px);
+  overflow-y: auto;
+  background-color: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #eceef2;
+  box-shadow: 0 24px 56px rgba(17, 17, 24, 0.14);
+  z-index: 60;
+  display: grid;
+  grid-template-columns: 1fr;
+  animation: rs-dropdown-enter 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Invisible hover bridge so moving cursor from Product trigger down to menu stays open */
+.rs-mega-menu::before {
+  content: '';
+  position: fixed;
+  top: 52px;
+  left: 0;
+  right: 0;
+  height: 20px;
+}
+
+@media (min-width: 1024px) {
+  .rs-mega-menu {
+    grid-template-columns: minmax(0, 76%) minmax(0, 24%);
+    overflow: hidden;
+  }
+
+  .rs-mega-menu--resources {
+    grid-template-columns: minmax(0, 75%) minmax(0, 25%);
+  }
+}
+
+.rs-mega-products {
+  padding: 24px 28px 28px;
+  background-color: #ffffff;
+}
+
+@media (min-width: 1024px) {
+  .rs-mega-products {
+    padding: 28px 32px 32px;
+  }
+}
+
+.rs-mega-heading {
+  font-size: 20px;
+  line-height: 1.25;
+  font-weight: 700;
+  color: #171b2a;
+  margin: 0 0 18px 0;
+  letter-spacing: -0.02em;
+}
+
+.rs-mega-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+@media (min-width: 640px) {
+  .rs-mega-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .rs-mega-cards-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .rs-mega-cards-grid--cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+}
+
+.rs-mega-card {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border: 1px solid #eceef2;
+  border-radius: 14px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.rs-mega-card:hover,
+.rs-mega-card.is-active {
+  border-color: #f3c4dc;
+  box-shadow: 0 10px 24px rgba(217, 28, 138, 0.08);
+  transform: translateY(-2px);
+}
+
+.rs-mega-card-media {
+  width: 100%;
+  height: 122px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  overflow: hidden;
+}
+
+.rs-mega-card-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.rs-mega-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 16px 16px 18px;
+}
+
+.rs-mega-card-title {
+  font-size: 16px;
+  line-height: 1.3;
+  font-weight: 600;
+  color: #171b2a;
+  margin: 0 0 8px 0;
+}
+
+.rs-mega-card-desc {
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: #5c5c66;
+  margin: 0 0 16px 0;
+  flex: 1;
+}
+
+.rs-mega-card-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #d91c8a;
+}
+
+.rs-mega-card-arrow {
+  transition: transform 0.15s ease;
+}
+
+.rs-mega-card:hover .rs-mega-card-arrow {
+  transform: translateX(3px);
+}
+
+/* Right Section: Our Impact Gradient Sidebar */
+.rs-mega-impact {
+  background: linear-gradient(155deg, #e41e8a 0%, #ef4f70 55%, #f58145 100%);
+  padding: 24px 22px 26px;
+  display: flex;
+  flex-direction: column;
+}
+
+.rs-mega-impact-label {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin-bottom: 14px;
+}
+
+.rs-mega-impact-card {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 22px 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.rs-mega-impact-logo {
+  margin-bottom: 18px;
+}
+
+.rs-mega-impact-logo-img {
+  display: block;
+  width: 128px;
+  height: auto;
+  object-fit: contain;
+}
+
+.rs-mega-impact-heading {
+  font-size: 17px;
+  line-height: 1.32;
+  font-weight: 700;
+  color: #171b2a;
+  margin: 0 0 8px 0;
+}
+
+.rs-mega-impact-desc {
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: #5c5c66;
+  margin: 0;
+}
+
+.rs-mega-impact-divider {
+  width: 100%;
+  height: 1px;
+  border: none;
+  background-color: #eceef2;
+  margin: 18px 0;
+}
+
+.rs-mega-impact-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: auto;
+}
+
+.rs-mega-impact-stat-value {
+  font-size: 24px;
+  line-height: 1.15;
+  font-weight: 700;
+  color: #e41e8a;
+  margin-bottom: 4px;
+}
+
+.rs-mega-impact-stat-label {
+  font-size: 12px;
+  line-height: 1.35;
+  color: #5c5c66;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rs-mega-menu {
+    animation: none;
+  }
+
+  .rs-mega-card,
+  .rs-mega-card-arrow {
+    transition: none;
+  }
+}

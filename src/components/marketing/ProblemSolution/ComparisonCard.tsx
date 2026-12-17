@@ -7,6 +7,7 @@ export interface ComparisonCardProps {
   variant: ProductPreviewVariant;
   isVisible: boolean;
   delayMs?: number;
+  customPreview?: React.ReactNode;
 }
 
 export function ComparisonCard({
@@ -15,6 +16,7 @@ export function ComparisonCard({
   variant,
   isVisible,
   delayMs = 0,
+  customPreview,
 }: ComparisonCardProps) {
   return (
     <div
@@ -28,10 +30,12 @@ export function ComparisonCard({
         <p className="ps-card-description">{description}</p>
       </div>
 
-      <ProductPreview
-        variant={variant}
-        altText={`${badgeLabel} interface visualization`}
-      />
+      {customPreview ?? (
+        <ProductPreview
+          variant={variant}
+          altText={`${badgeLabel} interface visualization`}
+        />
+      )}
     </div>
   );
 }

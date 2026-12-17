@@ -42,11 +42,37 @@ export const MARKETING_NAV_ITEMS: readonly NavItem[] = [
         href: ROUTES.marketing.industries,
         description: 'Smart digital signage tailored for every space and industry',
       },
+      {
+        label: 'Recipes',
+        href: ROUTES.marketing.recipes,
+        description: 'Ready-to-use digital signage content combinations for every team',
+      },
     ],
   },
-  { label: 'Solutions', href: ROUTES.marketing.solutions, hasDropdown: true },
+  { label: 'Solutions', href: ROUTES.marketing.solutions, hasDropdown: false },
   { label: 'Integrations', href: ROUTES.marketing.integrations, hasDropdown: false },
-  { label: 'Resources', href: ROUTES.marketing.resources, hasDropdown: false },
+  {
+    label: 'Resources',
+    href: ROUTES.marketing.resources,
+    hasDropdown: true,
+    dropdownItems: [
+      {
+        label: 'Video Tutorials',
+        href: ROUTES.marketing.videoTutorials,
+        description: 'Watch step-by-step tutorials to master digital signage',
+      },
+      {
+        label: 'Blog',
+        href: ROUTES.marketing.blog,
+        description: 'Explore digital signage tips, trends, and ideas',
+      },
+      {
+        label: 'Knowledge Base',
+        href: ROUTES.marketing.support,
+        description: 'Find guides and solutions for apps and screen management',
+      },
+    ],
+  },
   { label: 'Pricing', href: ROUTES.marketing.pricing, hasDropdown: false },
 ] as const;
 

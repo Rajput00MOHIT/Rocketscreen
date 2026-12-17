@@ -1,7 +1,7 @@
 import React from 'react';
-import Image from 'next/image';
 import Link from 'next/link';
 import type { BlogPost } from '@/data/blog/blogData';
+import { BlogBannerIllustration } from './BlogBannerIllustration';
 
 export interface BlogCardProps {
   post: BlogPost;
@@ -13,12 +13,7 @@ export function BlogCard({ post, href, className = '' }: BlogCardProps) {
   const cardContent = (
     <>
       <div className="blog-card-image-wrap">
-        <Image
-          src={post.thumbnail}
-          alt={post.title}
-          sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 380px"
-          className="blog-card-image"
-        />
+        <BlogBannerIllustration post={post} className="blog-card-image" />
       </div>
 
       <div className="blog-card-body">

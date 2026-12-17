@@ -1,0 +1,245 @@
+/* ==========================================================================
+   Integration Detail Benefits & Features Section Styles
+   ========================================================================== */
+
+.id-bf-section {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 56px 0 64px;
+}
+
+@media (min-width: 768px) {
+  .id-bf-section {
+    padding: 72px 0 80px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .id-bf-section {
+    padding: 84px 0 96px;
+  }
+}
+
+.id-bf-inner {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.id-bf-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+@media (min-width: 768px) {
+  .id-bf-header {
+    margin-bottom: 64px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .id-bf-header {
+    margin-bottom: 72px;
+  }
+}
+
+.id-bf-section-heading {
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 600;
+  color: #17171c;
+  letter-spacing: -0.025em;
+  margin: 0 auto;
+}
+
+.id-bf-heading-line {
+  display: block;
+}
+
+@media (min-width: 640px) {
+  .id-bf-section-heading {
+    font-size: 32px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .id-bf-section-heading {
+    font-size: 36px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Alternating Rows
+   -------------------------------------------------------------------------- */
+.id-bf-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+
+@media (min-width: 768px) {
+  .id-bf-rows {
+    gap: 72px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .id-bf-rows {
+    gap: 88px;
+  }
+}
+
+.id-bf-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .id-bf-row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+    gap: 44px;
+  }
+
+  .id-bf-row--reversed {
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+  }
+
+  .id-bf-row--reversed .id-bf-media-col {
+    order: 1;
+  }
+
+  .id-bf-row--reversed .id-bf-text-col {
+    order: 2;
+  }
+}
+
+@media (min-width: 1024px) {
+  .id-bf-row {
+    gap: 64px;
+  }
+}
+
+.id-bf-text-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.id-bf-row-heading {
+  font-size: 24px;
+  line-height: 1.22;
+  font-weight: 600;
+  color: #17171c;
+  letter-spacing: -0.02em;
+  margin: 0 0 14px 0;
+}
+
+@media (min-width: 640px) {
+  .id-bf-row-heading {
+    font-size: 26px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .id-bf-row-heading {
+    font-size: 28px;
+  }
+}
+
+.id-bf-row-description {
+  font-size: 14px;
+  line-height: 1.65;
+  color: #6b6b76;
+  margin: 0 0 24px 0;
+  max-width: 440px;
+}
+
+@media (min-width: 1024px) {
+  .id-bf-row-description {
+    font-size: 15px;
+  }
+}
+
+/* 2x2 Outlined Feature Chips Grid */
+.id-bf-chips-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  width: 100%;
+  max-width: 420px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+@media (min-width: 420px) {
+  .id-bf-chips-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.id-bf-chip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 10px 14px;
+  min-height: 44px;
+  color: #52525b;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+@media (min-width: 1024px) {
+  .id-bf-chip {
+    font-size: 13.5px;
+  }
+}
+
+.id-bf-chip-icon {
+  flex-shrink: 0;
+  color: #52525b;
+}
+
+/* Image Card Container */
+.id-bf-media-col {
+  width: 100%;
+}
+
+.id-bf-image-card {
+  width: 100%;
+  aspect-ratio: 16 / 12;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .id-bf-image-card {
+    padding: 24px 28px;
+  }
+}
+
+.id-bf-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.id-bf-image-placeholder {
+  font-size: 13px;
+  color: #8a8a96;
+  text-align: center;
+}

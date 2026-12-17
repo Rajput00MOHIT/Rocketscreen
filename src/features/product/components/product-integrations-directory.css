@@ -263,6 +263,11 @@
     transform 0.2s ease;
 }
 
+.pi-card--link {
+  text-decoration: none;
+  color: inherit;
+}
+
 .pi-card:hover {
   border-color: #d1d5db;
   box-shadow: 0 8px 24px rgba(17, 17, 24, 0.025);

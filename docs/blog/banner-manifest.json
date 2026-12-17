@@ -1,0 +1,1702 @@
+{
+  "generatedAt": "2026-12-17T07:05:42.246Z",
+  "totalBanners": 212,
+  "banners": [
+    {
+      "slug": "screenly-and-anthias-alternatives",
+      "bannerPath": "/assets/blog-banners/alternatives/screenly-and-anthias-alternatives.webp",
+      "folder": "alternatives",
+      "screenType": "comparison",
+      "visualConcept": "Side-by-side platform comparison highlighting Screenly vs RocketScreens",
+      "bottomLabel": "Screenly Comparison"
+    },
+    {
+      "slug": "xibo-alternatives",
+      "bannerPath": "/assets/blog-banners/alternatives/xibo-alternatives.webp",
+      "folder": "alternatives",
+      "screenType": "comparison",
+      "visualConcept": "Side-by-side platform comparison highlighting Xibo vs RocketScreens",
+      "bottomLabel": "Xibo Comparison"
+    },
+    {
+      "slug": "raydiant-alternative",
+      "bannerPath": "/assets/blog-banners/alternatives/raydiant-alternative.webp",
+      "folder": "alternatives",
+      "screenType": "comparison",
+      "visualConcept": "Side-by-side platform comparison highlighting Raydiant vs RocketScreens",
+      "bottomLabel": "Raydiant Comparison"
+    },
+    {
+      "slug": "novisign-alternatives",
+      "bannerPath": "/assets/blog-banners/alternatives/novisign-alternatives.webp",
+      "folder": "alternatives",
+      "screenType": "comparison",
+      "visualConcept": "Side-by-side platform comparison highlighting NoviSign vs RocketScreens",
+      "bottomLabel": "NoviSign Comparison"
+    },
+    {
+      "slug": "play-digital-signage-alternative",
+      "bannerPath": "/assets/blog-banners/alternatives/play-digital-signage-alternative.webp",
+      "folder": "alternatives",
+      "screenType": "comparison",
+      "visualConcept": "Side-by-side platform comparison highlighting RocketScreens vs RocketScreens",
+      "bottomLabel": "Signage Comparison"
+    },
+    {
+      "slug": "telemetrytv-alternative",
+      "bannerPath": "/assets/blog-banners/alternatives/telemetrytv-alternative.webp",
+      "folder": "alternatives",
+      "screenType": "comparison",
+      "visualConcept": "Side-by-side platform comparison highlighting TelemetryTV vs RocketScreens",
+      "bottomLabel": "TelemetryTV Comparison"
+    },
+    {
+      "slug": "screencloud-alternatives",
+      "bannerPath": "/assets/blog-banners/alternatives/screencloud-alternatives.webp",
+      "folder": "alternatives",
+      "screenType": "comparison",
+      "visualConcept": "Side-by-side platform comparison highlighting ScreenCloud vs RocketScreens",
+      "bottomLabel": "ScreenCloud Comparison"
+    },
+    {
+      "slug": "rise-vision-alternatives",
+      "bannerPath": "/assets/blog-banners/alternatives/rise-vision-alternatives.webp",
+      "folder": "alternatives",
+      "screenType": "comparison",
+      "visualConcept": "Side-by-side platform comparison highlighting Rise Vision vs RocketScreens",
+      "bottomLabel": "Rise Vision Comparison"
+    },
+    {
+      "slug": "digital-signage-platform-for-enterprise",
+      "bannerPath": "/assets/blog-banners/industry-guides/digital-signage-platform-for-enterprise.webp",
+      "folder": "industry-guides",
+      "screenType": "facility",
+      "visualConcept": "Operational uptime, throughput, and operations metrics",
+      "bottomLabel": "Operations TV"
+    },
+    {
+      "slug": "yodeck-alternatives",
+      "bannerPath": "/assets/blog-banners/alternatives/yodeck-alternatives.webp",
+      "folder": "alternatives",
+      "screenType": "comparison",
+      "visualConcept": "Side-by-side platform comparison highlighting Yodeck vs RocketScreens",
+      "bottomLabel": "Yodeck Comparison"
+    },
+    {
+      "slug": "optisigns-alternatives",
+      "bannerPath": "/assets/blog-banners/alternatives/optisigns-alternatives.webp",
+      "folder": "alternatives",
+      "screenType": "comparison",
+      "visualConcept": "Side-by-side platform comparison highlighting OptiSigns vs RocketScreens",
+      "bottomLabel": "OptiSigns Comparison"
+    },
+    {
+      "slug": "digital-signage-control",
+      "bannerPath": "/assets/blog-banners/communication/digital-signage-control.webp",
+      "folder": "communication",
+      "screenType": "control",
+      "visualConcept": "Connected workplace announcements and multi-screen network",
+      "bottomLabel": "Team Alignment"
+    },
+    {
+      "slug": "digital-signage-security-guide-for-shared-screen-data",
+      "bannerPath": "/assets/blog-banners/communication/digital-signage-security-guide-for-shared-screen-data.webp",
+      "folder": "communication",
+      "screenType": "control",
+      "visualConcept": "Connected workplace announcements and multi-screen network",
+      "bottomLabel": "Team Alignment"
+    },
+    {
+      "slug": "digital-signage-platforms-facility-managers",
+      "bannerPath": "/assets/blog-banners/industry-guides/digital-signage-platforms-facility-managers.webp",
+      "folder": "industry-guides",
+      "screenType": "facility",
+      "visualConcept": "Operational uptime, throughput, and facility ops metrics",
+      "bottomLabel": "Facility Ops TV"
+    },
+    {
+      "slug": "excel-reports-on-tv",
+      "bannerPath": "/assets/blog-banners/analytics/excel-reports-on-tv.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "digital-signage-in-transportation",
+      "bannerPath": "/assets/blog-banners/industry-guides/digital-signage-in-transportation.webp",
+      "folder": "industry-guides",
+      "screenType": "facility",
+      "visualConcept": "Operational uptime, throughput, and logistics metrics",
+      "bottomLabel": "Logistics TV"
+    },
+    {
+      "slug": "outdated-metrics-on-enterprise-tv-screens",
+      "bannerPath": "/assets/blog-banners/analytics/outdated-metrics-on-enterprise-tv-screens.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "displaying-salesforce-kpis",
+      "bannerPath": "/assets/blog-banners/analytics/displaying-salesforce-kpis.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for Salesforce",
+      "bottomLabel": "Salesforce TV"
+    },
+    {
+      "slug": "hourly-weather-updates",
+      "bannerPath": "/assets/blog-banners/communication/hourly-weather-updates.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live RocketScreens feed and scheduled media playlist",
+      "bottomLabel": "Dynamic Feeds"
+    },
+    {
+      "slug": "power-bi-for-real-estate-portfolio-managers",
+      "bannerPath": "/assets/blog-banners/analytics/power-bi-for-real-estate-portfolio-managers.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "live-reports-on-office-tvs",
+      "bannerPath": "/assets/blog-banners/analytics/live-reports-on-office-tvs.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "power-bi-for-real-estate",
+      "bannerPath": "/assets/blog-banners/analytics/power-bi-for-real-estate.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "tableau-dashboards-for-financial-services",
+      "bannerPath": "/assets/blog-banners/analytics/tableau-dashboards-for-financial-services.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Tableau",
+      "bottomLabel": "Tableau Dashboards"
+    },
+    {
+      "slug": "monday.com-for-marketing-teams",
+      "bannerPath": "/assets/blog-banners/communication/monday-com-for-marketing-teams.webp",
+      "folder": "communication",
+      "screenType": "project",
+      "visualConcept": "Kanban workflow and task status board for monday.com",
+      "bottomLabel": "monday.com Sync"
+    },
+    {
+      "slug": "digital-signage-for-transportation-industry",
+      "bannerPath": "/assets/blog-banners/industry-guides/digital-signage-for-transportation-industry.webp",
+      "folder": "industry-guides",
+      "screenType": "facility",
+      "visualConcept": "Operational uptime, throughput, and logistics metrics",
+      "bottomLabel": "Logistics TV"
+    },
+    {
+      "slug": "display-excel-reports-on-tv-screens",
+      "bannerPath": "/assets/blog-banners/analytics/display-excel-reports-on-tv-screens.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "salesforce-reporting-best-practices-for-logistics-managers",
+      "bannerPath": "/assets/blog-banners/analytics/salesforce-reporting-best-practices-for-logistics-managers.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for Salesforce",
+      "bottomLabel": "Salesforce TV"
+    },
+    {
+      "slug": "manufacturing-kpis-digital-signage",
+      "bannerPath": "/assets/blog-banners/analytics/manufacturing-kpis-digital-signage.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "microsoft-word-digital-signage",
+      "bannerPath": "/assets/blog-banners/communication/microsoft-word-digital-signage.webp",
+      "folder": "communication",
+      "screenType": "control",
+      "visualConcept": "Connected workplace announcements and multi-screen network",
+      "bottomLabel": "Team Alignment"
+    },
+    {
+      "slug": "databox-dashboards-on-digital-signage",
+      "bannerPath": "/assets/blog-banners/analytics/databox-dashboards-on-digital-signage.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Databox",
+      "bottomLabel": "Databox Dashboards"
+    },
+    {
+      "slug": "zendesk-tickets-on-tv-for-it-department",
+      "bannerPath": "/assets/blog-banners/communication/zendesk-tickets-on-tv-for-it-department.webp",
+      "folder": "communication",
+      "screenType": "project",
+      "visualConcept": "Kanban workflow and task status board for Zendesk",
+      "bottomLabel": "Zendesk Sync"
+    },
+    {
+      "slug": "power-bi-in-the-automotive-industry",
+      "bannerPath": "/assets/blog-banners/analytics/power-bi-in-the-automotive-industry.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "benefits-of-digital-signage-in-the-workplace",
+      "bannerPath": "/assets/blog-banners/communication/benefits-of-digital-signage-in-the-workplace.webp",
+      "folder": "communication",
+      "screenType": "control",
+      "visualConcept": "Connected workplace announcements and multi-screen network",
+      "bottomLabel": "Team Alignment"
+    },
+    {
+      "slug": "canva-digital-signage-integration",
+      "bannerPath": "/assets/blog-banners/communication/canva-digital-signage-integration.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live Canva feed and scheduled media playlist",
+      "bottomLabel": "Canva App"
+    },
+    {
+      "slug": "microsoft-teams-for-sales",
+      "bannerPath": "/assets/blog-banners/communication/microsoft-teams-for-sales.webp",
+      "folder": "communication",
+      "screenType": "control",
+      "visualConcept": "Connected workplace announcements and multi-screen network",
+      "bottomLabel": "Team Alignment"
+    },
+    {
+      "slug": "salesforce-dashboards-for-ecommerce",
+      "bannerPath": "/assets/blog-banners/analytics/salesforce-dashboards-for-ecommerce.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for Salesforce",
+      "bottomLabel": "Salesforce TV"
+    },
+    {
+      "slug": "asana-dashboard-on-tv-screen",
+      "bannerPath": "/assets/blog-banners/communication/asana-dashboard-on-tv-screen.webp",
+      "folder": "communication",
+      "screenType": "project",
+      "visualConcept": "Kanban workflow and task status board for Asana",
+      "bottomLabel": "Asana Sync"
+    },
+    {
+      "slug": "monday.com-digital-signage",
+      "bannerPath": "/assets/blog-banners/communication/monday-com-digital-signage.webp",
+      "folder": "communication",
+      "screenType": "project",
+      "visualConcept": "Kanban workflow and task status board for monday.com",
+      "bottomLabel": "monday.com Sync"
+    },
+    {
+      "slug": "digital-signage-for-data-driven-organizations",
+      "bannerPath": "/assets/blog-banners/analytics/digital-signage-for-data-driven-organizations.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "operations-command-center-with-power-bi-dashboards",
+      "bannerPath": "/assets/blog-banners/analytics/operations-command-center-with-power-bi-dashboards.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "digital-signage-content-types",
+      "bannerPath": "/assets/blog-banners/communication/digital-signage-content-types.webp",
+      "folder": "communication",
+      "screenType": "control",
+      "visualConcept": "Connected workplace announcements and multi-screen network",
+      "bottomLabel": "Team Alignment"
+    },
+    {
+      "slug": "display-google-drive-files-on-office-tvs",
+      "bannerPath": "/assets/blog-banners/digital-signage/display-google-drive-files-on-office-tvs.webp",
+      "folder": "digital-signage",
+      "screenType": "control",
+      "visualConcept": "Centralized multi-screen digital signage management interface",
+      "bottomLabel": "Digital Signage"
+    },
+    {
+      "slug": "recruiting-pipeline-digital-signage",
+      "bannerPath": "/assets/blog-banners/digital-signage/recruiting-pipeline-digital-signage.webp",
+      "folder": "digital-signage",
+      "screenType": "control",
+      "visualConcept": "Centralized multi-screen digital signage management interface",
+      "bottomLabel": "Digital Signage"
+    },
+    {
+      "slug": "display-jira-issues-on-tv-screens",
+      "bannerPath": "/assets/blog-banners/communication/display-jira-issues-on-tv-screens.webp",
+      "folder": "communication",
+      "screenType": "project",
+      "visualConcept": "Kanban workflow and task status board for Jira",
+      "bottomLabel": "Jira Sync"
+    },
+    {
+      "slug": "office-365-calendar-on-tv-screens",
+      "bannerPath": "/assets/blog-banners/communication/office-365-calendar-on-tv-screens.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live RocketScreens feed and scheduled media playlist",
+      "bottomLabel": "Dynamic Feeds"
+    },
+    {
+      "slug": "display-pdf-on-office-tv-screens",
+      "bannerPath": "/assets/blog-banners/digital-signage/display-pdf-on-office-tv-screens.webp",
+      "folder": "digital-signage",
+      "screenType": "control",
+      "visualConcept": "Centralized multi-screen digital signage management interface",
+      "bottomLabel": "Digital Signage"
+    },
+    {
+      "slug": "loop-video-on-tv-screen",
+      "bannerPath": "/assets/blog-banners/communication/loop-video-on-tv-screen.webp",
+      "folder": "communication",
+      "screenType": "control",
+      "visualConcept": "Connected workplace announcements and multi-screen network",
+      "bottomLabel": "Team Alignment"
+    },
+    {
+      "slug": "team-needs-live-dashboards-on-screens",
+      "bannerPath": "/assets/blog-banners/analytics/team-needs-live-dashboards-on-screens.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "display-tableau-dashboards-on-tv-screens-kpi-visibility",
+      "bannerPath": "/assets/blog-banners/analytics/display-tableau-dashboards-on-tv-screens-kpi-visibility.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Tableau",
+      "bottomLabel": "Tableau Dashboards"
+    },
+    {
+      "slug": "workplace-tv-dashboard",
+      "bannerPath": "/assets/blog-banners/communication/workplace-tv-dashboard.webp",
+      "folder": "communication",
+      "screenType": "control",
+      "visualConcept": "Connected workplace announcements and multi-screen network",
+      "bottomLabel": "Team Alignment"
+    },
+    {
+      "slug": "loop-powerpoint-on-tv-screen",
+      "bannerPath": "/assets/blog-banners/digital-signage/loop-powerpoint-on-tv-screen.webp",
+      "folder": "digital-signage",
+      "screenType": "control",
+      "visualConcept": "Centralized multi-screen digital signage management interface",
+      "bottomLabel": "Digital Signage"
+    },
+    {
+      "slug": "countdown-timer-on-office-tv",
+      "bannerPath": "/assets/blog-banners/communication/countdown-timer-on-office-tv.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live RocketScreens feed and scheduled media playlist",
+      "bottomLabel": "Dynamic Feeds"
+    },
+    {
+      "slug": "display-google-calendar-on-office-tv-screen",
+      "bannerPath": "/assets/blog-banners/communication/display-google-calendar-on-office-tv-screen.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live Google Calendar feed and scheduled media playlist",
+      "bottomLabel": "Google Calendar App"
+    },
+    {
+      "slug": "sales-tv-dashboard",
+      "bannerPath": "/assets/blog-banners/analytics/sales-tv-dashboard.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for RocketScreens",
+      "bottomLabel": "Sales Leaderboard"
+    },
+    {
+      "slug": "looker-studio-office-screens",
+      "bannerPath": "/assets/blog-banners/analytics/looker-studio-office-screens.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "power-bi-office-tv-displays",
+      "bannerPath": "/assets/blog-banners/analytics/power-bi-office-tv-displays.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "display-sharepoint-on-tv",
+      "bannerPath": "/assets/blog-banners/digital-signage/display-sharepoint-on-tv.webp",
+      "folder": "digital-signage",
+      "screenType": "control",
+      "visualConcept": "Centralized multi-screen digital signage management interface",
+      "bottomLabel": "Digital Signage"
+    },
+    {
+      "slug": "display-jira-dashboards-on-tv",
+      "bannerPath": "/assets/blog-banners/communication/display-jira-dashboards-on-tv.webp",
+      "folder": "communication",
+      "screenType": "project",
+      "visualConcept": "Kanban workflow and task status board for Jira",
+      "bottomLabel": "Jira Sync"
+    },
+    {
+      "slug": "display-zendesk-tickets-on-tv",
+      "bannerPath": "/assets/blog-banners/communication/display-zendesk-tickets-on-tv.webp",
+      "folder": "communication",
+      "screenType": "project",
+      "visualConcept": "Kanban workflow and task status board for Zendesk",
+      "bottomLabel": "Zendesk Sync"
+    },
+    {
+      "slug": "google-slides-digital-signage",
+      "bannerPath": "/assets/blog-banners/digital-signage/google-slides-digital-signage.webp",
+      "folder": "digital-signage",
+      "screenType": "control",
+      "visualConcept": "Centralized multi-screen digital signage management interface",
+      "bottomLabel": "Digital Signage"
+    },
+    {
+      "slug": "servicenow-tv-dashboards",
+      "bannerPath": "/assets/blog-banners/communication/servicenow-tv-dashboards.webp",
+      "folder": "communication",
+      "screenType": "project",
+      "visualConcept": "Kanban workflow and task status board for ServiceNow",
+      "bottomLabel": "ServiceNow Sync"
+    },
+    {
+      "slug": "digital-signage-corporate-alignment",
+      "bannerPath": "/assets/blog-banners/analytics/digital-signage-corporate-alignment.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "kpi-dashboard-for-office",
+      "bannerPath": "/assets/blog-banners/analytics/kpi-dashboard-for-office.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "vimeo-on-office-tvs",
+      "bannerPath": "/assets/blog-banners/communication/vimeo-on-office-tvs.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live Vimeo feed and scheduled media playlist",
+      "bottomLabel": "Vimeo App"
+    },
+    {
+      "slug": "zoho-analytics-dashboards-on-tv",
+      "bannerPath": "/assets/blog-banners/analytics/zoho-analytics-dashboards-on-tv.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Zoho Analytics",
+      "bottomLabel": "Zoho Analytics Dashboards"
+    },
+    {
+      "slug": "google-calendar-wall-display",
+      "bannerPath": "/assets/blog-banners/communication/google-calendar-wall-display.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live Google Calendar feed and scheduled media playlist",
+      "bottomLabel": "Google Calendar App"
+    },
+    {
+      "slug": "digital-signage-in-healthcare",
+      "bannerPath": "/assets/blog-banners/industry-guides/digital-signage-in-healthcare.webp",
+      "folder": "industry-guides",
+      "screenType": "industry",
+      "visualConcept": "Healthcare announcements, schedules, and live metrics display",
+      "bottomLabel": "Healthcare Signage"
+    },
+    {
+      "slug": "salesforce-sales-leaderboard",
+      "bannerPath": "/assets/blog-banners/analytics/salesforce-sales-leaderboard.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for Salesforce",
+      "bottomLabel": "Salesforce TV"
+    },
+    {
+      "slug": "digital-signage-for-multi-location-enterprises",
+      "bannerPath": "/assets/blog-banners/analytics/digital-signage-for-multi-location-enterprises.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "business-news-office-screens-using-digital-signage",
+      "bannerPath": "/assets/blog-banners/communication/business-news-office-screens-using-digital-signage.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live RocketScreens feed and scheduled media playlist",
+      "bottomLabel": "Dynamic Feeds"
+    },
+    {
+      "slug": "slack-into-a-live-office-communication",
+      "bannerPath": "/assets/blog-banners/communication/slack-into-a-live-office-communication.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live Slack feed and scheduled media playlist",
+      "bottomLabel": "Slack App"
+    },
+    {
+      "slug": "day-counter-app-for-office-tv",
+      "bannerPath": "/assets/blog-banners/communication/day-counter-app-for-office-tv.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live RocketScreens feed and scheduled media playlist",
+      "bottomLabel": "Dynamic Feeds"
+    },
+    {
+      "slug": "power-bi-manufacturing-dashboards",
+      "bannerPath": "/assets/blog-banners/analytics/power-bi-manufacturing-dashboards.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "hr-digital-signage",
+      "bannerPath": "/assets/blog-banners/communication/hr-digital-signage.webp",
+      "folder": "communication",
+      "screenType": "control",
+      "visualConcept": "Connected workplace announcements and multi-screen network",
+      "bottomLabel": "Team Alignment"
+    },
+    {
+      "slug": "trello-for-operations",
+      "bannerPath": "/assets/blog-banners/communication/trello-for-operations.webp",
+      "folder": "communication",
+      "screenType": "project",
+      "visualConcept": "Kanban workflow and task status board for Trello",
+      "bottomLabel": "Trello Sync"
+    },
+    {
+      "slug": "turning-power-bi-dashboards-daily-action",
+      "bannerPath": "/assets/blog-banners/analytics/turning-power-bi-dashboards-daily-action.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "tableau-travel-transportation-dashboards",
+      "bannerPath": "/assets/blog-banners/analytics/tableau-travel-transportation-dashboards.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Tableau",
+      "bottomLabel": "Tableau Dashboards"
+    },
+    {
+      "slug": "live-support-metrics",
+      "bannerPath": "/assets/blog-banners/digital-signage/live-support-metrics.webp",
+      "folder": "digital-signage",
+      "screenType": "control",
+      "visualConcept": "Centralized multi-screen digital signage management interface",
+      "bottomLabel": "Digital Signage"
+    },
+    {
+      "slug": "power-bi-marketing-dashboards",
+      "bannerPath": "/assets/blog-banners/analytics/power-bi-marketing-dashboards.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "remote-hybrid-teams-aligned-shared-dashboards",
+      "bannerPath": "/assets/blog-banners/communication/remote-hybrid-teams-aligned-shared-dashboards.webp",
+      "folder": "communication",
+      "screenType": "control",
+      "visualConcept": "Connected workplace announcements and multi-screen network",
+      "bottomLabel": "Team Alignment"
+    },
+    {
+      "slug": "salesforce-live-sales-dashboards",
+      "bannerPath": "/assets/blog-banners/analytics/salesforce-live-sales-dashboards.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for Salesforce",
+      "bottomLabel": "Salesforce TV"
+    },
+    {
+      "slug": "digital-signage-for-schools-and-universities",
+      "bannerPath": "/assets/blog-banners/industry-guides/digital-signage-for-schools-and-universities.webp",
+      "folder": "industry-guides",
+      "screenType": "industry",
+      "visualConcept": "Education announcements, schedules, and live metrics display",
+      "bottomLabel": "Education Signage"
+    },
+    {
+      "slug": "executive-boardroom-dashboards",
+      "bannerPath": "/assets/blog-banners/analytics/executive-boardroom-dashboards.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "psychology-of-seeing-metrics",
+      "bannerPath": "/assets/blog-banners/analytics/psychology-of-seeing-metrics.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "hubspot-rocketrankings-live-hubspot-sales-leaderboards",
+      "bannerPath": "/assets/blog-banners/analytics/hubspot-rocketrankings-live-hubspot-sales-leaderboards.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for HubSpot",
+      "bottomLabel": "HubSpot TV"
+    },
+    {
+      "slug": "5-common-asana-mistakes-teams-make",
+      "bannerPath": "/assets/blog-banners/communication/5-common-asana-mistakes-teams-make.webp",
+      "folder": "communication",
+      "screenType": "project",
+      "visualConcept": "Kanban workflow and task status board for Asana",
+      "bottomLabel": "Asana Sync"
+    },
+    {
+      "slug": "power-bi-dashboards-for-logistics-and-supply-chain",
+      "bannerPath": "/assets/blog-banners/analytics/power-bi-dashboards-for-logistics-and-supply-chain.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "canva-corporate-presentations-guide",
+      "bannerPath": "/assets/blog-banners/communication/canva-corporate-presentations-guide.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live Canva feed and scheduled media playlist",
+      "bottomLabel": "Canva App"
+    },
+    {
+      "slug": "digital-signage-platforms-for-small-businesses",
+      "bannerPath": "/assets/blog-banners/digital-signage/digital-signage-platforms-for-small-businesses.webp",
+      "folder": "digital-signage",
+      "screenType": "control",
+      "visualConcept": "Centralized multi-screen digital signage management interface",
+      "bottomLabel": "Digital Signage"
+    },
+    {
+      "slug": "salesforce-for-financial-services",
+      "bannerPath": "/assets/blog-banners/analytics/salesforce-for-financial-services.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for Salesforce",
+      "bottomLabel": "Salesforce TV"
+    },
+    {
+      "slug": "power-bi-for-e-commerce",
+      "bannerPath": "/assets/blog-banners/analytics/power-bi-for-e-commerce.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "salesforce-events-on-tv-real-time-motivation",
+      "bannerPath": "/assets/blog-banners/analytics/salesforce-events-on-tv-real-time-motivation.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for Salesforce",
+      "bottomLabel": "Salesforce TV"
+    },
+    {
+      "slug": "stream-abc-news-digital-signage",
+      "bannerPath": "/assets/blog-banners/communication/stream-abc-news-digital-signage.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live ABC News feed and scheduled media playlist",
+      "bottomLabel": "ABC News App"
+    },
+    {
+      "slug": "salesforce-rocketrankings",
+      "bannerPath": "/assets/blog-banners/analytics/salesforce-rocketrankings.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for Salesforce",
+      "bottomLabel": "Salesforce TV"
+    },
+    {
+      "slug": "display-espn-dashboards-on-office-tvs",
+      "bannerPath": "/assets/blog-banners/digital-signage/display-espn-dashboards-on-office-tvs.webp",
+      "folder": "digital-signage",
+      "screenType": "control",
+      "visualConcept": "Centralized multi-screen digital signage management interface",
+      "bottomLabel": "Digital Signage"
+    },
+    {
+      "slug": "power-bi-in-oil-and-gas",
+      "bannerPath": "/assets/blog-banners/analytics/power-bi-in-oil-and-gas.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "display-fox-news-on-office-tv-dashboards",
+      "bannerPath": "/assets/blog-banners/communication/display-fox-news-on-office-tv-dashboards.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live RocketScreens feed and scheduled media playlist",
+      "bottomLabel": "Dynamic Feeds"
+    },
+    {
+      "slug": "display-tableau-dashboards-on-tv-screens",
+      "bannerPath": "/assets/blog-banners/analytics/display-tableau-dashboards-on-tv-screens.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Tableau",
+      "bottomLabel": "Tableau Dashboards"
+    },
+    {
+      "slug": "display-live-zendesk-ticket",
+      "bannerPath": "/assets/blog-banners/communication/display-live-zendesk-ticket.webp",
+      "folder": "communication",
+      "screenType": "project",
+      "visualConcept": "Kanban workflow and task status board for Zendesk",
+      "bottomLabel": "Zendesk Sync"
+    },
+    {
+      "slug": "office-needs-slack-digital-signage",
+      "bannerPath": "/assets/blog-banners/communication/office-needs-slack-digital-signage.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live Slack feed and scheduled media playlist",
+      "bottomLabel": "Slack App"
+    },
+    {
+      "slug": "digital-signage-trends-strategies-predictions",
+      "bannerPath": "/assets/blog-banners/digital-signage/digital-signage-trends-strategies-predictions.webp",
+      "folder": "digital-signage",
+      "screenType": "control",
+      "visualConcept": "Centralized multi-screen digital signage management interface",
+      "bottomLabel": "Digital Signage"
+    },
+    {
+      "slug": "salesforce-for-the-technology-industry",
+      "bannerPath": "/assets/blog-banners/analytics/salesforce-for-the-technology-industry.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for Salesforce",
+      "bottomLabel": "Salesforce TV"
+    },
+    {
+      "slug": "display-forbes-news-on-digital-signage",
+      "bannerPath": "/assets/blog-banners/communication/display-forbes-news-on-digital-signage.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live RocketScreens feed and scheduled media playlist",
+      "bottomLabel": "Dynamic Feeds"
+    },
+    {
+      "slug": "live-websites-on-digital-signage",
+      "bannerPath": "/assets/blog-banners/digital-signage/live-websites-on-digital-signage.webp",
+      "folder": "digital-signage",
+      "screenType": "control",
+      "visualConcept": "Centralized multi-screen digital signage management interface",
+      "bottomLabel": "Digital Signage"
+    },
+    {
+      "slug": "power-bi-in-the-technology-industry",
+      "bannerPath": "/assets/blog-banners/analytics/power-bi-in-the-technology-industry.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "hourly-forecasts-on-digital-signage",
+      "bannerPath": "/assets/blog-banners/communication/hourly-forecasts-on-digital-signage.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live RocketScreens feed and scheduled media playlist",
+      "bottomLabel": "Dynamic Feeds"
+    },
+    {
+      "slug": "salesforce-is-powering-the-energy-sectors-transition",
+      "bannerPath": "/assets/blog-banners/analytics/salesforce-is-powering-the-energy-sectors-transition.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for Salesforce",
+      "bottomLabel": "Salesforce TV"
+    },
+    {
+      "slug": "display-yahoo-news-on-digital-signage",
+      "bannerPath": "/assets/blog-banners/communication/display-yahoo-news-on-digital-signage.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live RocketScreens feed and scheduled media playlist",
+      "bottomLabel": "Dynamic Feeds"
+    },
+    {
+      "slug": "jira-on-digital-signage",
+      "bannerPath": "/assets/blog-banners/communication/jira-on-digital-signage.webp",
+      "folder": "communication",
+      "screenType": "project",
+      "visualConcept": "Kanban workflow and task status board for Jira",
+      "bottomLabel": "Jira Sync"
+    },
+    {
+      "slug": "manufacturing-operations-with-power-bi-dashboards",
+      "bannerPath": "/assets/blog-banners/analytics/manufacturing-operations-with-power-bi-dashboards.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "salesforce-automotive-industry-forward",
+      "bannerPath": "/assets/blog-banners/analytics/salesforce-automotive-industry-forward.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for Salesforce",
+      "bottomLabel": "Salesforce TV"
+    },
+    {
+      "slug": "nbc-news-on-digital-signage",
+      "bannerPath": "/assets/blog-banners/communication/nbc-news-on-digital-signage.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live RocketScreens feed and scheduled media playlist",
+      "bottomLabel": "Dynamic Feeds"
+    },
+    {
+      "slug": "a-practical-guide-to-displaying-http-basic-auth-websites-on-digital-signage",
+      "bannerPath": "/assets/blog-banners/digital-signage/a-practical-guide-to-displaying-http-basic-auth-websites-on-digital-signage.webp",
+      "folder": "digital-signage",
+      "screenType": "control",
+      "visualConcept": "Centralized multi-screen digital signage management interface",
+      "bottomLabel": "Digital Signage"
+    },
+    {
+      "slug": "hubspot-sales-leaderboard-rocketrankings",
+      "bannerPath": "/assets/blog-banners/analytics/hubspot-sales-leaderboard-rocketrankings.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for HubSpot",
+      "bottomLabel": "HubSpot TV"
+    },
+    {
+      "slug": "display-hubspot-events",
+      "bannerPath": "/assets/blog-banners/analytics/display-hubspot-events.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for HubSpot",
+      "bottomLabel": "HubSpot TV"
+    },
+    {
+      "slug": "display-power-bi-reports-on-digital-signage",
+      "bannerPath": "/assets/blog-banners/analytics/display-power-bi-reports-on-digital-signage.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "zapier-events-digital-signage",
+      "bannerPath": "/assets/blog-banners/digital-signage/zapier-events-digital-signage.webp",
+      "folder": "digital-signage",
+      "screenType": "control",
+      "visualConcept": "Centralized multi-screen digital signage management interface",
+      "bottomLabel": "Digital Signage"
+    },
+    {
+      "slug": "salesforce-reports-digital-signage",
+      "bannerPath": "/assets/blog-banners/analytics/salesforce-reports-digital-signage.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for Salesforce",
+      "bottomLabel": "Salesforce TV"
+    },
+    {
+      "slug": "power-bi-digital-signage",
+      "bannerPath": "/assets/blog-banners/analytics/power-bi-digital-signage.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "salesforce-rocketrankings-sales-performance-on-digital-signage",
+      "bannerPath": "/assets/blog-banners/analytics/salesforce-rocketrankings-sales-performance-on-digital-signage.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for Salesforce",
+      "bottomLabel": "Salesforce TV"
+    },
+    {
+      "slug": "screenful-digital-signage",
+      "bannerPath": "/assets/blog-banners/analytics/screenful-digital-signage.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Screenful",
+      "bottomLabel": "Screenful Dashboards"
+    },
+    {
+      "slug": "domo-and-digital-signage",
+      "bannerPath": "/assets/blog-banners/analytics/domo-and-digital-signage.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "power-bi-for-hr",
+      "bannerPath": "/assets/blog-banners/analytics/power-bi-for-hr.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "display-datadog-dashboards-on-tv-screens",
+      "bannerPath": "/assets/blog-banners/communication/display-datadog-dashboards-on-tv-screens.webp",
+      "folder": "communication",
+      "screenType": "control",
+      "visualConcept": "Connected workplace announcements and multi-screen network",
+      "bottomLabel": "Team Alignment"
+    },
+    {
+      "slug": "display-ms-teams-channels-on-digital-signage",
+      "bannerPath": "/assets/blog-banners/communication/display-ms-teams-channels-on-digital-signage.webp",
+      "folder": "communication",
+      "screenType": "control",
+      "visualConcept": "Connected workplace announcements and multi-screen network",
+      "bottomLabel": "Team Alignment"
+    },
+    {
+      "slug": "choosing-digital-signage-software",
+      "bannerPath": "/assets/blog-banners/analytics/choosing-digital-signage-software.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "advanced-analytics-maximize-your-salesforce-tv-dashboards",
+      "bannerPath": "/assets/blog-banners/analytics/advanced-analytics-maximize-your-salesforce-tv-dashboards.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for Salesforce",
+      "bottomLabel": "Salesforce TV"
+    },
+    {
+      "slug": "google-data-studio-for-digital-signage",
+      "bannerPath": "/assets/blog-banners/analytics/google-data-studio-for-digital-signage.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "what-is-digital-signage-and-how-does-it-work",
+      "bannerPath": "/assets/blog-banners/digital-signage/what-is-digital-signage-and-how-does-it-work.webp",
+      "folder": "digital-signage",
+      "screenType": "control",
+      "visualConcept": "Centralized multi-screen digital signage management interface",
+      "bottomLabel": "Digital Signage"
+    },
+    {
+      "slug": "calendly-digital-signage-integration",
+      "bannerPath": "/assets/blog-banners/communication/calendly-digital-signage-integration.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live Calendly feed and scheduled media playlist",
+      "bottomLabel": "Calendly App"
+    },
+    {
+      "slug": "power-bi-for-retail",
+      "bannerPath": "/assets/blog-banners/analytics/power-bi-for-retail.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "integrate-bbc-news-with-digital-signage",
+      "bannerPath": "/assets/blog-banners/communication/integrate-bbc-news-with-digital-signage.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live BBC News feed and scheduled media playlist",
+      "bottomLabel": "BBC News App"
+    },
+    {
+      "slug": "salesforce-professional-services-sector",
+      "bannerPath": "/assets/blog-banners/analytics/salesforce-professional-services-sector.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for Salesforce",
+      "bottomLabel": "Salesforce TV"
+    },
+    {
+      "slug": "hubspot-leaderboards-on-tv",
+      "bannerPath": "/assets/blog-banners/analytics/hubspot-leaderboards-on-tv.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for HubSpot",
+      "bottomLabel": "HubSpot TV"
+    },
+    {
+      "slug": "power-bi-for-logistics",
+      "bannerPath": "/assets/blog-banners/analytics/power-bi-for-logistics.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "guide-to-onedrive-integration",
+      "bannerPath": "/assets/blog-banners/communication/guide-to-onedrive-integration.webp",
+      "folder": "communication",
+      "screenType": "control",
+      "visualConcept": "Connected workplace announcements and multi-screen network",
+      "bottomLabel": "Team Alignment"
+    },
+    {
+      "slug": "confluence-digital-signage",
+      "bannerPath": "/assets/blog-banners/communication/confluence-digital-signage.webp",
+      "folder": "communication",
+      "screenType": "project",
+      "visualConcept": "Kanban workflow and task status board for Confluence",
+      "bottomLabel": "Confluence Sync"
+    },
+    {
+      "slug": "salesforce-for-healthcare",
+      "bannerPath": "/assets/blog-banners/analytics/salesforce-for-healthcare.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for Salesforce",
+      "bottomLabel": "Salesforce TV"
+    },
+    {
+      "slug": "office-365-calendar-on-digital-signage",
+      "bannerPath": "/assets/blog-banners/communication/office-365-calendar-on-digital-signage.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live RocketScreens feed and scheduled media playlist",
+      "bottomLabel": "Dynamic Feeds"
+    },
+    {
+      "slug": "department-specific-power-bi-tv-dashboards",
+      "bannerPath": "/assets/blog-banners/analytics/department-specific-power-bi-tv-dashboards.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "salesforce-for-manufacturing",
+      "bannerPath": "/assets/blog-banners/analytics/salesforce-for-manufacturing.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for Salesforce",
+      "bottomLabel": "Salesforce TV"
+    },
+    {
+      "slug": "leaderboards-with-digital-signage",
+      "bannerPath": "/assets/blog-banners/analytics/leaderboards-with-digital-signage.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for RocketScreens",
+      "bottomLabel": "Sales Leaderboard"
+    },
+    {
+      "slug": "power-bi-for-financial-services",
+      "bannerPath": "/assets/blog-banners/analytics/power-bi-for-financial-services.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "tableau-tv-dashboard",
+      "bannerPath": "/assets/blog-banners/analytics/tableau-tv-dashboard.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Tableau",
+      "bottomLabel": "Tableau Dashboards"
+    },
+    {
+      "slug": "remote-teams-and-digital-leaderboards",
+      "bannerPath": "/assets/blog-banners/analytics/remote-teams-and-digital-leaderboards.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for RocketScreens",
+      "bottomLabel": "Sales Leaderboard"
+    },
+    {
+      "slug": "microsoft-word-and-digital-signage",
+      "bannerPath": "/assets/blog-banners/digital-signage/microsoft-word-and-digital-signage.webp",
+      "folder": "digital-signage",
+      "screenType": "control",
+      "visualConcept": "Centralized multi-screen digital signage management interface",
+      "bottomLabel": "Digital Signage"
+    },
+    {
+      "slug": "future-of-salesforce-displays",
+      "bannerPath": "/assets/blog-banners/analytics/future-of-salesforce-displays.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for Salesforce",
+      "bottomLabel": "Salesforce TV"
+    },
+    {
+      "slug": "zoho-analytics-digital-signage-integration",
+      "bannerPath": "/assets/blog-banners/analytics/zoho-analytics-digital-signage-integration.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Zoho Analytics",
+      "bottomLabel": "Zoho Analytics Dashboards"
+    },
+    {
+      "slug": "power-bi-reports-on-digital-signage",
+      "bannerPath": "/assets/blog-banners/analytics/power-bi-reports-on-digital-signage.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "display-tableau-dashboards-on-tvs",
+      "bannerPath": "/assets/blog-banners/analytics/display-tableau-dashboards-on-tvs.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Tableau",
+      "bottomLabel": "Tableau Dashboards"
+    },
+    {
+      "slug": "display-asana-project-progress-tv-screen",
+      "bannerPath": "/assets/blog-banners/communication/display-asana-project-progress-tv-screen.webp",
+      "folder": "communication",
+      "screenType": "project",
+      "visualConcept": "Kanban workflow and task status board for Asana",
+      "bottomLabel": "Asana Sync"
+    },
+    {
+      "slug": "display-slack-messages-on-any-tv-or-screen",
+      "bannerPath": "/assets/blog-banners/communication/display-slack-messages-on-any-tv-or-screen.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live Slack feed and scheduled media playlist",
+      "bottomLabel": "Slack App"
+    },
+    {
+      "slug": "customizing-salesforce-tv-displays-for-your-business",
+      "bannerPath": "/assets/blog-banners/analytics/customizing-salesforce-tv-displays-for-your-business.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for Salesforce",
+      "bottomLabel": "Salesforce TV"
+    },
+    {
+      "slug": "power-bi-dashboards-large-screen-display",
+      "bannerPath": "/assets/blog-banners/analytics/power-bi-dashboards-large-screen-display.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "gamification-in-sales-leaderboard",
+      "bannerPath": "/assets/blog-banners/analytics/gamification-in-sales-leaderboard.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for RocketScreens",
+      "bottomLabel": "Sales Leaderboard"
+    },
+    {
+      "slug": "cnn-news-on-digital-signage-with-rocketscreens",
+      "bannerPath": "/assets/blog-banners/communication/cnn-news-on-digital-signage-with-rocketscreens.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live CNN News feed and scheduled media playlist",
+      "bottomLabel": "CNN News App"
+    },
+    {
+      "slug": "creative-ways-companies-display-salesforce-data-tv",
+      "bannerPath": "/assets/blog-banners/analytics/creative-ways-companies-display-salesforce-data-tv.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for Salesforce",
+      "bottomLabel": "Salesforce TV"
+    },
+    {
+      "slug": "guide-cross-device-pdf-viewing-digital-signag",
+      "bannerPath": "/assets/blog-banners/analytics/guide-cross-device-pdf-viewing-digital-signag.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "tv-dashboards-for-sales-teams",
+      "bannerPath": "/assets/blog-banners/analytics/tv-dashboards-for-sales-teams.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "productivity-youtube-screens",
+      "bannerPath": "/assets/blog-banners/communication/productivity-youtube-screens.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live YouTube feed and scheduled media playlist",
+      "bottomLabel": "YouTube App"
+    },
+    {
+      "slug": "display-google-calendar-events-on-tv",
+      "bannerPath": "/assets/blog-banners/communication/display-google-calendar-events-on-tv.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live Google Calendar feed and scheduled media playlist",
+      "bottomLabel": "Google Calendar App"
+    },
+    {
+      "slug": "customizing-salesforce-tv-displays",
+      "bannerPath": "/assets/blog-banners/analytics/customizing-salesforce-tv-displays.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for Salesforce",
+      "bottomLabel": "Salesforce TV"
+    },
+    {
+      "slug": "healthcare-facility-tv-dashboards",
+      "bannerPath": "/assets/blog-banners/analytics/healthcare-facility-tv-dashboards.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "setup-trello-dashboard-office-tv",
+      "bannerPath": "/assets/blog-banners/communication/setup-trello-dashboard-office-tv.webp",
+      "folder": "communication",
+      "screenType": "project",
+      "visualConcept": "Kanban workflow and task status board for Trello",
+      "bottomLabel": "Trello Sync"
+    },
+    {
+      "slug": "powerpoint-digital-signage-solutions",
+      "bannerPath": "/assets/blog-banners/analytics/powerpoint-digital-signage-solutions.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "digital-signage-crm-rocket-rankings",
+      "bannerPath": "/assets/blog-banners/analytics/digital-signage-crm-rocket-rankings.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for RocketScreens",
+      "bottomLabel": "Sales Leaderboard"
+    },
+    {
+      "slug": "displaying-salesforce-reports-on-tv",
+      "bannerPath": "/assets/blog-banners/analytics/displaying-salesforce-reports-on-tv.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for Salesforce",
+      "bottomLabel": "Salesforce TV"
+    },
+    {
+      "slug": "digital-signage-vs-traditional-communication-methods",
+      "bannerPath": "/assets/blog-banners/analytics/digital-signage-vs-traditional-communication-methods.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "google-drive-dashboards-for-offices",
+      "bannerPath": "/assets/blog-banners/analytics/google-drive-dashboards-for-offices.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Google Drive",
+      "bottomLabel": "Google Drive Dashboards"
+    },
+    {
+      "slug": "top-monday-com-metrics-tv",
+      "bannerPath": "/assets/blog-banners/analytics/top-monday-com-metrics-tv.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for monday.com",
+      "bottomLabel": "monday.com Dashboards"
+    },
+    {
+      "slug": "kpi-dashboards-tv-screens",
+      "bannerPath": "/assets/blog-banners/analytics/kpi-dashboards-tv-screens.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "common-mistakes-implementing-power-bi-tv-dashboards",
+      "bannerPath": "/assets/blog-banners/analytics/common-mistakes-implementing-power-bi-tv-dashboards.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "mastering-salesforce-tv-displays-for-sales-teams",
+      "bannerPath": "/assets/blog-banners/analytics/mastering-salesforce-tv-displays-for-sales-teams.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for Salesforce",
+      "bottomLabel": "Salesforce TV"
+    },
+    {
+      "slug": "power-bi-tv-dashboards-for-manufacturing",
+      "bannerPath": "/assets/blog-banners/analytics/power-bi-tv-dashboards-for-manufacturing.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "ai-powered-tv-dashboards-office-displays",
+      "bannerPath": "/assets/blog-banners/analytics/ai-powered-tv-dashboards-office-displays.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "display-canva-designs-on-tv",
+      "bannerPath": "/assets/blog-banners/communication/display-canva-designs-on-tv.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live Canva feed and scheduled media playlist",
+      "bottomLabel": "Canva App"
+    },
+    {
+      "slug": "bi-dashboards-business-intelligence-screens-tv-displays",
+      "bannerPath": "/assets/blog-banners/analytics/bi-dashboards-business-intelligence-screens-tv-displays.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "rank-inspire-and-achieve-the-impact-of-rocketrankings",
+      "bannerPath": "/assets/blog-banners/analytics/rank-inspire-and-achieve-the-impact-of-rocketrankings.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for RocketScreens",
+      "bottomLabel": "Sales Leaderboard"
+    },
+    {
+      "slug": "google-drive-meets-rocketscreens-the-ultimate-tool-for-real-time-collaboration",
+      "bannerPath": "/assets/blog-banners/digital-signage/google-drive-meets-rocketscreens-the-ultimate-tool-for-real-time-collaboration.webp",
+      "folder": "digital-signage",
+      "screenType": "control",
+      "visualConcept": "Centralized multi-screen digital signage management interface",
+      "bottomLabel": "Digital Signage"
+    },
+    {
+      "slug": "unlock-the-power-of-real-time-analytics-databox-and-rocketscreens-integration",
+      "bannerPath": "/assets/blog-banners/analytics/unlock-the-power-of-real-time-analytics-databox-and-rocketscreens-integration.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Databox",
+      "bottomLabel": "Databox Dashboards"
+    },
+    {
+      "slug": "bring-the-worlds-headlines-to-your-displays-with-bbc-news-integration-with-rocketscreens",
+      "bannerPath": "/assets/blog-banners/analytics/bring-the-worlds-headlines-to-your-displays-with-bbc-news-integration-with-rocketscreens.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for BBC News",
+      "bottomLabel": "BBC News Dashboards"
+    },
+    {
+      "slug": "drive-collaboration-forward-with-google-docs-and-rocketscreens",
+      "bannerPath": "/assets/blog-banners/digital-signage/drive-collaboration-forward-with-google-docs-and-rocketscreens.webp",
+      "folder": "digital-signage",
+      "screenType": "control",
+      "visualConcept": "Centralized multi-screen digital signage management interface",
+      "bottomLabel": "Digital Signage"
+    },
+    {
+      "slug": "enhancing-workplace-communication-with-sharepoint-and-rocketscreens-integration",
+      "bannerPath": "/assets/blog-banners/communication/enhancing-workplace-communication-with-sharepoint-and-rocketscreens-integration.webp",
+      "folder": "communication",
+      "screenType": "control",
+      "visualConcept": "Connected workplace announcements and multi-screen network",
+      "bottomLabel": "Team Alignment"
+    },
+    {
+      "slug": "weather-on-display-the-benefits-of-integrating-windy-with-rocketscreens",
+      "bannerPath": "/assets/blog-banners/analytics/weather-on-display-the-benefits-of-integrating-windy-with-rocketscreens.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Windy Weather",
+      "bottomLabel": "Windy Weather Dashboards"
+    },
+    {
+      "slug": "unlocking-the-power-of-video-vimeo-and-rocketscreens-integration",
+      "bannerPath": "/assets/blog-banners/communication/unlocking-the-power-of-video-vimeo-and-rocketscreens-integration.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live Vimeo feed and scheduled media playlist",
+      "bottomLabel": "Vimeo App"
+    },
+    {
+      "slug": "seamless-scheduling-integrate-google-calendar-with-rocketscreens-for-enhanced-productivity",
+      "bannerPath": "/assets/blog-banners/communication/seamless-scheduling-integrate-google-calendar-with-rocketscreens-for-enhanced-productivity.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live Google Calendar feed and scheduled media playlist",
+      "bottomLabel": "Google Calendar App"
+    },
+    {
+      "slug": "unlocking-new-possibilities-integrating-youtube-with-rocketscreens",
+      "bannerPath": "/assets/blog-banners/communication/unlocking-new-possibilities-integrating-youtube-with-rocketscreens.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live YouTube feed and scheduled media playlist",
+      "bottomLabel": "YouTube App"
+    },
+    {
+      "slug": "from-spreadsheet-to-screen-display-google-sheets-data-with-rocketscreens",
+      "bannerPath": "/assets/blog-banners/analytics/from-spreadsheet-to-screen-display-google-sheets-data-with-rocketscreens.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "display-like-a-pro-using-google-slides-with-rocketscreens-for-business",
+      "bannerPath": "/assets/blog-banners/analytics/display-like-a-pro-using-google-slides-with-rocketscreens-for-business.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "visualizing-it-success-servicenow-and-rocketscreens-working-together",
+      "bannerPath": "/assets/blog-banners/communication/visualizing-it-success-servicenow-and-rocketscreens-working-together.webp",
+      "folder": "communication",
+      "screenType": "project",
+      "visualConcept": "Kanban workflow and task status board for ServiceNow",
+      "bottomLabel": "ServiceNow Sync"
+    },
+    {
+      "slug": "data-driven-digital-signage-how-power-bi-elevates-visual-communicaction",
+      "bannerPath": "/assets/blog-banners/analytics/data-driven-digital-signage-how-power-bi-elevates-visual-communicaction.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "transforming-data-into-impact-power-bi-and-digital-signage-intergration",
+      "bannerPath": "/assets/blog-banners/analytics/transforming-data-into-impact-power-bi-and-digital-signage-intergration.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "how-hotel-digital-signage-displays-can-change-the-way-you-interact-with-your-guests",
+      "bannerPath": "/assets/blog-banners/industry-guides/how-hotel-digital-signage-displays-can-change-the-way-you-interact-with-your-guests.webp",
+      "folder": "industry-guides",
+      "screenType": "industry",
+      "visualConcept": "Hospitality announcements, schedules, and live metrics display",
+      "bottomLabel": "Hospitality Signage"
+    },
+    {
+      "slug": "connecting-on-campus-digital-signage-for-universities",
+      "bannerPath": "/assets/blog-banners/industry-guides/connecting-on-campus-digital-signage-for-universities.webp",
+      "folder": "industry-guides",
+      "screenType": "industry",
+      "visualConcept": "Education announcements, schedules, and live metrics display",
+      "bottomLabel": "Education Signage"
+    },
+    {
+      "slug": "power-bi-mastery-harnessing-the-full-potential-of-business-intelligence",
+      "bannerPath": "/assets/blog-banners/analytics/power-bi-mastery-harnessing-the-full-potential-of-business-intelligence.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "how-to-display-power-bi-on-a-tv-screen",
+      "bannerPath": "/assets/blog-banners/analytics/how-to-display-power-bi-on-a-tv-screen.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "salesforce-integration-revolutionizing-sales-with-digital-signage",
+      "bannerPath": "/assets/blog-banners/analytics/salesforce-integration-revolutionizing-sales-with-digital-signage.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for Salesforce",
+      "bottomLabel": "Salesforce TV"
+    },
+    {
+      "slug": "reporting-analytics-using-digital-signage-to-effectively-display-your-business-performance-reports",
+      "bannerPath": "/assets/blog-banners/analytics/reporting-analytics-using-digital-signage-to-effectively-display-your-business-performance-reports.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "power-bi-explained-a-beginners-guide-to-reports-dashboards-analytics-visualization",
+      "bannerPath": "/assets/blog-banners/analytics/power-bi-explained-a-beginners-guide-to-reports-dashboards-analytics-visualization.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "top-5-to-wins-w/-power-bi",
+      "bannerPath": "/assets/blog-banners/analytics/top-5-to-wins-w-power-bi.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Power BI",
+      "bottomLabel": "Power BI Dashboards"
+    },
+    {
+      "slug": "beyond-boards-elevate-collaboration-with-trello-and-digital-signageyour-blog-post-title-here",
+      "bannerPath": "/assets/blog-banners/communication/beyond-boards-elevate-collaboration-with-trello-and-digital-signageyour-blog-post-title-here.webp",
+      "folder": "communication",
+      "screenType": "project",
+      "visualConcept": "Kanban workflow and task status board for Trello",
+      "bottomLabel": "Trello Sync"
+    },
+    {
+      "slug": "unleashing-sales-potential-salesforce-revolutionary-impact",
+      "bannerPath": "/assets/blog-banners/analytics/unleashing-sales-potential-salesforce-revolutionary-impact.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for Salesforce",
+      "bottomLabel": "Salesforce TV"
+    },
+    {
+      "slug": "unlocking-the-power-of-data-visualization-with-cyfe-and-digital-signage-integration",
+      "bannerPath": "/assets/blog-banners/analytics/unlocking-the-power-of-data-visualization-with-cyfe-and-digital-signage-integration.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Cyfe",
+      "bottomLabel": "Cyfe Dashboards"
+    },
+    {
+      "slug": "captivate-your-audience-canva-and-digital-signage-integration",
+      "bannerPath": "/assets/blog-banners/communication/captivate-your-audience-canva-and-digital-signage-integration.webp",
+      "folder": "communication",
+      "screenType": "media",
+      "visualConcept": "Live Canva feed and scheduled media playlist",
+      "bottomLabel": "Canva App"
+    },
+    {
+      "slug": "ease-waiting-room-anxiety-with-digital-display-solutions",
+      "bannerPath": "/assets/blog-banners/industry-guides/ease-waiting-room-anxiety-with-digital-display-solutions.webp",
+      "folder": "industry-guides",
+      "screenType": "industry",
+      "visualConcept": "Healthcare announcements, schedules, and live metrics display",
+      "bottomLabel": "Healthcare Signage"
+    },
+    {
+      "slug": "4-reasons-you-should-visually-display-your-corporate-reports",
+      "bannerPath": "/assets/blog-banners/analytics/4-reasons-you-should-visually-display-your-corporate-reports.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "elevate-your-teams-performance-integrating-asana-with-digital-signage",
+      "bannerPath": "/assets/blog-banners/communication/elevate-your-teams-performance-integrating-asana-with-digital-signage.webp",
+      "folder": "communication",
+      "screenType": "project",
+      "visualConcept": "Kanban workflow and task status board for Asana",
+      "bottomLabel": "Asana Sync"
+    },
+    {
+      "slug": "how-to-welcome-and-inform-your-congregation-using-digital-display-boards",
+      "bannerPath": "/assets/blog-banners/industry-guides/how-to-welcome-and-inform-your-congregation-using-digital-display-boards.webp",
+      "folder": "industry-guides",
+      "screenType": "industry",
+      "visualConcept": "Community announcements, schedules, and live metrics display",
+      "bottomLabel": "Community Signage"
+    },
+    {
+      "slug": "how-to-choose-a-format-for-displaying-your-corporate-reports",
+      "bannerPath": "/assets/blog-banners/analytics/how-to-choose-a-format-for-displaying-your-corporate-reports.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for RocketScreens",
+      "bottomLabel": "Live Analytics"
+    },
+    {
+      "slug": "decoding-data-into-insights-the-power-of-tableau-digital-signage-fusion",
+      "bannerPath": "/assets/blog-banners/analytics/decoding-data-into-insights-the-power-of-tableau-digital-signage-fusion.webp",
+      "folder": "analytics",
+      "screenType": "analytics",
+      "visualConcept": "Real-time KPI scorecards and trend charts for Tableau",
+      "bottomLabel": "Tableau Dashboards"
+    },
+    {
+      "slug": "the-power-of-digital-signage-dynamic-solution-for-a-digital-world",
+      "bannerPath": "/assets/blog-banners/digital-signage/the-power-of-digital-signage-dynamic-solution-for-a-digital-world.webp",
+      "folder": "digital-signage",
+      "screenType": "control",
+      "visualConcept": "Centralized multi-screen digital signage management interface",
+      "bottomLabel": "Digital Signage"
+    },
+    {
+      "slug": "how-to-display-salesforce-on-a-tv-screen",
+      "bannerPath": "/assets/blog-banners/analytics/how-to-display-salesforce-on-a-tv-screen.webp",
+      "folder": "analytics",
+      "screenType": "crm",
+      "visualConcept": "Live CRM pipeline and sales leaderboard for Salesforce",
+      "bottomLabel": "Salesforce TV"
+    }
+  ]
+}

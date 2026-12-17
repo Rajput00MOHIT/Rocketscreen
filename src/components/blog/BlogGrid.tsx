@@ -36,7 +36,7 @@ export function BlogGrid({
   return (
     <div className={['blog-grid', className].filter(Boolean).join(' ')}>
       {posts.map((post) => (
-        <BlogCard key={post.id} post={post} />
+        <BlogCard key={post.id} post={post} href={`/blog/${post.slug}`} />
       ))}
     </div>
   );

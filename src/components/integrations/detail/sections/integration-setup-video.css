@@ -1,0 +1,127 @@
+/* ==========================================================================
+   Integration Detail Setup Tutorial / Video Section Styles
+   ========================================================================== */
+
+.id-setup-section {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 56px 0 64px;
+}
+
+@media (min-width: 768px) {
+  .id-setup-section {
+    padding: 72px 0 80px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .id-setup-section {
+    padding: 84px 0 96px;
+  }
+}
+
+.id-setup-header {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+@media (min-width: 768px) {
+  .id-setup-header {
+    margin-bottom: 44px;
+  }
+}
+
+.id-setup-heading {
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 600;
+  color: #17171c;
+  letter-spacing: -0.025em;
+  margin: 0 0 14px 0;
+}
+
+@media (min-width: 640px) {
+  .id-setup-heading {
+    font-size: 32px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .id-setup-heading {
+    font-size: 36px;
+  }
+}
+
+.id-setup-description {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #6b6b76;
+  max-width: 550px;
+  margin: 0 auto;
+}
+
+@media (min-width: 640px) {
+  .id-setup-description {
+    font-size: 15px;
+  }
+}
+
+/* Dotted pale-pink container (~90% of main content width) */
+.id-setup-backdrop {
+  width: 100%;
+  max-width: 1020px;
+  margin: 0 auto;
+  border-radius: 16px;
+  padding: 20px 16px;
+  background-color: #fffafd;
+  background-image: radial-gradient(
+    rgba(217, 28, 139, 0.14) 1.15px,
+    transparent 1.15px
+  );
+  background-size: 12px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (min-width: 640px) {
+  .id-setup-backdrop {
+    padding: 32px 36px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .id-setup-backdrop {
+    width: 90%;
+    padding: 44px 56px;
+  }
+}
+
+/* Centered 16:9 dark video player frame */
+.id-setup-player-frame {
+  position: relative;
+  width: 100%;
+  max-width: 720px;
+  aspect-ratio: 16 / 9;
+  background-color: #0b0b0f;
+  border-radius: 6px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.id-setup-video,
+.id-setup-poster-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.id-setup-empty-preview {
+  padding: 24px;
+  text-align: center;
+  color: #a1a1aa;
+  font-size: 14px;
+}

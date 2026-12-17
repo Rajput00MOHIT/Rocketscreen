@@ -1,5 +1,10 @@
 import React from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
+import {
+  getIntegrationRoute,
+  isSupportedIntegrationSlug,
+} from '@/lib/integrations';
 import type { IntegrationAppItem } from '../types/integrations';
 
 export interface IntegrationCardProps {
@@ -7,8 +12,8 @@ export interface IntegrationCardProps {
 }
 
 export function IntegrationCard({ app }: IntegrationCardProps) {
-  return (
-    <article className="pi-card" aria-label={app.name}>
+  const cardContent = (
+    <>
       {app.tier === 'PRO' && (
         <span className="pi-card-ribbon" aria-label="Pro integration">
           PRO
@@ -28,6 +33,24 @@ export function IntegrationCard({ app }: IntegrationCardProps) {
         <h3 className="pi-card-title">{app.name}</h3>
         <p className="pi-card-desc">{app.description}</p>
       </div>
+    </>
+  );
+
+  if (isSupportedIntegrationSlug(app.slug)) {
+    return (
+      <Link
+        href={getIntegrationRoute(app.slug)}
+        className="pi-card pi-card--link"
+        aria-label={`${app.name} integration`}
+      >
+        {cardContent}
+      </Link>
+    );
+  }
+
+  return (
+    <article className="pi-card" aria-label={app.name}>
+      {cardContent}
     </article>
   );
 }
