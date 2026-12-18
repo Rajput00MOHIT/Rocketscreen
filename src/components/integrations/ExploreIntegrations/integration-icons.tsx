@@ -26,9 +26,9 @@ export function SalesforceIcon({ className = '', size = 26 }: IconProps) {
 
 export function PowerBIIcon({ className = '', size = 26 }: IconProps) {
   return (
+
     <svg
       xmlns="http://www.w3.org/2000/svg"
-      xmlnsXlink="http://www.w3.org/1999/xlink"
       width={Math.round((size * 33) / 36)}
       height={size}
       viewBox="0 0 33 36"
@@ -36,27 +36,31 @@ export function PowerBIIcon({ className = '', size = 26 }: IconProps) {
       className={className}
       aria-hidden="true"
     >
-      <use xlinkHref="#stroke0_813_497" fill="#D91C8B" />
-      <mask id="stroke1_813_497" fill="white">
-        <use xlinkHref="#stroke0_813_497" />
-      </mask>
-      <path d="M12.1579 35.6053V18.2368C12.1579 17.2776 11.3803 16.5 10.4211 16.5H1.73684C0.777611 16.5 0 17.2776 0 18.2368V33.8684C0 34.8277 0.777611 35.6053 1.73684 35.6053H12.1579Z" strokeWidth="1.04211" stroke="white" mask="url(#stroke1_813_497)" />
-      <use xlinkHref="#stroke2_813_497" fill="#D91C8B" />
-      <mask id="stroke3_813_497" fill="white">
-        <use xlinkHref="#stroke2_813_497" />
-      </mask>
-      <path d="M22.5798 35.6034V11.2876C22.5798 10.3284 21.8022 9.55078 20.8429 9.55078H12.1587C11.1995 9.55078 10.4219 10.3284 10.4219 11.2876V35.6034H22.5798Z" strokeWidth="1.04211" stroke="white" mask="url(#stroke3_813_497)" />
-      <use xlinkHref="#stroke4_813_497" fill="#D91C8B" />
-      <mask id="stroke5_813_497" fill="white">
-        <use xlinkHref="#stroke4_813_497" />
-      </mask>
-      <path d="M20.8438 35.6053H31.2648C32.224 35.6053 33.0016 34.8276 33.0016 33.8684V1.73684C33.0016 0.777611 32.224 0 31.2648 0H22.5806C21.6214 0 20.8438 0.777613 20.8438 1.73684V35.6053Z" strokeWidth="1.04211" stroke="white" mask="url(#stroke5_813_497)" />
-      <defs>
-        <path id="stroke0_813_497" d="M0 18.2368C0 17.2776 0.777611 16.5 1.73684 16.5H10.4211C11.3803 16.5 12.1579 17.2776 12.1579 18.2368V35.6053H1.73684C0.777611 35.6053 0 34.8277 0 33.8684V18.2368Z" />
-        <path id="stroke2_813_497" d="M10.4219 11.2876C10.4219 10.3284 11.1995 9.55078 12.1587 9.55078H20.8429C21.8022 9.55078 22.5798 10.3284 22.5798 11.2876V35.6034H10.4219V11.2876Z" />
-        <path id="stroke4_813_497" d="M20.8438 1.73684C20.8438 0.777613 21.6214 0 22.5806 0H31.2648C32.224 0 33.0016 0.777611 33.0016 1.73684V33.8684C33.0016 34.8276 32.224 35.6053 31.2648 35.6053H20.8438V1.73684Z" />
-      </defs>
+      {/* First bar */}
+      <path
+        d="M0.52 18.24C0.52 17.28 1.3 16.5 2.26 16.5H9.9C10.86 16.5 11.64 17.28 11.64 18.24V35.08H2.26C1.3 35.08 0.52 34.3 0.52 33.34V18.24Z"
+        fill="#D91C8B"
+        stroke="white"
+        strokeWidth="1.04"
+      />
+
+      {/* Second bar */}
+      <path
+        d="M10.94 11.29C10.94 10.33 11.72 9.55 12.68 9.55H20.32C21.28 9.55 22.06 10.33 22.06 11.29V35.08H10.94V11.29Z"
+        fill="#D91C8B"
+        stroke="white"
+        strokeWidth="1.04"
+      />
+
+      {/* Third bar - right border included */}
+      <path
+        d="M21.36 1.74C21.36 0.78 22.14 0 23.1 0H30.74C31.7 0 32.48 0.78 32.48 1.74V33.34C32.48 34.3 31.7 35.08 30.74 35.08H21.36V1.74Z"
+        fill="#D91C8B"
+        stroke="white"
+        strokeWidth="1.04"
+      />
     </svg>
+
   );
 }
 

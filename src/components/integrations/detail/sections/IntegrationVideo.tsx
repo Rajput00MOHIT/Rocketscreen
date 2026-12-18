@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useId, useState } from 'react';
 import Image from 'next/image';
 import { Container } from '@/components/ui';
 import { VideoPlayerModal } from '@/components/resources/VideoTutorials';
@@ -14,6 +14,7 @@ export interface IntegrationVideoProps {
 
 export function IntegrationVideo({ integration }: IntegrationVideoProps) {
   const [isModalOpen, setIsModalOpen] = useState(false);
+  const filterId = useId().replace(/:/g, '');
 
   const { videoDemo, name, logo } = integration;
   const thumbnail = videoDemo?.thumbnail;
@@ -70,12 +71,63 @@ export function IntegrationVideo({ integration }: IntegrationVideoProps) {
             onClick={handlePlayClick}
           >
             <svg
-              viewBox="0 0 24 24"
-              fill="currentColor"
-              className="id-video-play-icon"
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 86 86"
+              fill="none"
+              className="id-video-play-svg"
               aria-hidden="true"
             >
-              <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14z" />
+              <g filter={`url(#${filterId})`}>
+                <circle
+                  cx="42.5547"
+                  cy="38.0273"
+                  r="32.0435"
+                  fill="white"
+                  strokeWidth="2.91304"
+                  stroke="#D91C8B"
+                />
+                <path
+                  d="M54.6407 35.0902C56.9046 36.3973 56.9046 39.6648 54.6407 40.9719L39.0588 49.9681C36.795 51.2751 33.9651 49.6413 33.9651 47.0273V29.0348C33.9651 26.4208 36.795 24.787 39.0588 26.094L54.6407 35.0902Z"
+                  fill="#D91C8B"
+                />
+              </g>
+              <defs>
+                <filter
+                  id={filterId}
+                  x="-0.000716209"
+                  y="-0.000358105"
+                  width="85.1108"
+                  height="85.1108"
+                  filterUnits="userSpaceOnUse"
+                  colorInterpolationFilters="sRGB"
+                >
+                  <feFlood floodOpacity="0" result="BackgroundImageFix" />
+                  <feColorMatrix
+                    in="SourceAlpha"
+                    type="matrix"
+                    values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+                    result="hardAlpha"
+                  />
+                  <feOffset dy="4.5277" />
+                  <feGaussianBlur stdDeviation="4.5277" />
+                  <feComposite in2="hardAlpha" operator="out" />
+                  <feColorMatrix
+                    type="matrix"
+                    values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.05 0"
+                  />
+                  <feBlend
+                    mode="normal"
+                    in2="BackgroundImageFix"
+                    result="effect1_dropShadow_1193_3222"
+                  />
+                  <feBlend
+                    mode="normal"
+                    in="SourceGraphic"
+                    in2="effect1_dropShadow_1193_3222"
+                    result="shape"
+                  />
+                </filter>
+              </defs>
             </svg>
           </button>
         </div>
