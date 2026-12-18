@@ -28,15 +28,15 @@ export function IntegrationVideo({ integration }: IntegrationVideoProps) {
   const modalTutorial: VideoTutorialItem | null =
     isModalOpen && hasPlayableVideo && videoUrl && modalThumbnail
       ? {
-          id: `${integration.slug}-demo-video`,
-          title: videoTitle,
-          category: 'Dashboards and Analytics',
-          thumbnailSrc: modalThumbnail,
-          thumbnailAlt: thumbnail?.alt ?? `${name} video thumbnail`,
-          videoUrl,
-          displayOrder: 1,
-          isPublished: true,
-        }
+        id: `${integration.slug}-demo-video`,
+        title: videoTitle,
+        category: 'Dashboards and Analytics',
+        thumbnailSrc: modalThumbnail,
+        thumbnailAlt: thumbnail?.alt ?? `${name} video thumbnail`,
+        videoUrl,
+        displayOrder: 1,
+        isPublished: true,
+      }
       : null;
 
   const handlePlayClick = () => {
@@ -78,14 +78,7 @@ export function IntegrationVideo({ integration }: IntegrationVideoProps) {
               aria-hidden="true"
             >
               <g filter={`url(#${filterId})`}>
-                <circle
-                  cx="42.5547"
-                  cy="38.0273"
-                  r="32.0435"
-                  fill="white"
-                  strokeWidth="2.91304"
-                  stroke="#D91C8B"
-                />
+
                 <path
                   d="M54.6407 35.0902C56.9046 36.3973 56.9046 39.6648 54.6407 40.9719L39.0588 49.9681C36.795 51.2751 33.9651 49.6413 33.9651 47.0273V29.0348C33.9651 26.4208 36.795 24.787 39.0588 26.094L54.6407 35.0902Z"
                   fill="#D91C8B"
