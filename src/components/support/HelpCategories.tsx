@@ -41,6 +41,7 @@ export function HelpCategories({
               <HelpCategoryCard
                 key={category.id}
                 category={category}
+                href={category.destinationRoute}
                 onSelect={onCategorySelect}
               />
             ))}
