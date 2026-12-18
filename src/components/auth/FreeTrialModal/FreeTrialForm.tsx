@@ -434,7 +434,7 @@ export function FreeTrialForm({ onSuccess, onNotification }: FreeTrialFormProps)
       {/* Already have an account? */}
       <div className="rs-login-register-prompt">
         <span>Already have an account? </span>
-        <Link href="/login" className="rs-login-create-link">
+        <Link href="/login" replace className="rs-login-create-link">
           Sign in
         </Link>
       </div>

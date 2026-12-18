@@ -377,7 +377,7 @@ export function LoginForm({
       >
         <div>
           <span>Don&apos;t have an account? </span>
-          <Link href="/free-trial" className="rs-login-create-link">
+          <Link href="/free-trial" replace className="rs-login-create-link">
             Sign up
           </Link>
         </div>
