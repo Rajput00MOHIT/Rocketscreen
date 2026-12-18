@@ -135,6 +135,7 @@
   min-width: 0;
   height: 100%;
   padding-top: 39px;
+  padding-bottom: 5px;
 }
 
 .pricing-card-wrapper.is-featured {
@@ -162,6 +163,7 @@
 @media (max-width: 1023px) {
   .pricing-card-wrapper {
     padding-top: 0;
+    padding-bottom: 0;
   }
 
   .pricing-card-wrapper.is-featured {
@@ -192,8 +194,14 @@
   background-color: #ffffff;
   border: 1px solid #e3e3e8;
   border-radius: 14px;
-  padding: 30px 24px 24px 24px;
+  padding: 36px 28px 28px 28px;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+@media (min-width: 1024px) {
+  .pricing-card {
+    min-height: 620px;
+  }
 }
 
 .pricing-card-wrapper.is-featured .pricing-card {
