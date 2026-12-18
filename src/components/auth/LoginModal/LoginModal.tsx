@@ -3,6 +3,7 @@
 import React, { useEffect, useState, useCallback } from 'react';
 import Image from 'next/image';
 import { useRouter } from 'next/navigation';
+import { X } from 'lucide-react';
 import logoSvg from '@/assets/brand/logo/rocketscreens-logo.webp';
 import { LoginForm } from './LoginForm';
 import { SocialLogin } from './SocialLogin';
@@ -87,6 +88,15 @@ export function LoginModal({
         aria-label="RocketScreens Sign In"
         onClick={(e) => e.stopPropagation()}
       >
+        <button
+          type="button"
+          onClick={handleClose}
+          className="rs-login-close-btn"
+          aria-label="Close sign in dialog"
+        >
+          <X size={18} aria-hidden="true" />
+        </button>
+
         {/* Floating Notification Toast */}
         {toast && (
           <div

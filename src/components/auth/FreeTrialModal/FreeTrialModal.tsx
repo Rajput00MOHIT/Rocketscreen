@@ -3,6 +3,7 @@
 import React, { useEffect, useState, useCallback } from 'react';
 import Image from 'next/image';
 import { useRouter } from 'next/navigation';
+import { X } from 'lucide-react';
 import logoSvg from '@/assets/brand/logo/rocketscreens-logo.webp';
 import { FreeTrialForm } from './FreeTrialForm';
 import { SocialLogin } from '../LoginModal/SocialLogin';
@@ -81,6 +82,15 @@ export function FreeTrialModal({
         aria-label="RocketScreens Free Trial Sign Up"
         onClick={(e) => e.stopPropagation()}
       >
+        <button
+          type="button"
+          onClick={handleClose}
+          className="rs-login-close-btn"
+          aria-label="Close free trial dialog"
+        >
+          <X size={18} aria-hidden="true" />
+        </button>
+
         {toast && (
           <div
             className={`rs-login-toast ${toast.isError ? 'is-error' : 'is-info'}`}
