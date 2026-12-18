@@ -67,6 +67,36 @@
 }
 
 /* --------------------------------------------------------------------------
+   Close Button (top-right inside modal)
+   -------------------------------------------------------------------------- */
+.rs-login-close-btn {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 34px;
+  height: 34px;
+  border-radius: 9999px;
+  border: none;
+  background-color: transparent;
+  color: #6b6b76;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.rs-login-close-btn:hover {
+  background-color: #f4f4f6;
+  color: #17171c;
+}
+
+.rs-login-close-btn:focus-visible {
+  outline: 2px solid #d91c8b;
+  outline-offset: 2px;
+}
+
+/* --------------------------------------------------------------------------
    Branding Header
    -------------------------------------------------------------------------- */
 .rs-login-header {
