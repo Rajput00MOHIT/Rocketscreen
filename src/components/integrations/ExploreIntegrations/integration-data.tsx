@@ -9,6 +9,10 @@ import {
   JiraIcon,
   GoogleIcon,
   AsanaIcon,
+  TableauIcon,
+  PowerPointIcon,
+  DataboxIcon,
+  KlipfolioIcon,
 } from './integration-icons';
 
 export type IntegrationCategory =
@@ -90,5 +94,33 @@ export const INTEGRATION_CARDS_DATA: readonly IntegrationCardItem[] = [
     category: 'Productivity',
     icon: <AsanaIcon />,
     href: getIntegrationRoute('asana'),
+  },
+  {
+    id: 'tableau',
+    name: 'Tableau',
+    category: 'Analytics',
+    icon: <TableauIcon />,
+    href: getIntegrationRoute('tableau'),
+  },
+  {
+    id: 'powerpoint',
+    name: 'PowerPoint',
+    category: 'Creative',
+    icon: <PowerPointIcon />,
+    href: getIntegrationRoute('powerpoint'),
+  },
+  {
+    id: 'databox',
+    name: 'Databox',
+    category: 'Analytics',
+    icon: <DataboxIcon />,
+    href: getIntegrationRoute('databox'),
+  },
+  {
+    id: 'klipfolio',
+    name: 'Klipfolio',
+    category: 'Analytics',
+    icon: <KlipfolioIcon />,
+    href: getIntegrationRoute('klipfolio'),
   },
 ] as const;

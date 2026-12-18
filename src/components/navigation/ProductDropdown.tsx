@@ -20,9 +20,11 @@ export interface ProductDropdownProps {
 }
 
 export function ProductDropdown({ item, onItemClick }: ProductDropdownProps) {
-  const [isOpen, setIsOpen] = useState(false);
+  const [isHovered, setIsHovered] = useState(false);
+  const [isPinned, setIsPinned] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
   const pathname = usePathname();
+  const isOpen = isHovered || isPinned;
 
   const isResourcesMenu = item.href === ROUTES.marketing.resources;
   const megaCards = isResourcesMenu
@@ -36,14 +38,15 @@ export function ProductDropdown({ item, onItemClick }: ProductDropdownProps) {
       item.dropdownItems.some((sub) => pathname === sub.href)) ||
     megaCards.some((card) => pathname === card.href);
 
-  // Close on outside click
+  // Close on outside click (including clicking another nav item)
   useEffect(() => {
     function handleClickOutside(event: MouseEvent) {
       if (
         dropdownRef.current &&
         !dropdownRef.current.contains(event.target as Node)
       ) {
-        setIsOpen(false);
+        setIsPinned(false);
+        setIsHovered(false);
       }
     }
     if (isOpen) {
@@ -58,7 +61,8 @@ export function ProductDropdown({ item, onItemClick }: ProductDropdownProps) {
   useEffect(() => {
     function handleKeyDown(event: KeyboardEvent) {
       if (event.key === 'Escape') {
-        setIsOpen(false);
+        setIsPinned(false);
+        setIsHovered(false);
       }
     }
     if (isOpen) {
@@ -70,16 +74,22 @@ export function ProductDropdown({ item, onItemClick }: ProductDropdownProps) {
   }, [isOpen]);
 
   const handleClose = () => {
-    setIsOpen(false);
+    setIsPinned(false);
+    setIsHovered(false);
     onItemClick?.();
+  };
+
+  const handleArrowClick = () => {
+    setIsPinned((prev) => !prev);
+    setIsHovered(false);
   };
 
   return (
     <div
       ref={dropdownRef}
       className="rs-nav-dropdown-wrapper"
-      onMouseEnter={() => setIsOpen(true)}
-      onMouseLeave={() => setIsOpen(false)}
+      onMouseEnter={() => setIsHovered(true)}
+      onMouseLeave={() => setIsHovered(false)}
     >
       <div className="rs-nav-link-group">
         <Link
@@ -92,7 +102,7 @@ export function ProductDropdown({ item, onItemClick }: ProductDropdownProps) {
         </Link>
         <button
           type="button"
-          onClick={() => setIsOpen(!isOpen)}
+          onClick={handleArrowClick}
           className={`rs-nav-chevron-btn ${isOpen ? 'is-open' : ''}`}
           aria-expanded={isOpen}
           aria-haspopup="true"

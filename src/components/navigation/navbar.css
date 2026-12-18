@@ -388,24 +388,32 @@
   animation: rs-dropdown-enter 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
-/* Invisible hover bridge so moving cursor from Product trigger down to menu stays open */
+/* Invisible hover bridge so moving cursor from Product/Resources trigger down to menu stays open */
 .rs-mega-menu::before {
   content: '';
-  position: fixed;
-  top: 52px;
+  position: absolute;
+  top: -26px;
   left: 0;
   right: 0;
-  height: 20px;
+  height: 28px;
 }
 
 @media (min-width: 1024px) {
   .rs-mega-menu {
     grid-template-columns: minmax(0, 76%) minmax(0, 24%);
-    overflow: hidden;
+    overflow: visible;
   }
 
   .rs-mega-menu--resources {
     grid-template-columns: minmax(0, 75%) minmax(0, 25%);
+  }
+
+  .rs-mega-products {
+    border-radius: 16px 0 0 16px;
+  }
+
+  .rs-mega-impact {
+    border-radius: 0 16px 16px 0;
   }
 }
 

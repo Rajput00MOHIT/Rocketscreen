@@ -170,3 +170,79 @@ export function AsanaIcon({ className = '', size = 26 }: IconProps) {
     </svg>
   );
 }
+
+export function TableauIcon({ className = '', size = 26 }: IconProps) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width={size}
+      height={size}
+      viewBox="0 0 36 36"
+      fill="none"
+      className={className}
+      aria-hidden="true"
+    >
+      <path
+        d="M16.8 4h2.4v4.4h4.4v2.4h-4.4v4.4h-2.4v-4.4h-4.4V8.4h4.4V4zm0 16.8h2.4v4.4h4.4v2.4h-4.4V32h-2.4v-4.4h-4.4v-2.4h4.4v-4.4zM8.4 12.4h2.4v4.4h4.4v2.4h-4.4v4.4H8.4v-4.4H4v-2.4h4.4v-4.4zm16.8 0h2.4v4.4H32v2.4h-4.4v4.4h-2.4v-4.4h-4.4v-2.4h4.4v-4.4z"
+        fill="#D91C8B"
+      />
+    </svg>
+  );
+}
+
+export function PowerPointIcon({ className = '', size = 26 }: IconProps) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width={size}
+      height={size}
+      viewBox="0 0 36 36"
+      fill="none"
+      className={className}
+      aria-hidden="true"
+    >
+      <path
+        d="M19.5 6a12 12 0 1 0 12 12h-12V6zm3 0v9h9a9.003 9.003 0 0 0-9-9z"
+        fill="#D91C8B"
+      />
+    </svg>
+  );
+}
+
+export function DataboxIcon({ className = '', size = 26 }: IconProps) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width={size}
+      height={size}
+      viewBox="0 0 36 36"
+      fill="none"
+      className={className}
+      aria-hidden="true"
+    >
+      <path
+        d="M7 6a3 3 0 0 0-3 3v18a3 3 0 0 0 3 3h22a3 3 0 0 0 3-3V9a3 3 0 0 0-3-3H7zm4 19v-7h3.5v7H11zm5.75 0V11h3.5v14h-3.5zm5.75 0v-9.5H26V25h-3.5z"
+        fill="#D91C8B"
+      />
+    </svg>
+  );
+}
+
+export function KlipfolioIcon({ className = '', size = 26 }: IconProps) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width={size}
+      height={size}
+      viewBox="0 0 36 36"
+      fill="none"
+      className={className}
+      aria-hidden="true"
+    >
+      <path
+        d="M7 5h5v11.5L23.2 5H30L18.4 17.2 30.5 31h-6.8L13.5 19.6 12 21.2V31H7V5z"
+        fill="#D91C8B"
+      />
+    </svg>
+  );
+}
