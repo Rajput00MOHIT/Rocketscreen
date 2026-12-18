@@ -12,8 +12,8 @@ export interface SmartScreensEverySpaceProps {
 }
 
 export function SmartScreensEverySpace({
-  headingLine1 = 'Pick your',
-  headingLine2 = 'industry',
+  headingLine1 = 'Smart Screens for',
+  headingLine2 = 'Every Space',
 }: SmartScreensEverySpaceProps) {
   const [isVisible, setIsVisible] = useState(false);
   const sectionRef = useRef<HTMLElement>(null);
