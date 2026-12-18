@@ -79,6 +79,9 @@
   grid-template-columns: 1fr;
   gap: 16px;
   width: 100%;
+  max-width: 1080px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 @media (min-width: 640px) {
@@ -107,23 +110,18 @@
 .business-apps-card {
   position: relative;
   background-color: #f8f9fb;
-  padding: 36px 28px;
+
+  padding: 32px 26px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  min-height: 280px;
+  min-height: 220px;
   animation: appsFadeInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
   animation-delay: calc(var(--card-index, 0) * 90ms);
   transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
     box-shadow 0.28s cubic-bezier(0.16, 1, 0.3, 1),
     background-color 0.28s ease;
   cursor: default;
-}
-
-@media (min-width: 1024px) {
-  .business-apps-card {
-    min-height: 300px;
-  }
 }
 
 .business-apps-card:hover {
