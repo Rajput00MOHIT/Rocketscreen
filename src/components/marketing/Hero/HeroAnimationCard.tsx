@@ -14,7 +14,7 @@ export function HeroAnimationCard({ className = '' }: HeroAnimationCardProps) {
         loop
         muted
         playsInline
-        preload="auto"
+        preload="metadata"
         className="hero-card-video hero-card-video--desktop"
       />
       <video
@@ -23,7 +23,7 @@ export function HeroAnimationCard({ className = '' }: HeroAnimationCardProps) {
         loop
         muted
         playsInline
-        preload="auto"
+        preload="metadata"
         className="hero-card-video hero-card-video--mobile"
       />
     </div>

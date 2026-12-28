@@ -1,8 +1,39 @@
 import React from 'react';
-import * as LucideIcons from 'lucide-react';
+import {
+  ArrowLeft,
+  ArrowRight,
+  ArrowUpRight,
+  Check,
+  ChevronDown,
+  Mail,
+  Menu,
+  Plus,
+  RefreshCw,
+  Search,
+  Settings,
+  Tv,
+  X,
+  type LucideIcon,
+} from 'lucide-react';
 import { cn } from '@/lib/utils';
 
-export type IconName = keyof typeof LucideIcons;
+const ICON_MAP = {
+  ArrowLeft,
+  ArrowRight,
+  ArrowUpRight,
+  Check,
+  ChevronDown,
+  Mail,
+  Menu,
+  Plus,
+  RefreshCw,
+  Search,
+  Settings,
+  Tv,
+  X,
+} satisfies Record<string, LucideIcon>;
+
+export type IconName = keyof typeof ICON_MAP;
 
 export interface IconProps extends React.SVGProps<SVGSVGElement> {
   name: IconName;
@@ -18,11 +49,7 @@ export function Icon({
   'aria-label': ariaLabel,
   ...props
 }: IconProps) {
-  const IconComponent = LucideIcons[name] as React.ComponentType<{
-    size?: number | string;
-    className?: string;
-    'aria-label'?: string;
-  }>;
+  const IconComponent = ICON_MAP[name];
 
   if (!IconComponent) {
     return null;
