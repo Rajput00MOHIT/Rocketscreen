@@ -41,12 +41,38 @@ export async function generateMetadata({
 }
 
 function renderArticleBlocks(content: string) {
-  const blocks = content
+  const trimmed = content.trim();
+  if (/^<(p|h2|h3|ul|ol|blockquote|div|img)\b/i.test(trimmed)) {
+    const sanitized = trimmed
+      .replace(/<script[\s\S]*?>[\s\S]*?<\/script>/gi, '')
+      .replace(/\son\w+="[^"]*"/gi, '')
+      .replace(/\son\w+='[^']*'/gi, '');
+
+    return (
+      <div
+        className="[&_h2]:text-2xl [&_h2]:font-semibold [&_h2]:text-[#17171c] [&_h2]:mt-8 [&_h2]:mb-3 [&_h2]:tracking-tight [&_h3]:text-xl [&_h3]:font-semibold [&_h3]:text-[#17171c] [&_h3]:mt-6 [&_h3]:mb-2 [&_p]:text-[16px] [&_p]:leading-[1.75] [&_p]:text-[#4a4a55] [&_p]:mb-4 [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:space-y-2 [&_ul]:text-[16px] [&_ul]:leading-relaxed [&_ul]:text-[#4a4a55] [&_ul]:my-4 [&_ol]:list-decimal [&_ol]:pl-6 [&_ol]:space-y-2 [&_ol]:text-[16px] [&_ol]:leading-relaxed [&_ol]:text-[#4a4a55] [&_ol]:my-4 [&_blockquote]:border-l-4 [&_blockquote]:border-[#d91c8b] [&_blockquote]:pl-4 [&_blockquote]:italic [&_blockquote]:text-[#4a4a55] [&_blockquote]:my-5 [&_a]:text-[#d91c8b] [&_a]:underline [&_img]:rounded-xl [&_img]:my-6 [&_img]:max-w-full"
+        dangerouslySetInnerHTML={{ __html: sanitized }}
+      />
+    );
+  }
+
+  const blocks = trimmed
     .split(/\n{2,}/)
     .map((block) => block.trim())
     .filter(Boolean);
 
   return blocks.map((block, index) => {
+    if (block.startsWith('### ')) {
+      return (
+        <h3
+          key={index}
+          className="text-xl font-semibold text-[#17171c] mt-6 mb-2 tracking-tight"
+        >
+          {block.replace(/^###\s+/, '')}
+        </h3>
+      );
+    }
+
     if (block.startsWith('## ')) {
       return (
         <h2
@@ -72,6 +98,23 @@ function renderArticleBlocks(content: string) {
             <li key={idx}>{item}</li>
           ))}
         </ul>
+      );
+    }
+
+    if (/^\d+\.\s+/.test(block)) {
+      const items = block
+        .split('\n')
+        .map((line) => line.replace(/^\d+\.\s+/, '').trim())
+        .filter(Boolean);
+      return (
+        <ol
+          key={index}
+          className="list-decimal pl-6 space-y-2 text-[16px] leading-relaxed text-[#4a4a55] my-4"
+        >
+          {items.map((item, idx) => (
+            <li key={idx}>{item}</li>
+          ))}
+        </ol>
       );
     }
 

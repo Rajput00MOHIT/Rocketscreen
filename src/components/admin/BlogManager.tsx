@@ -4,6 +4,7 @@ import React, { useMemo, useState } from 'react';
 import { BLOG_CATEGORIES } from '@/data/blog/blogData';
 import type { CmsBlogPost } from '@/lib/cms/types';
 import { AssetPickerModal } from './AssetPickerModal';
+import { RichTextEditor } from './RichTextEditor';
 import { Plus, Pencil, Trash2, Search, X, ExternalLink, Image as ImageIcon } from 'lucide-react';
 
 interface BlogManagerProps {
@@ -425,25 +426,35 @@ export function BlogManager({ initialPosts }: BlogManagerProps) {
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-[#4A4A55] mb-1">
-                  Content * (supports ## headings and - bullet lists)
+                <label className="block text-xs font-semibold text-[#4A4A55] mb-1.5">
+                  Content *
                 </label>
-                <textarea
-                  rows={8}
-                  required
+                <RichTextEditor
+                  key={editing.id || 'new-post'}
                   value={editing.content || ''}
-                  onChange={(e) =>
-                    setEditing({ ...editing, content: e.target.value })
-                  }
-                  className="w-full px-3 py-2 text-sm border border-[#E3E3E8] rounded-lg font-mono"
+                  onChange={(html) => setEditing({ ...editing, content: html })}
                 />
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-[#4A4A55] mb-1">
+                <label className="block text-xs font-semibold text-[#4A4A55] mb-1.5">
                   Featured Image / Banner Asset
                 </label>
-                <div className="flex items-center gap-2">
+                <div className="flex items-center gap-3">
+                  {(typeof editing.featuredImage === 'string' && editing.featuredImage) ||
+                  (typeof editing.thumbnail === 'string' && editing.thumbnail) ? (
+                    <img
+                      src={
+                        (typeof editing.featuredImage === 'string' &&
+                          editing.featuredImage) ||
+                        (typeof editing.thumbnail === 'string'
+                          ? editing.thumbnail
+                          : '')
+                      }
+                      alt="Selected asset preview"
+                      className="w-16 h-11 rounded-lg border border-[#E3E3E8] object-cover bg-[#FAFAFB] shrink-0"
+                    />
+                  ) : null}
                   <input
                     type="text"
                     value={
@@ -466,7 +477,7 @@ export function BlogManager({ initialPosts }: BlogManagerProps) {
                   <button
                     type="button"
                     onClick={() => setAssetPickerOpen(true)}
-                    className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border border-[#E3E3E8] hover:border-[#D91C8A] text-xs font-semibold text-[#171717]"
+                    className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border border-[#E3E3E8] hover:border-[#D91C8A] text-xs font-semibold text-[#171717] shrink-0"
                   >
                     <ImageIcon className="w-4 h-4 text-[#D91C8A]" />
                     Choose Asset
