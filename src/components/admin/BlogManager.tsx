@@ -3,7 +3,8 @@
 import React, { useMemo, useState } from 'react';
 import { BLOG_CATEGORIES } from '@/data/blog/blogData';
 import type { CmsBlogPost } from '@/lib/cms/types';
-import { Plus, Pencil, Trash2, Search, X, ExternalLink } from 'lucide-react';
+import { AssetPickerModal } from './AssetPickerModal';
+import { Plus, Pencil, Trash2, Search, X, ExternalLink, Image as ImageIcon } from 'lucide-react';
 
 interface BlogManagerProps {
   initialPosts: CmsBlogPost[];
@@ -22,8 +23,7 @@ const EMPTY_FORM: Partial<CmsBlogPost> = {
   readTime: '5 min read',
   excerpt: '',
   content: '',
-  metaTitle: '',
-  metaDescription: '',
+  featuredImage: '',
   status: 'published',
 };
 
@@ -35,6 +35,7 @@ export function BlogManager({ initialPosts }: BlogManagerProps) {
   const [editing, setEditing] = useState<Partial<CmsBlogPost> | null>(null);
   const [saving, setSaving] = useState(false);
   const [feedback, setFeedback] = useState('');
+  const [assetPickerOpen, setAssetPickerOpen] = useState(false);
 
   const pageSize = 20;
 
@@ -438,32 +439,38 @@ export function BlogManager({ initialPosts }: BlogManagerProps) {
                 />
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 border-t border-[#E3E3E8]">
-                <div>
-                  <label className="block text-xs font-semibold text-[#4A4A55] mb-1">
-                    SEO Meta Title
-                  </label>
+              <div>
+                <label className="block text-xs font-semibold text-[#4A4A55] mb-1">
+                  Featured Image / Banner Asset
+                </label>
+                <div className="flex items-center gap-2">
                   <input
                     type="text"
-                    value={editing.metaTitle || ''}
-                    onChange={(e) =>
-                      setEditing({ ...editing, metaTitle: e.target.value })
+                    value={
+                      typeof editing.featuredImage === 'string'
+                        ? editing.featuredImage
+                        : typeof editing.thumbnail === 'string'
+                          ? editing.thumbnail
+                          : ''
                     }
-                    className="w-full px-3 py-2 text-sm border border-[#E3E3E8] rounded-lg"
-                  />
-                </div>
-                <div>
-                  <label className="block text-xs font-semibold text-[#4A4A55] mb-1">
-                    SEO Meta Description
-                  </label>
-                  <input
-                    type="text"
-                    value={editing.metaDescription || ''}
                     onChange={(e) =>
-                      setEditing({ ...editing, metaDescription: e.target.value })
+                      setEditing({
+                        ...editing,
+                        featuredImage: e.target.value,
+                        thumbnail: e.target.value,
+                      })
                     }
-                    className="w-full px-3 py-2 text-sm border border-[#E3E3E8] rounded-lg"
+                    placeholder="/uploads/cms/... (optional)"
+                    className="flex-1 px-3 py-2 text-sm border border-[#E3E3E8] rounded-lg"
                   />
+                  <button
+                    type="button"
+                    onClick={() => setAssetPickerOpen(true)}
+                    className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border border-[#E3E3E8] hover:border-[#D91C8A] text-xs font-semibold text-[#171717]"
+                  >
+                    <ImageIcon className="w-4 h-4 text-[#D91C8A]" />
+                    Choose Asset
+                  </button>
                 </div>
               </div>
 
@@ -487,6 +494,21 @@ export function BlogManager({ initialPosts }: BlogManagerProps) {
           </div>
         </div>
       )}
+
+      <AssetPickerModal
+        isOpen={assetPickerOpen}
+        onClose={() => setAssetPickerOpen(false)}
+        acceptKind="image"
+        onSelect={(url) => {
+          if (editing) {
+            setEditing({
+              ...editing,
+              featuredImage: url,
+              thumbnail: url,
+            });
+          }
+        }}
+      />
     </div>
   );
 }

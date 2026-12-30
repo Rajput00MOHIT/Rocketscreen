@@ -106,7 +106,7 @@ export function MediaManager({ initialMedia }: MediaManagerProps) {
               className="bg-white border border-[#E3E3E8] rounded-xl overflow-hidden flex flex-col"
             >
               <div className="h-44 bg-[#FAFAFB] border-b border-[#E3E3E8] flex items-center justify-center overflow-hidden p-2">
-                {item.name.endsWith('.mp4') ? (
+                {item.kind === 'video' ? (
                   <video
                     src={item.url}
                     controls
@@ -122,9 +122,14 @@ export function MediaManager({ initialMedia }: MediaManagerProps) {
               </div>
               <div className="p-4 flex items-center justify-between gap-2">
                 <div className="min-w-0">
-                  <p className="text-sm font-medium text-[#171717] truncate">
-                    {item.name}
-                  </p>
+                  <div className="flex items-center gap-1.5">
+                    <p className="text-sm font-medium text-[#171717] truncate">
+                      {item.name}
+                    </p>
+                    <span className="shrink-0 text-[10px] font-semibold px-1.5 py-0.5 rounded bg-[#F4F4F5] text-[#666673]">
+                      {item.source === 'uploaded' ? 'Uploaded' : 'Site'}
+                    </span>
+                  </div>
                   <p className="text-xs text-[#666673]">
                     {formatBytes(item.sizeBytes)}
                   </p>
@@ -142,14 +147,16 @@ export function MediaManager({ initialMedia }: MediaManagerProps) {
                       <Copy className="w-4 h-4" />
                     )}
                   </button>
-                  <button
-                    type="button"
-                    onClick={() => handleDelete(item.name)}
-                    className="p-2 rounded-lg border border-[#E3E3E8] text-[#666673] hover:bg-[#FEF2F2] hover:text-[#EF4444]"
-                    title="Delete file"
-                  >
-                    <Trash2 className="w-4 h-4" />
-                  </button>
+                  {item.source === 'uploaded' && (
+                    <button
+                      type="button"
+                      onClick={() => handleDelete(item.name)}
+                      className="p-2 rounded-lg border border-[#E3E3E8] text-[#666673] hover:bg-[#FEF2F2] hover:text-[#EF4444]"
+                      title="Delete file"
+                    >
+                      <Trash2 className="w-4 h-4" />
+                    </button>
+                  )}
                 </div>
               </div>
             </div>

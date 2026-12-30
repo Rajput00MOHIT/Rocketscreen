@@ -16,7 +16,7 @@ export default async function AdminBlogPage() {
     <AdminShell
       adminEmail={session.email}
       title="Blog Posts"
-      subtitle={`Manage all ${posts.length} RocketScreens articles, drafts, and SEO metadata.`}
+      subtitle={`Manage all ${posts.length} RocketScreens articles, drafts, and featured images.`}
     >
       <BlogManager initialPosts={posts} />
     </AdminShell>

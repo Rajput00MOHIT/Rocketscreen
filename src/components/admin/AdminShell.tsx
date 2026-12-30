@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import {
   LayoutDashboard,
+  Layers,
   FileText,
   Blocks,
   Briefcase,
@@ -25,14 +26,30 @@ interface AdminShellProps {
   children: React.ReactNode;
 }
 
-const NAV_ITEMS = [
-  { label: 'Overview', href: '/admin', icon: LayoutDashboard },
-  { label: 'Blog Posts', href: '/admin/blog', icon: FileText },
-  { label: 'Integrations', href: '/admin/integrations', icon: Blocks },
-  { label: 'Case Studies', href: '/admin/case-studies', icon: Briefcase },
-  { label: 'Pricing Plans', href: '/admin/pricing', icon: CreditCard },
-  { label: 'Leads Inbox', href: '/admin/leads', icon: Inbox },
-  { label: 'Media Library', href: '/admin/media', icon: ImageIcon },
+const NAV_GROUPS = [
+  {
+    group: 'Pages & Structure',
+    items: [
+      { label: 'Overview', href: '/admin', icon: LayoutDashboard },
+      { label: 'Site Pages', href: '/admin/pages', icon: Layers },
+    ],
+  },
+  {
+    group: 'Content Collections',
+    items: [
+      { label: 'Blog Posts', href: '/admin/blog', icon: FileText },
+      { label: 'Integrations', href: '/admin/integrations', icon: Blocks },
+      { label: 'Case Studies', href: '/admin/case-studies', icon: Briefcase },
+      { label: 'Pricing Plans', href: '/admin/pricing', icon: CreditCard },
+    ],
+  },
+  {
+    group: 'Assets & Inbox',
+    items: [
+      { label: 'Assets Library', href: '/admin/media', icon: ImageIcon },
+      { label: 'Leads Inbox', href: '/admin/leads', icon: Inbox },
+    ],
+  },
 ];
 
 export function AdminShell({
@@ -93,29 +110,38 @@ export function AdminShell({
           </button>
         </div>
 
-        <nav className="flex-1 p-3 space-y-1 overflow-y-auto" aria-label="CMS Navigation">
-          {NAV_ITEMS.map((item) => {
-            const isActive =
-              item.href === '/admin'
-                ? pathname === '/admin'
-                : pathname.startsWith(item.href);
-            const IconComp = item.icon;
-            return (
-              <Link
-                key={item.href}
-                href={item.href}
-                onClick={() => setMobileOpen(false)}
-                className={`flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-colors ${
-                  isActive
-                    ? 'bg-[#FDF2F8] text-[#D91C8A]'
-                    : 'text-[#4A4A55] hover:bg-[#F4F4F5] hover:text-[#171717]'
-                }`}
-              >
-                <IconComp className="w-4 h-4 shrink-0" />
-                <span>{item.label}</span>
-              </Link>
-            );
-          })}
+        <nav className="flex-1 p-3 space-y-5 overflow-y-auto" aria-label="CMS Navigation">
+          {NAV_GROUPS.map((section) => (
+            <div key={section.group}>
+              <p className="px-3 mb-1.5 text-[11px] font-semibold uppercase tracking-wider text-[#8E8E93]">
+                {section.group}
+              </p>
+              <div className="space-y-1">
+                {section.items.map((item) => {
+                  const isActive =
+                    item.href === '/admin'
+                      ? pathname === '/admin'
+                      : pathname.startsWith(item.href);
+                  const IconComp = item.icon;
+                  return (
+                    <Link
+                      key={item.href}
+                      href={item.href}
+                      onClick={() => setMobileOpen(false)}
+                      className={`flex items-center gap-3 px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
+                        isActive
+                          ? 'bg-[#FDF2F8] text-[#D91C8A]'
+                          : 'text-[#4A4A55] hover:bg-[#F4F4F5] hover:text-[#171717]'
+                      }`}
+                    >
+                      <IconComp className="w-4 h-4 shrink-0" />
+                      <span>{item.label}</span>
+                    </Link>
+                  );
+                })}
+              </div>
+            </div>
+          ))}
         </nav>
 
         <div className="p-3 border-t border-[#E3E3E8] space-y-1">

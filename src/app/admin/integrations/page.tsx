@@ -16,7 +16,7 @@ export default async function AdminIntegrationsPage() {
     <AdminShell
       adminEmail={session.email}
       title="Integrations"
-      subtitle="Edit integration hero copy, video tutorials, requirements, use cases, and SEO."
+      subtitle="Edit integration hero copy, video tutorials, requirements, and use cases."
     >
       <IntegrationsManager initialIntegrations={integrations} />
     </AdminShell>

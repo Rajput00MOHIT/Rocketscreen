@@ -10,10 +10,7 @@ export interface CmsBlogPost extends BlogPost {
 
 export interface CmsIntegrationOverride {
   slug: string;
-  tagline?: string;
   shortDescription?: string;
-  seoTitle?: string;
-  seoDescription?: string;
   heroHeading?: string;
   heroDescription?: string;
   videoUrl?: string;
@@ -26,15 +23,11 @@ export interface CmsIntegrationOverride {
 
 export interface CmsCaseStudyOverride {
   slug: string;
-  tagline?: string;
-  shortDescription?: string;
-  seoTitle?: string;
-  seoDescription?: string;
+  industry?: string;
+  companySize?: string;
   heroHeading?: string;
   heroDescription?: string;
   overviewParagraph?: string;
-  industry?: string;
-  companySize?: string;
   challengeDescription?: string;
   solutionDescription?: string;
   resultsDescription?: string;
@@ -43,6 +36,25 @@ export interface CmsCaseStudyOverride {
 }
 
 export type CmsPricingOverride = PricingPlan;
+
+export interface CmsPageSection {
+  id: string;
+  name: string;
+  heading: string;
+  subheading?: string;
+  description: string;
+  ctaLabel?: string;
+  ctaHref?: string;
+  assetUrl?: string;
+}
+
+export interface CmsPageEntry {
+  slug: string;
+  title: string;
+  route: string;
+  sections: CmsPageSection[];
+  updatedAt?: string;
+}
 
 export type CmsLeadType = 'contact' | 'demo';
 export type CmsLeadStatus = 'new' | 'contacted' | 'archived';
@@ -63,11 +75,14 @@ export interface CmsLead {
 export interface CmsMediaItem {
   name: string;
   url: string;
+  source: 'uploaded' | 'site';
+  kind: 'image' | 'video';
   sizeBytes: number;
   createdAt: string;
 }
 
 export interface CmsDashboardStats {
+  totalPages: number;
   totalBlogs: number;
   publishedBlogs: number;
   draftBlogs: number;

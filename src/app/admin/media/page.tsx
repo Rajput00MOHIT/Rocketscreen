@@ -15,8 +15,8 @@ export default async function AdminMediaPage() {
   return (
     <AdminShell
       adminEmail={session.email}
-      title="Media Library"
-      subtitle="Upload images and tutorial videos for use across RocketScreens pages."
+      title="Assets Library"
+      subtitle="Upload or browse images and videos for use across RocketScreens pages and posts."
     >
       <MediaManager initialMedia={media} />
     </AdminShell>

@@ -30,8 +30,6 @@ export function CaseStudiesManager({
     solutionDescription: current?.challengeSolution.solutionDescription || '',
     resultsDescription: current?.results.description || '',
     resultsConcludingStatement: current?.results.concludingStatement || '',
-    seoTitle: current?.seo.title || '',
-    seoDescription: current?.seo.description || '',
   }));
 
   function selectItem(item: CaseStudyConfig) {
@@ -47,8 +45,6 @@ export function CaseStudiesManager({
       solutionDescription: item.challengeSolution.solutionDescription,
       resultsDescription: item.results.description || '',
       resultsConcludingStatement: item.results.concludingStatement || '',
-      seoTitle: item.seo.title,
-      seoDescription: item.seo.description,
     });
   }
 
@@ -251,33 +247,6 @@ export function CaseStudiesManager({
                 value={form.resultsConcludingStatement}
                 onChange={(e) =>
                   setForm({ ...form, resultsConcludingStatement: e.target.value })
-                }
-                className="w-full px-3 py-2 text-sm border border-[#E3E3E8] rounded-lg"
-              />
-            </div>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-3 border-t border-[#E3E3E8]">
-            <div>
-              <label className="block text-xs font-semibold text-[#4A4A55] mb-1">
-                SEO Title
-              </label>
-              <input
-                type="text"
-                value={form.seoTitle}
-                onChange={(e) => setForm({ ...form, seoTitle: e.target.value })}
-                className="w-full px-3 py-2 text-sm border border-[#E3E3E8] rounded-lg"
-              />
-            </div>
-            <div>
-              <label className="block text-xs font-semibold text-[#4A4A55] mb-1">
-                SEO Description
-              </label>
-              <input
-                type="text"
-                value={form.seoDescription}
-                onChange={(e) =>
-                  setForm({ ...form, seoDescription: e.target.value })
                 }
                 className="w-full px-3 py-2 text-sm border border-[#E3E3E8] rounded-lg"
               />

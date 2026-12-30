@@ -16,7 +16,7 @@ export default async function AdminCaseStudiesPage() {
     <AdminShell
       adminEmail={session.email}
       title="Case Studies"
-      subtitle="Update customer stories, challenges, solutions, results, and SEO metadata."
+      subtitle="Update customer stories, challenges, solutions, and results."
     >
       <CaseStudiesManager initialCaseStudies={caseStudies} />
     </AdminShell>

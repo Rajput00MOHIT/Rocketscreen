@@ -18,6 +18,7 @@ import {
   PRICING_PLANS,
   type PricingPlan,
 } from '@/components/marketing/Pricing/pricing-data';
+import { DEFAULT_CMS_PAGES } from './defaultPages';
 import type {
   CmsBlogPost,
   CmsCaseStudyOverride,
@@ -27,6 +28,8 @@ import type {
   CmsLeadStatus,
   CmsLeadType,
   CmsMediaItem,
+  CmsPageEntry,
+  CmsPageSection,
 } from './types';
 
 const CMS_DATA_DIR = path.join(process.cwd(), 'data', 'cms');
@@ -36,6 +39,7 @@ const BLOG_FILE = path.join(CMS_DATA_DIR, 'blog.json');
 const INTEGRATIONS_FILE = path.join(CMS_DATA_DIR, 'integrations.json');
 const CASE_STUDIES_FILE = path.join(CMS_DATA_DIR, 'case-studies.json');
 const PRICING_FILE = path.join(CMS_DATA_DIR, 'pricing.json');
+const PAGES_FILE = path.join(CMS_DATA_DIR, 'pages.json');
 const LEADS_FILE = path.join(CMS_DATA_DIR, 'leads.json');
 
 async function ensureDir(dirPath: string): Promise<void> {
@@ -148,11 +152,6 @@ function mergeIntegrationConfig(
   return {
     ...base,
     shortDescription: override.shortDescription ?? base.shortDescription,
-    seo: {
-      ...base.seo,
-      title: override.seoTitle ?? base.seo.title,
-      description: override.seoDescription ?? base.seo.description,
-    },
     hero: {
       ...base.hero,
       heading: override.heroHeading ?? base.hero.heading,
@@ -232,11 +231,6 @@ function mergeCaseStudyConfig(
     ...base,
     industry: override.industry ?? base.industry,
     companySize: override.companySize ?? base.companySize,
-    seo: {
-      ...base.seo,
-      title: override.seoTitle ?? base.seo.title,
-      description: override.seoDescription ?? base.seo.description,
-    },
     hero: {
       ...base.hero,
       title: override.heroHeading ?? base.hero.title,
@@ -380,29 +374,101 @@ export async function deleteCmsLead(id: string): Promise<boolean> {
 }
 
 /* ==========================================================================
-   MEDIA LIBRARY
+   SITE PAGES & SECTIONS HIERARCHY
    ========================================================================== */
 
-export async function listCmsMedia(): Promise<CmsMediaItem[]> {
+export async function getAllCmsPages(): Promise<CmsPageEntry[]> {
+  const overrides = await readJsonFile<Record<string, CmsPageSection[]>>(
+    PAGES_FILE,
+    {}
+  );
+  return DEFAULT_CMS_PAGES.map((page) => ({
+    ...page,
+    sections: overrides[page.slug] ?? page.sections,
+  }));
+}
+
+export async function getCmsPageBySlug(
+  slug: string
+): Promise<CmsPageEntry | undefined> {
+  const pages = await getAllCmsPages();
+  return pages.find((p) => p.slug === slug);
+}
+
+export async function updateCmsPage(
+  slug: string,
+  sections: CmsPageSection[]
+): Promise<CmsPageEntry | undefined> {
+  const base = DEFAULT_CMS_PAGES.find((p) => p.slug === slug);
+  if (!base) return undefined;
+
+  const overrides = await readJsonFile<Record<string, CmsPageSection[]>>(
+    PAGES_FILE,
+    {}
+  );
+  overrides[slug] = sections;
+  await writeJsonFile(PAGES_FILE, overrides);
+  return {
+    ...base,
+    sections,
+    updatedAt: new Date().toISOString(),
+  };
+}
+
+/* ==========================================================================
+   MEDIA LIBRARY (UPLOADED + SITE ASSETS)
+   ========================================================================== */
+
+function getAssetKind(fileName: string): 'image' | 'video' | null {
+  const ext = path.extname(fileName).toLowerCase();
+  if (['.png', '.jpg', '.jpeg', '.webp', '.gif', '.svg'].includes(ext)) {
+    return 'image';
+  }
+  if (['.mp4', '.webm'].includes(ext)) {
+    return 'video';
+  }
+  return null;
+}
+
+async function scanPublicDir(
+  absDir: string,
+  urlPrefix: string,
+  source: 'uploaded' | 'site'
+): Promise<CmsMediaItem[]> {
   try {
-    await ensureDir(CMS_UPLOADS_DIR);
-    const entries = await fs.readdir(CMS_UPLOADS_DIR, { withFileTypes: true });
+    const entries = await fs.readdir(absDir, { withFileTypes: true });
     const items: CmsMediaItem[] = [];
     for (const entry of entries) {
       if (!entry.isFile()) continue;
-      const fullPath = path.join(CMS_UPLOADS_DIR, entry.name);
+      const kind = getAssetKind(entry.name);
+      if (!kind) continue;
+      const fullPath = path.join(absDir, entry.name);
       const stat = await fs.stat(fullPath);
       items.push({
         name: entry.name,
-        url: `/uploads/cms/${encodeURIComponent(entry.name)}`,
+        url: `${urlPrefix}/${encodeURIComponent(entry.name)}`,
+        source,
+        kind,
         sizeBytes: stat.size,
         createdAt: stat.birthtime.toISOString(),
       });
     }
-    return items.sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+    return items;
   } catch {
     return [];
   }
+}
+
+export async function listCmsMedia(): Promise<CmsMediaItem[]> {
+  await ensureDir(CMS_UPLOADS_DIR);
+  const [uploaded, videos, assets] = await Promise.all([
+    scanPublicDir(CMS_UPLOADS_DIR, '/uploads/cms', 'uploaded'),
+    scanPublicDir(path.join(process.cwd(), 'public', 'videos'), '/videos', 'site'),
+    scanPublicDir(path.join(process.cwd(), 'public', 'assets'), '/assets', 'site'),
+  ]);
+  return [...uploaded, ...videos, ...assets].sort((a, b) =>
+    b.createdAt.localeCompare(a.createdAt)
+  );
 }
 
 export async function saveCmsMediaFile(
@@ -424,6 +490,8 @@ export async function saveCmsMediaFile(
   return {
     name: fileName,
     url: `/uploads/cms/${encodeURIComponent(fileName)}`,
+    source: 'uploaded',
+    kind: getAssetKind(fileName) || 'image',
     sizeBytes: stat.size,
     createdAt: stat.birthtime.toISOString(),
   };
@@ -445,8 +513,9 @@ export async function deleteCmsMediaFile(fileName: string): Promise<boolean> {
    ========================================================================== */
 
 export async function getCmsDashboardStats(): Promise<CmsDashboardStats> {
-  const [blogs, integrations, caseStudies, pricing, leads, media] =
+  const [pages, blogs, integrations, caseStudies, pricing, leads, media] =
     await Promise.all([
+      getAllCmsPages(),
       getAllCmsBlogPosts({ includeDrafts: true }),
       getAllCmsIntegrations(),
       getAllCmsCaseStudies(),
@@ -457,6 +526,7 @@ export async function getCmsDashboardStats(): Promise<CmsDashboardStats> {
 
   const draftBlogs = blogs.filter((b) => b.status === 'draft').length;
   return {
+    totalPages: pages.length,
     totalBlogs: blogs.length,
     publishedBlogs: blogs.length - draftBlogs,
     draftBlogs,

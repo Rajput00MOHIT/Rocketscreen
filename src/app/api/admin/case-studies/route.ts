@@ -25,16 +25,6 @@ export async function PATCH(request: NextRequest) {
   }
 
   const updated = await updateCmsCaseStudy(slug, {
-    tagline: typeof body?.tagline === 'string' ? body.tagline.trim() : undefined,
-    shortDescription:
-      typeof body?.shortDescription === 'string'
-        ? body.shortDescription.trim()
-        : undefined,
-    seoTitle: typeof body?.seoTitle === 'string' ? body.seoTitle.trim() : undefined,
-    seoDescription:
-      typeof body?.seoDescription === 'string'
-        ? body.seoDescription.trim()
-        : undefined,
     heroHeading:
       typeof body?.heroHeading === 'string' ? body.heroHeading.trim() : undefined,
     heroDescription:

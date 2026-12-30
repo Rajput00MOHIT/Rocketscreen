@@ -2,7 +2,8 @@
 
 import React, { useState } from 'react';
 import type { IntegrationDetailConfig } from '@/data/integrations';
-import { ExternalLink, X } from 'lucide-react';
+import { AssetPickerModal } from './AssetPickerModal';
+import { ExternalLink, Film, X } from 'lucide-react';
 
 interface IntegrationsManagerProps {
   initialIntegrations: IntegrationDetailConfig[];
@@ -17,6 +18,7 @@ export function IntegrationsManager({
   );
   const [saving, setSaving] = useState(false);
   const [feedback, setFeedback] = useState('');
+  const [assetPickerOpen, setAssetPickerOpen] = useState(false);
 
   const current = items.find((i) => i.slug === selectedSlug) || items[0];
 
@@ -26,8 +28,6 @@ export function IntegrationsManager({
     heroDescription: current?.hero.description || '',
     videoUrl: current?.setupVideo.videoUrl || '',
     videoDuration: current?.setupVideo.durationLabel || '',
-    seoTitle: current?.seo.title || '',
-    seoDescription: current?.seo.description || '',
     requirementsText: (current?.businessApps.requirements || []).join('\n'),
     accessibilityText: (current?.businessApps.accessibility || []).join('\n'),
     useCasesText: (current?.businessApps.useCases || []).join('\n'),
@@ -42,8 +42,6 @@ export function IntegrationsManager({
       heroDescription: item.hero.description,
       videoUrl: item.setupVideo.videoUrl || '',
       videoDuration: item.setupVideo.durationLabel || '',
-      seoTitle: item.seo.title,
-      seoDescription: item.seo.description,
       requirementsText: item.businessApps.requirements.join('\n'),
       accessibilityText: item.businessApps.accessibility.join('\n'),
       useCasesText: item.businessApps.useCases.join('\n'),
@@ -67,8 +65,6 @@ export function IntegrationsManager({
           heroDescription: form.heroDescription,
           videoUrl: form.videoUrl,
           videoDuration: form.videoDuration,
-          seoTitle: form.seoTitle,
-          seoDescription: form.seoDescription,
           requirements: form.requirementsText
             .split('\n')
             .map((s) => s.trim())
@@ -192,15 +188,25 @@ export function IntegrationsManager({
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
               <label className="block text-xs font-semibold text-[#4A4A55] mb-1">
-                Tutorial Video URL
+                Tutorial Video Asset / URL
               </label>
-              <input
-                type="text"
-                value={form.videoUrl}
-                onChange={(e) => setForm({ ...form, videoUrl: e.target.value })}
-                placeholder="/videos/... or https://..."
-                className="w-full px-3 py-2 text-sm border border-[#E3E3E8] rounded-lg"
-              />
+              <div className="flex items-center gap-2">
+                <input
+                  type="text"
+                  value={form.videoUrl}
+                  onChange={(e) => setForm({ ...form, videoUrl: e.target.value })}
+                  placeholder="/uploads/cms/... or /videos/..."
+                  className="flex-1 px-3 py-2 text-sm border border-[#E3E3E8] rounded-lg"
+                />
+                <button
+                  type="button"
+                  onClick={() => setAssetPickerOpen(true)}
+                  className="inline-flex items-center gap-1 px-3 py-2 rounded-lg border border-[#E3E3E8] hover:border-[#D91C8A] text-xs font-semibold text-[#171717]"
+                >
+                  <Film className="w-3.5 h-3.5 text-[#D91C8A]" />
+                  Asset
+                </button>
+              </div>
             </div>
             <div>
               <label className="block text-xs font-semibold text-[#4A4A55] mb-1">
@@ -260,33 +266,6 @@ export function IntegrationsManager({
             </div>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-3 border-t border-[#E3E3E8]">
-            <div>
-              <label className="block text-xs font-semibold text-[#4A4A55] mb-1">
-                SEO Title
-              </label>
-              <input
-                type="text"
-                value={form.seoTitle}
-                onChange={(e) => setForm({ ...form, seoTitle: e.target.value })}
-                className="w-full px-3 py-2 text-sm border border-[#E3E3E8] rounded-lg"
-              />
-            </div>
-            <div>
-              <label className="block text-xs font-semibold text-[#4A4A55] mb-1">
-                SEO Description
-              </label>
-              <input
-                type="text"
-                value={form.seoDescription}
-                onChange={(e) =>
-                  setForm({ ...form, seoDescription: e.target.value })
-                }
-                className="w-full px-3 py-2 text-sm border border-[#E3E3E8] rounded-lg"
-              />
-            </div>
-          </div>
-
           <div className="pt-2 flex justify-end">
             <button
               type="submit"
@@ -298,6 +277,13 @@ export function IntegrationsManager({
           </div>
         </form>
       </div>
+
+      <AssetPickerModal
+        isOpen={assetPickerOpen}
+        onClose={() => setAssetPickerOpen(false)}
+        acceptKind="video"
+        onSelect={(url) => setForm((prev) => ({ ...prev, videoUrl: url }))}
+      />
     </div>
   );
 }

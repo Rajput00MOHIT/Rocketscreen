@@ -16,6 +16,13 @@ export default async function AdminDashboardPage() {
 
   const cards = [
     {
+      label: 'Site Pages',
+      value: stats.totalPages,
+      detail: 'Pages → Sections → Copy & Assets',
+      href: '/admin/pages',
+      cta: 'Manage Pages',
+    },
+    {
       label: 'Blog Posts',
       value: stats.totalBlogs,
       detail: `${stats.publishedBlogs} published · ${stats.draftBlogs} drafts`,
@@ -44,18 +51,18 @@ export default async function AdminDashboardPage() {
       cta: 'Edit Pricing',
     },
     {
+      label: 'Assets Library',
+      value: stats.totalMedia,
+      detail: 'Images & videos for pages and posts',
+      href: '/admin/media',
+      cta: 'Manage Assets',
+    },
+    {
       label: 'Leads Inbox',
       value: stats.totalLeads,
       detail: `${stats.newLeads} new Contact & Demo requests`,
       href: '/admin/leads',
       cta: 'View Leads',
-    },
-    {
-      label: 'Media Library',
-      value: stats.totalMedia,
-      detail: 'Uploaded CMS images & videos',
-      href: '/admin/media',
-      cta: 'Open Media',
     },
   ];
 
@@ -63,7 +70,7 @@ export default async function AdminDashboardPage() {
     <AdminShell
       adminEmail={session.email}
       title="CMS Overview"
-      subtitle="Manage RocketScreens website content, SEO metadata, media, and incoming leads."
+      subtitle="Simple content management for RocketScreens pages, collections, assets, and leads."
     >
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
         {cards.map((card) => (
