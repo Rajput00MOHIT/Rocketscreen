@@ -2,16 +2,20 @@
 
 import React, { useState } from 'react';
 import { Container } from '@/components/ui';
-import { PRICING_PLANS, BillingCycle } from './pricing-data';
+import { PRICING_PLANS, BillingCycle, PricingPlan } from './pricing-data';
 import { BillingToggle } from './BillingToggle';
 import { PricingCard } from './PricingCard';
 import './pricing.css';
 
 export interface PricingSectionProps {
   className?: string;
+  plans?: readonly PricingPlan[];
 }
 
-export function PricingSection({ className = '' }: PricingSectionProps = {}) {
+export function PricingSection({
+  className = '',
+  plans = PRICING_PLANS,
+}: PricingSectionProps = {}) {
   const [billingCycle, setBillingCycle] = useState<BillingCycle>('monthly');
 
   return (
@@ -37,7 +41,7 @@ export function PricingSection({ className = '' }: PricingSectionProps = {}) {
 
         {/* 3-Column Pricing Grid */}
         <div className="pricing-grid">
-          {PRICING_PLANS.map((plan) => (
+          {plans.map((plan) => (
             <PricingCard
               key={plan.id}
               plan={plan}

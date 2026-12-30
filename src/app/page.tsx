@@ -13,8 +13,11 @@ import {
   FAQSection,
 } from '@/components/marketing';
 import { Footer, FixedBottomCTA } from '@/components/layout';
+import { getCmsPricingPlans } from '@/lib/cms';
 
-export default function HomePage() {
+export default async function HomePage() {
+  const plans = await getCmsPricingPlans();
+
   return (
     <main className="flex-1 flex flex-col">
       <Hero />
@@ -26,7 +29,7 @@ export default function HomePage() {
       <PlatformFeaturesSection />
       <PlayerTypesSection />
       <TestimonialsSection />
-      <PricingSection />
+      <PricingSection plans={plans} />
       <FAQSection />
       <Footer />
       <FixedBottomCTA />

@@ -1,10 +1,8 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { CaseStudyTemplate } from '@/components/case-studies';
-import {
-  getAllCaseStudySlugs,
-  getCaseStudyBySlug,
-} from '@/data/case-studies';
+import { getAllCaseStudySlugs } from '@/data/case-studies';
+import { getCmsCaseStudyBySlug } from '@/lib/cms';
 
 interface CaseStudyRouteProps {
   params: Promise<{ slug: string }>;
@@ -20,7 +18,7 @@ export async function generateMetadata({
   params,
 }: CaseStudyRouteProps): Promise<Metadata> {
   const { slug } = await params;
-  const caseStudy = getCaseStudyBySlug(slug);
+  const caseStudy = await getCmsCaseStudyBySlug(slug);
 
   if (!caseStudy) {
     return {
@@ -43,7 +41,7 @@ export default async function CaseStudyDetailPage({
   params,
 }: CaseStudyRouteProps) {
   const { slug } = await params;
-  const caseStudy = getCaseStudyBySlug(slug);
+  const caseStudy = await getCmsCaseStudyBySlug(slug);
 
   if (!caseStudy) {
     notFound();

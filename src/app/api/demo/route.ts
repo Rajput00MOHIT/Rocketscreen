@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { EMAIL_REGEX, forwardToBackend } from '@/lib/api/proxy';
+import { addCmsLead } from '@/lib/cms';
 
 export async function POST(request: NextRequest) {
   try {
@@ -16,6 +17,14 @@ export async function POST(request: NextRequest) {
         { status: 400 }
       );
     }
+
+    await addCmsLead({
+      type: 'demo',
+      name,
+      email,
+      phone,
+      preferredTime,
+    });
 
     const proxied = await forwardToBackend('/demo', {
       name,

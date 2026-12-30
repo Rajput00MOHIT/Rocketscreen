@@ -1,10 +1,8 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { IntegrationPage } from '@/components/integrations/detail';
-import {
-  getAllIntegrationSlugs,
-  getIntegrationBySlug,
-} from '@/lib/integrations';
+import { getAllIntegrationSlugs } from '@/lib/integrations';
+import { getCmsIntegrationBySlug } from '@/lib/cms';
 
 interface IntegrationDetailRouteProps {
   params: Promise<{ slug: string }>;
@@ -20,7 +18,7 @@ export async function generateMetadata({
   params,
 }: IntegrationDetailRouteProps): Promise<Metadata> {
   const { slug } = await params;
-  const integration = getIntegrationBySlug(slug);
+  const integration = await getCmsIntegrationBySlug(slug);
 
   if (!integration) {
     return {
@@ -43,7 +41,7 @@ export default async function IntegrationDetailPage({
   params,
 }: IntegrationDetailRouteProps) {
   const { slug } = await params;
-  const integration = getIntegrationBySlug(slug);
+  const integration = await getCmsIntegrationBySlug(slug);
 
   if (!integration) {
     notFound();

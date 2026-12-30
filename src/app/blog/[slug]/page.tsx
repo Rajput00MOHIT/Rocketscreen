@@ -6,13 +6,14 @@ import { Container } from '@/components/ui';
 import { BlogBannerIllustration } from '@/components/blog';
 import { FreeTrialBanner } from '@/components/marketing';
 import { Footer, FixedBottomCTA } from '@/components/layout';
-import { BLOG_POSTS, getBlogPostBySlug } from '@/data/blog/blogData';
+import { BLOG_POSTS } from '@/data/blog/blogData';
+import { getCmsBlogPostBySlug } from '@/lib/cms';
 
 interface BlogArticleRouteProps {
   params: Promise<{ slug: string }>;
 }
 
-export const dynamicParams = false;
+export const dynamicParams = true;
 
 export function generateStaticParams() {
   return BLOG_POSTS.map((post) => ({ slug: post.slug }));
@@ -22,7 +23,7 @@ export async function generateMetadata({
   params,
 }: BlogArticleRouteProps): Promise<Metadata> {
   const { slug } = await params;
-  const post = getBlogPostBySlug(slug);
+  const post = await getCmsBlogPostBySlug(slug);
 
   if (!post) {
     return { title: 'Article Not Found | RocketScreens' };
@@ -89,7 +90,7 @@ export default async function BlogArticlePage({
   params,
 }: BlogArticleRouteProps) {
   const { slug } = await params;
-  const post = getBlogPostBySlug(slug);
+  const post = await getCmsBlogPostBySlug(slug);
 
   if (!post) {
     notFound();

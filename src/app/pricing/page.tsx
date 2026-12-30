@@ -7,6 +7,7 @@ import {
   PricingFAQ,
 } from '@/components/pricing';
 import { Footer, FixedBottomCTA } from '@/components/layout';
+import { getCmsPricingPlans } from '@/lib/cms';
 
 export const metadata: Metadata = {
   title: 'RocketScreens Pricing: Digital Signage from $10 per Screen',
@@ -19,7 +20,9 @@ export const metadata: Metadata = {
   },
 };
 
-export default function PricingPage() {
+export default async function PricingPage() {
+  const plans = await getCmsPricingPlans();
+
   return (
     <div className="flex-1 flex flex-col justify-between">
       <main className="flex-1 flex flex-col" id="main-content">
@@ -30,7 +33,7 @@ export default function PricingPage() {
             4. PricingFAQ
         */}
         <PricingHero />
-        <PricingPlans />
+        <PricingPlans plans={plans} />
         <BusinessApps />
         <PricingFAQ />
 
